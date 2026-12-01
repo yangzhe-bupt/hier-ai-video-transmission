@@ -1,0 +1,1665 @@
+{
+  "source": "https://hf-mirror.com/datasets/snah/REDS/resolve/main/train_sharp.zip?download=true",
+  "source_bytes": 34261573976,
+  "split": "train",
+  "gops": {
+    "001": [
+      0,
+      12,
+      28,
+      40,
+      56,
+      68,
+      84,
+      96
+    ],
+    "023": [
+      0,
+      12,
+      28,
+      40,
+      56,
+      68,
+      84,
+      96
+    ],
+    "044": [
+      0,
+      12,
+      28,
+      40,
+      56,
+      68,
+      84,
+      96
+    ],
+    "066": [
+      0,
+      12,
+      28,
+      40,
+      56,
+      68,
+      84,
+      96
+    ],
+    "087": [
+      0,
+      12,
+      28,
+      40,
+      56,
+      68,
+      84,
+      96
+    ],
+    "109": [
+      0,
+      12,
+      28,
+      40,
+      56,
+      68,
+      84,
+      96
+    ],
+    "130": [
+      0,
+      12,
+      28,
+      40,
+      56,
+      68,
+      84,
+      96
+    ],
+    "152": [
+      0,
+      12,
+      28,
+      40,
+      56,
+      68,
+      84,
+      96
+    ],
+    "173": [
+      0,
+      12,
+      28,
+      40,
+      56,
+      68,
+      84,
+      96
+    ],
+    "195": [
+      0,
+      12,
+      28,
+      40,
+      56,
+      68,
+      84,
+      96
+    ],
+    "216": [
+      0,
+      12,
+      28,
+      40,
+      56,
+      68,
+      84,
+      96
+    ],
+    "238": [
+      0,
+      12,
+      28,
+      40,
+      56,
+      68,
+      84,
+      96
+    ]
+  },
+  "frames": [
+    {
+      "name": "train/train_sharp/001/00000000.png",
+      "crc32": "c475a0b2"
+    },
+    {
+      "name": "train/train_sharp/001/00000001.png",
+      "crc32": "8e563c65"
+    },
+    {
+      "name": "train/train_sharp/001/00000002.png",
+      "crc32": "fd98aac5"
+    },
+    {
+      "name": "train/train_sharp/001/00000003.png",
+      "crc32": "6601b3a2"
+    },
+    {
+      "name": "train/train_sharp/001/00000012.png",
+      "crc32": "3182098f"
+    },
+    {
+      "name": "train/train_sharp/001/00000013.png",
+      "crc32": "83edd3a2"
+    },
+    {
+      "name": "train/train_sharp/001/00000014.png",
+      "crc32": "3a43a4c0"
+    },
+    {
+      "name": "train/train_sharp/001/00000015.png",
+      "crc32": "9842b5aa"
+    },
+    {
+      "name": "train/train_sharp/001/00000028.png",
+      "crc32": "460929e7"
+    },
+    {
+      "name": "train/train_sharp/001/00000029.png",
+      "crc32": "01c6386e"
+    },
+    {
+      "name": "train/train_sharp/001/00000030.png",
+      "crc32": "b972ffc0"
+    },
+    {
+      "name": "train/train_sharp/001/00000031.png",
+      "crc32": "0d3e48c3"
+    },
+    {
+      "name": "train/train_sharp/001/00000040.png",
+      "crc32": "95d01112"
+    },
+    {
+      "name": "train/train_sharp/001/00000041.png",
+      "crc32": "58387316"
+    },
+    {
+      "name": "train/train_sharp/001/00000042.png",
+      "crc32": "b000a3e8"
+    },
+    {
+      "name": "train/train_sharp/001/00000043.png",
+      "crc32": "a4c138b1"
+    },
+    {
+      "name": "train/train_sharp/001/00000056.png",
+      "crc32": "4e303d9e"
+    },
+    {
+      "name": "train/train_sharp/001/00000057.png",
+      "crc32": "2fbc11b1"
+    },
+    {
+      "name": "train/train_sharp/001/00000058.png",
+      "crc32": "8073c988"
+    },
+    {
+      "name": "train/train_sharp/001/00000059.png",
+      "crc32": "8e24ad67"
+    },
+    {
+      "name": "train/train_sharp/001/00000068.png",
+      "crc32": "7644c5a4"
+    },
+    {
+      "name": "train/train_sharp/001/00000069.png",
+      "crc32": "7266d043"
+    },
+    {
+      "name": "train/train_sharp/001/00000070.png",
+      "crc32": "8031db17"
+    },
+    {
+      "name": "train/train_sharp/001/00000071.png",
+      "crc32": "04bd2842"
+    },
+    {
+      "name": "train/train_sharp/001/00000084.png",
+      "crc32": "638756f6"
+    },
+    {
+      "name": "train/train_sharp/001/00000085.png",
+      "crc32": "af96693d"
+    },
+    {
+      "name": "train/train_sharp/001/00000086.png",
+      "crc32": "1edc5bd9"
+    },
+    {
+      "name": "train/train_sharp/001/00000087.png",
+      "crc32": "1111fccf"
+    },
+    {
+      "name": "train/train_sharp/001/00000096.png",
+      "crc32": "9e948735"
+    },
+    {
+      "name": "train/train_sharp/001/00000097.png",
+      "crc32": "b49ee91b"
+    },
+    {
+      "name": "train/train_sharp/001/00000098.png",
+      "crc32": "45c710a6"
+    },
+    {
+      "name": "train/train_sharp/001/00000099.png",
+      "crc32": "d2ed342e"
+    },
+    {
+      "name": "train/train_sharp/023/00000000.png",
+      "crc32": "911838e0"
+    },
+    {
+      "name": "train/train_sharp/023/00000001.png",
+      "crc32": "9296b606"
+    },
+    {
+      "name": "train/train_sharp/023/00000002.png",
+      "crc32": "8fcd2c40"
+    },
+    {
+      "name": "train/train_sharp/023/00000003.png",
+      "crc32": "d2f38f67"
+    },
+    {
+      "name": "train/train_sharp/023/00000012.png",
+      "crc32": "aec5eaa2"
+    },
+    {
+      "name": "train/train_sharp/023/00000013.png",
+      "crc32": "aadd651f"
+    },
+    {
+      "name": "train/train_sharp/023/00000014.png",
+      "crc32": "08da1f96"
+    },
+    {
+      "name": "train/train_sharp/023/00000015.png",
+      "crc32": "94b8802e"
+    },
+    {
+      "name": "train/train_sharp/023/00000028.png",
+      "crc32": "ff102c6f"
+    },
+    {
+      "name": "train/train_sharp/023/00000029.png",
+      "crc32": "d79cee41"
+    },
+    {
+      "name": "train/train_sharp/023/00000030.png",
+      "crc32": "02b8d7e6"
+    },
+    {
+      "name": "train/train_sharp/023/00000031.png",
+      "crc32": "433ec2ce"
+    },
+    {
+      "name": "train/train_sharp/023/00000040.png",
+      "crc32": "ef4c5c08"
+    },
+    {
+      "name": "train/train_sharp/023/00000041.png",
+      "crc32": "830d4d88"
+    },
+    {
+      "name": "train/train_sharp/023/00000042.png",
+      "crc32": "bb0ac9ea"
+    },
+    {
+      "name": "train/train_sharp/023/00000043.png",
+      "crc32": "27015f83"
+    },
+    {
+      "name": "train/train_sharp/023/00000056.png",
+      "crc32": "e8d09eab"
+    },
+    {
+      "name": "train/train_sharp/023/00000057.png",
+      "crc32": "e06ee41a"
+    },
+    {
+      "name": "train/train_sharp/023/00000058.png",
+      "crc32": "fafe7c76"
+    },
+    {
+      "name": "train/train_sharp/023/00000059.png",
+      "crc32": "f6e2fd7f"
+    },
+    {
+      "name": "train/train_sharp/023/00000068.png",
+      "crc32": "abe544d6"
+    },
+    {
+      "name": "train/train_sharp/023/00000069.png",
+      "crc32": "29683e3c"
+    },
+    {
+      "name": "train/train_sharp/023/00000070.png",
+      "crc32": "562ac29a"
+    },
+    {
+      "name": "train/train_sharp/023/00000071.png",
+      "crc32": "5f467ec5"
+    },
+    {
+      "name": "train/train_sharp/023/00000084.png",
+      "crc32": "a63ebc1b"
+    },
+    {
+      "name": "train/train_sharp/023/00000085.png",
+      "crc32": "474bd962"
+    },
+    {
+      "name": "train/train_sharp/023/00000086.png",
+      "crc32": "b047fa93"
+    },
+    {
+      "name": "train/train_sharp/023/00000087.png",
+      "crc32": "32d60b23"
+    },
+    {
+      "name": "train/train_sharp/023/00000096.png",
+      "crc32": "6da7d346"
+    },
+    {
+      "name": "train/train_sharp/023/00000097.png",
+      "crc32": "e85ede92"
+    },
+    {
+      "name": "train/train_sharp/023/00000098.png",
+      "crc32": "b493156b"
+    },
+    {
+      "name": "train/train_sharp/023/00000099.png",
+      "crc32": "64d89a08"
+    },
+    {
+      "name": "train/train_sharp/044/00000000.png",
+      "crc32": "c5e6719f"
+    },
+    {
+      "name": "train/train_sharp/044/00000001.png",
+      "crc32": "65d3898d"
+    },
+    {
+      "name": "train/train_sharp/044/00000002.png",
+      "crc32": "ecb9ce96"
+    },
+    {
+      "name": "train/train_sharp/044/00000003.png",
+      "crc32": "3618bb35"
+    },
+    {
+      "name": "train/train_sharp/044/00000012.png",
+      "crc32": "57292e9f"
+    },
+    {
+      "name": "train/train_sharp/044/00000013.png",
+      "crc32": "b3be11ef"
+    },
+    {
+      "name": "train/train_sharp/044/00000014.png",
+      "crc32": "48790002"
+    },
+    {
+      "name": "train/train_sharp/044/00000015.png",
+      "crc32": "51daea0f"
+    },
+    {
+      "name": "train/train_sharp/044/00000028.png",
+      "crc32": "a2557ad7"
+    },
+    {
+      "name": "train/train_sharp/044/00000029.png",
+      "crc32": "9d6b4c30"
+    },
+    {
+      "name": "train/train_sharp/044/00000030.png",
+      "crc32": "1c65e266"
+    },
+    {
+      "name": "train/train_sharp/044/00000031.png",
+      "crc32": "1a61ca56"
+    },
+    {
+      "name": "train/train_sharp/044/00000040.png",
+      "crc32": "4420361f"
+    },
+    {
+      "name": "train/train_sharp/044/00000041.png",
+      "crc32": "133deba7"
+    },
+    {
+      "name": "train/train_sharp/044/00000042.png",
+      "crc32": "af3a061a"
+    },
+    {
+      "name": "train/train_sharp/044/00000043.png",
+      "crc32": "33e101d0"
+    },
+    {
+      "name": "train/train_sharp/044/00000056.png",
+      "crc32": "b77f51cc"
+    },
+    {
+      "name": "train/train_sharp/044/00000057.png",
+      "crc32": "cddcf738"
+    },
+    {
+      "name": "train/train_sharp/044/00000058.png",
+      "crc32": "9edec475"
+    },
+    {
+      "name": "train/train_sharp/044/00000059.png",
+      "crc32": "f8a396c8"
+    },
+    {
+      "name": "train/train_sharp/044/00000068.png",
+      "crc32": "09ad5fc3"
+    },
+    {
+      "name": "train/train_sharp/044/00000069.png",
+      "crc32": "1886ef6a"
+    },
+    {
+      "name": "train/train_sharp/044/00000070.png",
+      "crc32": "fb02d80a"
+    },
+    {
+      "name": "train/train_sharp/044/00000071.png",
+      "crc32": "40c2f914"
+    },
+    {
+      "name": "train/train_sharp/044/00000084.png",
+      "crc32": "20379916"
+    },
+    {
+      "name": "train/train_sharp/044/00000085.png",
+      "crc32": "61ea7762"
+    },
+    {
+      "name": "train/train_sharp/044/00000086.png",
+      "crc32": "75a2c1e7"
+    },
+    {
+      "name": "train/train_sharp/044/00000087.png",
+      "crc32": "30469ae9"
+    },
+    {
+      "name": "train/train_sharp/044/00000096.png",
+      "crc32": "462ccde5"
+    },
+    {
+      "name": "train/train_sharp/044/00000097.png",
+      "crc32": "d7cfbdd2"
+    },
+    {
+      "name": "train/train_sharp/044/00000098.png",
+      "crc32": "ef05c918"
+    },
+    {
+      "name": "train/train_sharp/044/00000099.png",
+      "crc32": "52419152"
+    },
+    {
+      "name": "train/train_sharp/066/00000000.png",
+      "crc32": "6c252554"
+    },
+    {
+      "name": "train/train_sharp/066/00000001.png",
+      "crc32": "67768a05"
+    },
+    {
+      "name": "train/train_sharp/066/00000002.png",
+      "crc32": "f4e79888"
+    },
+    {
+      "name": "train/train_sharp/066/00000003.png",
+      "crc32": "703e879c"
+    },
+    {
+      "name": "train/train_sharp/066/00000012.png",
+      "crc32": "26284f99"
+    },
+    {
+      "name": "train/train_sharp/066/00000013.png",
+      "crc32": "3d977bff"
+    },
+    {
+      "name": "train/train_sharp/066/00000014.png",
+      "crc32": "24375034"
+    },
+    {
+      "name": "train/train_sharp/066/00000015.png",
+      "crc32": "f77a7197"
+    },
+    {
+      "name": "train/train_sharp/066/00000028.png",
+      "crc32": "00303e1c"
+    },
+    {
+      "name": "train/train_sharp/066/00000029.png",
+      "crc32": "9a62aeec"
+    },
+    {
+      "name": "train/train_sharp/066/00000030.png",
+      "crc32": "12df2d97"
+    },
+    {
+      "name": "train/train_sharp/066/00000031.png",
+      "crc32": "e625a13b"
+    },
+    {
+      "name": "train/train_sharp/066/00000040.png",
+      "crc32": "57b228f5"
+    },
+    {
+      "name": "train/train_sharp/066/00000041.png",
+      "crc32": "47653fbe"
+    },
+    {
+      "name": "train/train_sharp/066/00000042.png",
+      "crc32": "681c88ff"
+    },
+    {
+      "name": "train/train_sharp/066/00000043.png",
+      "crc32": "e400ad66"
+    },
+    {
+      "name": "train/train_sharp/066/00000056.png",
+      "crc32": "9e0fdb0d"
+    },
+    {
+      "name": "train/train_sharp/066/00000057.png",
+      "crc32": "6c051b52"
+    },
+    {
+      "name": "train/train_sharp/066/00000058.png",
+      "crc32": "b755d6cf"
+    },
+    {
+      "name": "train/train_sharp/066/00000059.png",
+      "crc32": "1433c18c"
+    },
+    {
+      "name": "train/train_sharp/066/00000068.png",
+      "crc32": "96713486"
+    },
+    {
+      "name": "train/train_sharp/066/00000069.png",
+      "crc32": "00018fe0"
+    },
+    {
+      "name": "train/train_sharp/066/00000070.png",
+      "crc32": "482300e8"
+    },
+    {
+      "name": "train/train_sharp/066/00000071.png",
+      "crc32": "5a3d8c4a"
+    },
+    {
+      "name": "train/train_sharp/066/00000084.png",
+      "crc32": "15f2c3f5"
+    },
+    {
+      "name": "train/train_sharp/066/00000085.png",
+      "crc32": "8435eb3c"
+    },
+    {
+      "name": "train/train_sharp/066/00000086.png",
+      "crc32": "fa275d2e"
+    },
+    {
+      "name": "train/train_sharp/066/00000087.png",
+      "crc32": "cfb06183"
+    },
+    {
+      "name": "train/train_sharp/066/00000096.png",
+      "crc32": "079f965a"
+    },
+    {
+      "name": "train/train_sharp/066/00000097.png",
+      "crc32": "6d6569e7"
+    },
+    {
+      "name": "train/train_sharp/066/00000098.png",
+      "crc32": "e5bc8b75"
+    },
+    {
+      "name": "train/train_sharp/066/00000099.png",
+      "crc32": "92b2ad30"
+    },
+    {
+      "name": "train/train_sharp/087/00000000.png",
+      "crc32": "2dede0b3"
+    },
+    {
+      "name": "train/train_sharp/087/00000001.png",
+      "crc32": "3e09ecd4"
+    },
+    {
+      "name": "train/train_sharp/087/00000002.png",
+      "crc32": "6f305cd6"
+    },
+    {
+      "name": "train/train_sharp/087/00000003.png",
+      "crc32": "8a496fab"
+    },
+    {
+      "name": "train/train_sharp/087/00000012.png",
+      "crc32": "5208bc91"
+    },
+    {
+      "name": "train/train_sharp/087/00000013.png",
+      "crc32": "af6a0e2a"
+    },
+    {
+      "name": "train/train_sharp/087/00000014.png",
+      "crc32": "a70c55f6"
+    },
+    {
+      "name": "train/train_sharp/087/00000015.png",
+      "crc32": "30963f06"
+    },
+    {
+      "name": "train/train_sharp/087/00000028.png",
+      "crc32": "a96c28a1"
+    },
+    {
+      "name": "train/train_sharp/087/00000029.png",
+      "crc32": "3966a74e"
+    },
+    {
+      "name": "train/train_sharp/087/00000030.png",
+      "crc32": "f1f602d0"
+    },
+    {
+      "name": "train/train_sharp/087/00000031.png",
+      "crc32": "67287e91"
+    },
+    {
+      "name": "train/train_sharp/087/00000040.png",
+      "crc32": "0a37593a"
+    },
+    {
+      "name": "train/train_sharp/087/00000041.png",
+      "crc32": "6e6d6cc3"
+    },
+    {
+      "name": "train/train_sharp/087/00000042.png",
+      "crc32": "e593182e"
+    },
+    {
+      "name": "train/train_sharp/087/00000043.png",
+      "crc32": "5bf3a475"
+    },
+    {
+      "name": "train/train_sharp/087/00000056.png",
+      "crc32": "5dfd69cd"
+    },
+    {
+      "name": "train/train_sharp/087/00000057.png",
+      "crc32": "29970716"
+    },
+    {
+      "name": "train/train_sharp/087/00000058.png",
+      "crc32": "a287a1ed"
+    },
+    {
+      "name": "train/train_sharp/087/00000059.png",
+      "crc32": "502624b4"
+    },
+    {
+      "name": "train/train_sharp/087/00000068.png",
+      "crc32": "11e1769c"
+    },
+    {
+      "name": "train/train_sharp/087/00000069.png",
+      "crc32": "e6755084"
+    },
+    {
+      "name": "train/train_sharp/087/00000070.png",
+      "crc32": "9a57452f"
+    },
+    {
+      "name": "train/train_sharp/087/00000071.png",
+      "crc32": "1fb9c1cf"
+    },
+    {
+      "name": "train/train_sharp/087/00000084.png",
+      "crc32": "57a70f7a"
+    },
+    {
+      "name": "train/train_sharp/087/00000085.png",
+      "crc32": "462b835a"
+    },
+    {
+      "name": "train/train_sharp/087/00000086.png",
+      "crc32": "bc61135f"
+    },
+    {
+      "name": "train/train_sharp/087/00000087.png",
+      "crc32": "0061a8fe"
+    },
+    {
+      "name": "train/train_sharp/087/00000096.png",
+      "crc32": "3b1e7757"
+    },
+    {
+      "name": "train/train_sharp/087/00000097.png",
+      "crc32": "ea1cb05a"
+    },
+    {
+      "name": "train/train_sharp/087/00000098.png",
+      "crc32": "38bc5766"
+    },
+    {
+      "name": "train/train_sharp/087/00000099.png",
+      "crc32": "8395a0c6"
+    },
+    {
+      "name": "train/train_sharp/109/00000000.png",
+      "crc32": "939a3fb7"
+    },
+    {
+      "name": "train/train_sharp/109/00000001.png",
+      "crc32": "142fccf0"
+    },
+    {
+      "name": "train/train_sharp/109/00000002.png",
+      "crc32": "e59c7210"
+    },
+    {
+      "name": "train/train_sharp/109/00000003.png",
+      "crc32": "77157128"
+    },
+    {
+      "name": "train/train_sharp/109/00000012.png",
+      "crc32": "a173e4c9"
+    },
+    {
+      "name": "train/train_sharp/109/00000013.png",
+      "crc32": "53a92dc8"
+    },
+    {
+      "name": "train/train_sharp/109/00000014.png",
+      "crc32": "6ecf7e3f"
+    },
+    {
+      "name": "train/train_sharp/109/00000015.png",
+      "crc32": "6e794c50"
+    },
+    {
+      "name": "train/train_sharp/109/00000028.png",
+      "crc32": "be8544fd"
+    },
+    {
+      "name": "train/train_sharp/109/00000029.png",
+      "crc32": "7b0148ae"
+    },
+    {
+      "name": "train/train_sharp/109/00000030.png",
+      "crc32": "83b6484e"
+    },
+    {
+      "name": "train/train_sharp/109/00000031.png",
+      "crc32": "ec6920df"
+    },
+    {
+      "name": "train/train_sharp/109/00000040.png",
+      "crc32": "7304cdd3"
+    },
+    {
+      "name": "train/train_sharp/109/00000041.png",
+      "crc32": "060e3924"
+    },
+    {
+      "name": "train/train_sharp/109/00000042.png",
+      "crc32": "2e5fc2ce"
+    },
+    {
+      "name": "train/train_sharp/109/00000043.png",
+      "crc32": "0cd77bac"
+    },
+    {
+      "name": "train/train_sharp/109/00000056.png",
+      "crc32": "f2ab2136"
+    },
+    {
+      "name": "train/train_sharp/109/00000057.png",
+      "crc32": "e2575b60"
+    },
+    {
+      "name": "train/train_sharp/109/00000058.png",
+      "crc32": "4b45c70d"
+    },
+    {
+      "name": "train/train_sharp/109/00000059.png",
+      "crc32": "de646d68"
+    },
+    {
+      "name": "train/train_sharp/109/00000068.png",
+      "crc32": "ebe4e64a"
+    },
+    {
+      "name": "train/train_sharp/109/00000069.png",
+      "crc32": "c5dfdb5d"
+    },
+    {
+      "name": "train/train_sharp/109/00000070.png",
+      "crc32": "8e9321ce"
+    },
+    {
+      "name": "train/train_sharp/109/00000071.png",
+      "crc32": "f3fcf88c"
+    },
+    {
+      "name": "train/train_sharp/109/00000084.png",
+      "crc32": "697a9e00"
+    },
+    {
+      "name": "train/train_sharp/109/00000085.png",
+      "crc32": "0defbfc8"
+    },
+    {
+      "name": "train/train_sharp/109/00000086.png",
+      "crc32": "8bdec03e"
+    },
+    {
+      "name": "train/train_sharp/109/00000087.png",
+      "crc32": "dd82dcae"
+    },
+    {
+      "name": "train/train_sharp/109/00000096.png",
+      "crc32": "2790ccc7"
+    },
+    {
+      "name": "train/train_sharp/109/00000097.png",
+      "crc32": "c8a74cbd"
+    },
+    {
+      "name": "train/train_sharp/109/00000098.png",
+      "crc32": "0803ad0a"
+    },
+    {
+      "name": "train/train_sharp/109/00000099.png",
+      "crc32": "7b4371e6"
+    },
+    {
+      "name": "train/train_sharp/130/00000000.png",
+      "crc32": "c1bf9df2"
+    },
+    {
+      "name": "train/train_sharp/130/00000001.png",
+      "crc32": "7c52eba4"
+    },
+    {
+      "name": "train/train_sharp/130/00000002.png",
+      "crc32": "4ec167a7"
+    },
+    {
+      "name": "train/train_sharp/130/00000003.png",
+      "crc32": "c3d05ac0"
+    },
+    {
+      "name": "train/train_sharp/130/00000012.png",
+      "crc32": "bf65087c"
+    },
+    {
+      "name": "train/train_sharp/130/00000013.png",
+      "crc32": "1567f226"
+    },
+    {
+      "name": "train/train_sharp/130/00000014.png",
+      "crc32": "f0d1dddd"
+    },
+    {
+      "name": "train/train_sharp/130/00000015.png",
+      "crc32": "8e2db06d"
+    },
+    {
+      "name": "train/train_sharp/130/00000028.png",
+      "crc32": "b909be4f"
+    },
+    {
+      "name": "train/train_sharp/130/00000029.png",
+      "crc32": "448fb035"
+    },
+    {
+      "name": "train/train_sharp/130/00000030.png",
+      "crc32": "f61b1d14"
+    },
+    {
+      "name": "train/train_sharp/130/00000031.png",
+      "crc32": "83f03396"
+    },
+    {
+      "name": "train/train_sharp/130/00000040.png",
+      "crc32": "07e41fb6"
+    },
+    {
+      "name": "train/train_sharp/130/00000041.png",
+      "crc32": "87844440"
+    },
+    {
+      "name": "train/train_sharp/130/00000042.png",
+      "crc32": "cd6ac576"
+    },
+    {
+      "name": "train/train_sharp/130/00000043.png",
+      "crc32": "4c498e69"
+    },
+    {
+      "name": "train/train_sharp/130/00000056.png",
+      "crc32": "7cb670ca"
+    },
+    {
+      "name": "train/train_sharp/130/00000057.png",
+      "crc32": "73b8e482"
+    },
+    {
+      "name": "train/train_sharp/130/00000058.png",
+      "crc32": "63e60f5d"
+    },
+    {
+      "name": "train/train_sharp/130/00000059.png",
+      "crc32": "b8b5da07"
+    },
+    {
+      "name": "train/train_sharp/130/00000068.png",
+      "crc32": "35a9981e"
+    },
+    {
+      "name": "train/train_sharp/130/00000069.png",
+      "crc32": "6601190c"
+    },
+    {
+      "name": "train/train_sharp/130/00000070.png",
+      "crc32": "24a17787"
+    },
+    {
+      "name": "train/train_sharp/130/00000071.png",
+      "crc32": "8b3e379c"
+    },
+    {
+      "name": "train/train_sharp/130/00000084.png",
+      "crc32": "d98d5c8a"
+    },
+    {
+      "name": "train/train_sharp/130/00000085.png",
+      "crc32": "2739b7cf"
+    },
+    {
+      "name": "train/train_sharp/130/00000086.png",
+      "crc32": "22e721ee"
+    },
+    {
+      "name": "train/train_sharp/130/00000087.png",
+      "crc32": "0da0b911"
+    },
+    {
+      "name": "train/train_sharp/130/00000096.png",
+      "crc32": "ea53c103"
+    },
+    {
+      "name": "train/train_sharp/130/00000097.png",
+      "crc32": "04ee3c07"
+    },
+    {
+      "name": "train/train_sharp/130/00000098.png",
+      "crc32": "4cac49a0"
+    },
+    {
+      "name": "train/train_sharp/130/00000099.png",
+      "crc32": "6c68de02"
+    },
+    {
+      "name": "train/train_sharp/152/00000000.png",
+      "crc32": "1b1643a1"
+    },
+    {
+      "name": "train/train_sharp/152/00000001.png",
+      "crc32": "604e0b2f"
+    },
+    {
+      "name": "train/train_sharp/152/00000002.png",
+      "crc32": "bdb74891"
+    },
+    {
+      "name": "train/train_sharp/152/00000003.png",
+      "crc32": "c98c4d9a"
+    },
+    {
+      "name": "train/train_sharp/152/00000012.png",
+      "crc32": "68d2e083"
+    },
+    {
+      "name": "train/train_sharp/152/00000013.png",
+      "crc32": "5f165fb0"
+    },
+    {
+      "name": "train/train_sharp/152/00000014.png",
+      "crc32": "a39083b9"
+    },
+    {
+      "name": "train/train_sharp/152/00000015.png",
+      "crc32": "c1736f7d"
+    },
+    {
+      "name": "train/train_sharp/152/00000028.png",
+      "crc32": "4dfe9f9f"
+    },
+    {
+      "name": "train/train_sharp/152/00000029.png",
+      "crc32": "e62d61ca"
+    },
+    {
+      "name": "train/train_sharp/152/00000030.png",
+      "crc32": "e05ef0e5"
+    },
+    {
+      "name": "train/train_sharp/152/00000031.png",
+      "crc32": "2f6eca3c"
+    },
+    {
+      "name": "train/train_sharp/152/00000040.png",
+      "crc32": "35a85b79"
+    },
+    {
+      "name": "train/train_sharp/152/00000041.png",
+      "crc32": "3b9462c8"
+    },
+    {
+      "name": "train/train_sharp/152/00000042.png",
+      "crc32": "55d64159"
+    },
+    {
+      "name": "train/train_sharp/152/00000043.png",
+      "crc32": "06d4280c"
+    },
+    {
+      "name": "train/train_sharp/152/00000056.png",
+      "crc32": "b805fe6d"
+    },
+    {
+      "name": "train/train_sharp/152/00000057.png",
+      "crc32": "c3e558df"
+    },
+    {
+      "name": "train/train_sharp/152/00000058.png",
+      "crc32": "538e61a1"
+    },
+    {
+      "name": "train/train_sharp/152/00000059.png",
+      "crc32": "a3ced3fc"
+    },
+    {
+      "name": "train/train_sharp/152/00000068.png",
+      "crc32": "1f1262d2"
+    },
+    {
+      "name": "train/train_sharp/152/00000069.png",
+      "crc32": "04372c74"
+    },
+    {
+      "name": "train/train_sharp/152/00000070.png",
+      "crc32": "9a9dd861"
+    },
+    {
+      "name": "train/train_sharp/152/00000071.png",
+      "crc32": "0051b923"
+    },
+    {
+      "name": "train/train_sharp/152/00000084.png",
+      "crc32": "c021d549"
+    },
+    {
+      "name": "train/train_sharp/152/00000085.png",
+      "crc32": "cf1a0e11"
+    },
+    {
+      "name": "train/train_sharp/152/00000086.png",
+      "crc32": "fe664a5a"
+    },
+    {
+      "name": "train/train_sharp/152/00000087.png",
+      "crc32": "a3d09be9"
+    },
+    {
+      "name": "train/train_sharp/152/00000096.png",
+      "crc32": "4742eace"
+    },
+    {
+      "name": "train/train_sharp/152/00000097.png",
+      "crc32": "0dda07c2"
+    },
+    {
+      "name": "train/train_sharp/152/00000098.png",
+      "crc32": "4b6f9756"
+    },
+    {
+      "name": "train/train_sharp/152/00000099.png",
+      "crc32": "4276fcbd"
+    },
+    {
+      "name": "train/train_sharp/173/00000000.png",
+      "crc32": "4d850afe"
+    },
+    {
+      "name": "train/train_sharp/173/00000001.png",
+      "crc32": "f1208b73"
+    },
+    {
+      "name": "train/train_sharp/173/00000002.png",
+      "crc32": "7546f610"
+    },
+    {
+      "name": "train/train_sharp/173/00000003.png",
+      "crc32": "42863ffe"
+    },
+    {
+      "name": "train/train_sharp/173/00000012.png",
+      "crc32": "27db271c"
+    },
+    {
+      "name": "train/train_sharp/173/00000013.png",
+      "crc32": "de5b8e38"
+    },
+    {
+      "name": "train/train_sharp/173/00000014.png",
+      "crc32": "7c5a7a33"
+    },
+    {
+      "name": "train/train_sharp/173/00000015.png",
+      "crc32": "b2efa8b7"
+    },
+    {
+      "name": "train/train_sharp/173/00000028.png",
+      "crc32": "39f885d4"
+    },
+    {
+      "name": "train/train_sharp/173/00000029.png",
+      "crc32": "f5db7108"
+    },
+    {
+      "name": "train/train_sharp/173/00000030.png",
+      "crc32": "a199bfa6"
+    },
+    {
+      "name": "train/train_sharp/173/00000031.png",
+      "crc32": "92d87b0c"
+    },
+    {
+      "name": "train/train_sharp/173/00000040.png",
+      "crc32": "7eeba638"
+    },
+    {
+      "name": "train/train_sharp/173/00000041.png",
+      "crc32": "1dad969f"
+    },
+    {
+      "name": "train/train_sharp/173/00000042.png",
+      "crc32": "5a4ce036"
+    },
+    {
+      "name": "train/train_sharp/173/00000043.png",
+      "crc32": "8e5e7f18"
+    },
+    {
+      "name": "train/train_sharp/173/00000056.png",
+      "crc32": "0e5788d1"
+    },
+    {
+      "name": "train/train_sharp/173/00000057.png",
+      "crc32": "9b3b0a21"
+    },
+    {
+      "name": "train/train_sharp/173/00000058.png",
+      "crc32": "0a5278f8"
+    },
+    {
+      "name": "train/train_sharp/173/00000059.png",
+      "crc32": "e9f3d867"
+    },
+    {
+      "name": "train/train_sharp/173/00000068.png",
+      "crc32": "fa3bc736"
+    },
+    {
+      "name": "train/train_sharp/173/00000069.png",
+      "crc32": "2537edd6"
+    },
+    {
+      "name": "train/train_sharp/173/00000070.png",
+      "crc32": "e153ce9c"
+    },
+    {
+      "name": "train/train_sharp/173/00000071.png",
+      "crc32": "4c708394"
+    },
+    {
+      "name": "train/train_sharp/173/00000084.png",
+      "crc32": "ebe6e56c"
+    },
+    {
+      "name": "train/train_sharp/173/00000085.png",
+      "crc32": "f79d9c8b"
+    },
+    {
+      "name": "train/train_sharp/173/00000086.png",
+      "crc32": "fa56f483"
+    },
+    {
+      "name": "train/train_sharp/173/00000087.png",
+      "crc32": "eea376df"
+    },
+    {
+      "name": "train/train_sharp/173/00000096.png",
+      "crc32": "da5bf55b"
+    },
+    {
+      "name": "train/train_sharp/173/00000097.png",
+      "crc32": "c0c983ab"
+    },
+    {
+      "name": "train/train_sharp/173/00000098.png",
+      "crc32": "87388645"
+    },
+    {
+      "name": "train/train_sharp/173/00000099.png",
+      "crc32": "ccbe9bc2"
+    },
+    {
+      "name": "train/train_sharp/195/00000000.png",
+      "crc32": "f88f767c"
+    },
+    {
+      "name": "train/train_sharp/195/00000001.png",
+      "crc32": "06993590"
+    },
+    {
+      "name": "train/train_sharp/195/00000002.png",
+      "crc32": "bea78da9"
+    },
+    {
+      "name": "train/train_sharp/195/00000003.png",
+      "crc32": "85106792"
+    },
+    {
+      "name": "train/train_sharp/195/00000012.png",
+      "crc32": "1f61e56b"
+    },
+    {
+      "name": "train/train_sharp/195/00000013.png",
+      "crc32": "b1f7ee68"
+    },
+    {
+      "name": "train/train_sharp/195/00000014.png",
+      "crc32": "4f2124d1"
+    },
+    {
+      "name": "train/train_sharp/195/00000015.png",
+      "crc32": "a271b879"
+    },
+    {
+      "name": "train/train_sharp/195/00000028.png",
+      "crc32": "d9cc2fd1"
+    },
+    {
+      "name": "train/train_sharp/195/00000029.png",
+      "crc32": "7c01a37e"
+    },
+    {
+      "name": "train/train_sharp/195/00000030.png",
+      "crc32": "7b4be501"
+    },
+    {
+      "name": "train/train_sharp/195/00000031.png",
+      "crc32": "4833fd79"
+    },
+    {
+      "name": "train/train_sharp/195/00000040.png",
+      "crc32": "f3471052"
+    },
+    {
+      "name": "train/train_sharp/195/00000041.png",
+      "crc32": "18963e2f"
+    },
+    {
+      "name": "train/train_sharp/195/00000042.png",
+      "crc32": "d7c2ee16"
+    },
+    {
+      "name": "train/train_sharp/195/00000043.png",
+      "crc32": "e6f96b94"
+    },
+    {
+      "name": "train/train_sharp/195/00000056.png",
+      "crc32": "53e2bc0a"
+    },
+    {
+      "name": "train/train_sharp/195/00000057.png",
+      "crc32": "47c93fee"
+    },
+    {
+      "name": "train/train_sharp/195/00000058.png",
+      "crc32": "df000262"
+    },
+    {
+      "name": "train/train_sharp/195/00000059.png",
+      "crc32": "c48e46a1"
+    },
+    {
+      "name": "train/train_sharp/195/00000068.png",
+      "crc32": "6e7cbbfd"
+    },
+    {
+      "name": "train/train_sharp/195/00000069.png",
+      "crc32": "046e3ccb"
+    },
+    {
+      "name": "train/train_sharp/195/00000070.png",
+      "crc32": "24723708"
+    },
+    {
+      "name": "train/train_sharp/195/00000071.png",
+      "crc32": "1938a35c"
+    },
+    {
+      "name": "train/train_sharp/195/00000084.png",
+      "crc32": "35a609c7"
+    },
+    {
+      "name": "train/train_sharp/195/00000085.png",
+      "crc32": "1551babe"
+    },
+    {
+      "name": "train/train_sharp/195/00000086.png",
+      "crc32": "1c2e55ae"
+    },
+    {
+      "name": "train/train_sharp/195/00000087.png",
+      "crc32": "8c0648fd"
+    },
+    {
+      "name": "train/train_sharp/195/00000096.png",
+      "crc32": "63f74d41"
+    },
+    {
+      "name": "train/train_sharp/195/00000097.png",
+      "crc32": "03898852"
+    },
+    {
+      "name": "train/train_sharp/195/00000098.png",
+      "crc32": "5ab7c062"
+    },
+    {
+      "name": "train/train_sharp/195/00000099.png",
+      "crc32": "46acddba"
+    },
+    {
+      "name": "train/train_sharp/216/00000000.png",
+      "crc32": "96960d8b"
+    },
+    {
+      "name": "train/train_sharp/216/00000001.png",
+      "crc32": "21b2d136"
+    },
+    {
+      "name": "train/train_sharp/216/00000002.png",
+      "crc32": "268bac51"
+    },
+    {
+      "name": "train/train_sharp/216/00000003.png",
+      "crc32": "48f71a49"
+    },
+    {
+      "name": "train/train_sharp/216/00000012.png",
+      "crc32": "0f3cc632"
+    },
+    {
+      "name": "train/train_sharp/216/00000013.png",
+      "crc32": "8dea49c9"
+    },
+    {
+      "name": "train/train_sharp/216/00000014.png",
+      "crc32": "4495d339"
+    },
+    {
+      "name": "train/train_sharp/216/00000015.png",
+      "crc32": "32910110"
+    },
+    {
+      "name": "train/train_sharp/216/00000028.png",
+      "crc32": "70c16861"
+    },
+    {
+      "name": "train/train_sharp/216/00000029.png",
+      "crc32": "8209d3fc"
+    },
+    {
+      "name": "train/train_sharp/216/00000030.png",
+      "crc32": "80c7284d"
+    },
+    {
+      "name": "train/train_sharp/216/00000031.png",
+      "crc32": "ae7577b3"
+    },
+    {
+      "name": "train/train_sharp/216/00000040.png",
+      "crc32": "49005cbd"
+    },
+    {
+      "name": "train/train_sharp/216/00000041.png",
+      "crc32": "7cedd56f"
+    },
+    {
+      "name": "train/train_sharp/216/00000042.png",
+      "crc32": "e8dc777f"
+    },
+    {
+      "name": "train/train_sharp/216/00000043.png",
+      "crc32": "d22c0661"
+    },
+    {
+      "name": "train/train_sharp/216/00000056.png",
+      "crc32": "e8fa8707"
+    },
+    {
+      "name": "train/train_sharp/216/00000057.png",
+      "crc32": "a4141c76"
+    },
+    {
+      "name": "train/train_sharp/216/00000058.png",
+      "crc32": "657402a6"
+    },
+    {
+      "name": "train/train_sharp/216/00000059.png",
+      "crc32": "736c9641"
+    },
+    {
+      "name": "train/train_sharp/216/00000068.png",
+      "crc32": "41a7f01c"
+    },
+    {
+      "name": "train/train_sharp/216/00000069.png",
+      "crc32": "a8414447"
+    },
+    {
+      "name": "train/train_sharp/216/00000070.png",
+      "crc32": "0578031e"
+    },
+    {
+      "name": "train/train_sharp/216/00000071.png",
+      "crc32": "d6ce0e5f"
+    },
+    {
+      "name": "train/train_sharp/216/00000084.png",
+      "crc32": "cc1cd09a"
+    },
+    {
+      "name": "train/train_sharp/216/00000085.png",
+      "crc32": "a9bf67d1"
+    },
+    {
+      "name": "train/train_sharp/216/00000086.png",
+      "crc32": "d2c25b18"
+    },
+    {
+      "name": "train/train_sharp/216/00000087.png",
+      "crc32": "ac578feb"
+    },
+    {
+      "name": "train/train_sharp/216/00000096.png",
+      "crc32": "bf0d886a"
+    },
+    {
+      "name": "train/train_sharp/216/00000097.png",
+      "crc32": "bb41504c"
+    },
+    {
+      "name": "train/train_sharp/216/00000098.png",
+      "crc32": "61de534e"
+    },
+    {
+      "name": "train/train_sharp/216/00000099.png",
+      "crc32": "65751009"
+    },
+    {
+      "name": "train/train_sharp/238/00000000.png",
+      "crc32": "3521512f"
+    },
+    {
+      "name": "train/train_sharp/238/00000001.png",
+      "crc32": "b34bc60d"
+    },
+    {
+      "name": "train/train_sharp/238/00000002.png",
+      "crc32": "5c5e666f"
+    },
+    {
+      "name": "train/train_sharp/238/00000003.png",
+      "crc32": "4c1b8da7"
+    },
+    {
+      "name": "train/train_sharp/238/00000012.png",
+      "crc32": "337f32f8"
+    },
+    {
+      "name": "train/train_sharp/238/00000013.png",
+      "crc32": "df8680f8"
+    },
+    {
+      "name": "train/train_sharp/238/00000014.png",
+      "crc32": "d9ad6de6"
+    },
+    {
+      "name": "train/train_sharp/238/00000015.png",
+      "crc32": "44447b1b"
+    },
+    {
+      "name": "train/train_sharp/238/00000028.png",
+      "crc32": "f09950f5"
+    },
+    {
+      "name": "train/train_sharp/238/00000029.png",
+      "crc32": "88bc32bb"
+    },
+    {
+      "name": "train/train_sharp/238/00000030.png",
+      "crc32": "c541286b"
+    },
+    {
+      "name": "train/train_sharp/238/00000031.png",
+      "crc32": "a19f2903"
+    },
+    {
+      "name": "train/train_sharp/238/00000040.png",
+      "crc32": "ca6122d6"
+    },
+    {
+      "name": "train/train_sharp/238/00000041.png",
+      "crc32": "0ce12548"
+    },
+    {
+      "name": "train/train_sharp/238/00000042.png",
+      "crc32": "6bb6bfbc"
+    },
+    {
+      "name": "train/train_sharp/238/00000043.png",
+      "crc32": "c853d7ea"
+    },
+    {
+      "name": "train/train_sharp/238/00000056.png",
+      "crc32": "0ddc9ef4"
+    },
+    {
+      "name": "train/train_sharp/238/00000057.png",
+      "crc32": "bd8ec775"
+    },
+    {
+      "name": "train/train_sharp/238/00000058.png",
+      "crc32": "fbeff930"
+    },
+    {
+      "name": "train/train_sharp/238/00000059.png",
+      "crc32": "d621b3e6"
+    },
+    {
+      "name": "train/train_sharp/238/00000068.png",
+      "crc32": "dfc2c634"
+    },
+    {
+      "name": "train/train_sharp/238/00000069.png",
+      "crc32": "001e48fe"
+    },
+    {
+      "name": "train/train_sharp/238/00000070.png",
+      "crc32": "3ae56cae"
+    },
+    {
+      "name": "train/train_sharp/238/00000071.png",
+      "crc32": "d5257cc1"
+    },
+    {
+      "name": "train/train_sharp/238/00000084.png",
+      "crc32": "89a3343d"
+    },
+    {
+      "name": "train/train_sharp/238/00000085.png",
+      "crc32": "fc99ee3b"
+    },
+    {
+      "name": "train/train_sharp/238/00000086.png",
+      "crc32": "fd54a138"
+    },
+    {
+      "name": "train/train_sharp/238/00000087.png",
+      "crc32": "042d114d"
+    },
+    {
+      "name": "train/train_sharp/238/00000096.png",
+      "crc32": "ea9e08b5"
+    },
+    {
+      "name": "train/train_sharp/238/00000097.png",
+      "crc32": "94607248"
+    },
+    {
+      "name": "train/train_sharp/238/00000098.png",
+      "crc32": "c2fad47c"
+    },
+    {
+      "name": "train/train_sharp/238/00000099.png",
+      "crc32": "80868557"
+    }
+  ]
+}

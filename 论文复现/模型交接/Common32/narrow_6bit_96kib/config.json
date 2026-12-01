@@ -1,0 +1,21 @@
+{
+  "model_variant": "mstvsclike_common32",
+  "bits": 6,
+  "payload_bytes_per_gop": 98304,
+  "checkpoint_sha256": "8ecfccf0004d46e5022c2881f376652fa3729d60cebd38c76f25bbefafb6570c",
+  "shape": [
+    "B",
+    4,
+    3,
+    256,
+    256
+  ],
+  "preprocessing": "aspect-ratio resize to fit 256×256, center zero pad, RGB float32 divided by 255; mask padding out of scores",
+  "quantization": {
+    "kind": "uniform",
+    "min": -1,
+    "max": 1,
+    "eval": "clamp and round; no extra normalize immediately before quantization"
+  },
+  "inference_entry": "../../../当前实现/tools/stage1_codec.py"
+}

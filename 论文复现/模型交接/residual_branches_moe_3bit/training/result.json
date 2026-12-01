@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "final": {
+    "epoch": 15,
+    "updates": 2820,
+    "train_noise_mse": 0.006695188366652777,
+    "train_aux": 1.000564019004504,
+    "elapsed_seconds": 16072.700549399997,
+    "val_rounded": {
+      "mse": 0.007557976295056528,
+      "psnr_db": 21.21594474544208,
+      "gops": 750,
+      "pixels": 589824000,
+      "quantization": "clamp and round 3bit"
+    }
+  },
+  "best_val_mse": 0.007557976295056528,
+  "optimizer_updates": 2820,
+  "best_scope": "current_run_including_initial_or_resume_start"
+}

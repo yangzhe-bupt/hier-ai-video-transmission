@@ -1,0 +1,137 @@
+{
+  "packet_loss": 0,
+  "results": [
+    {
+      "video": "03.mp4",
+      "start_frame": 8976,
+      "model": "initial",
+      "checkpoint": "D:\\学习与项目\\学习代码\\Conquering\\outputs\\REDS\\mstvsclike_common32_wide_full_ft5e6\\20261130_130550\\training\\20261130_130609_514909\\mstvsclike_common32_wide_detail\\best.pt",
+      "gops_at_or_above_27_db": 0,
+      "mse": 0.002731291602671801,
+      "psnr_db": 25.63631930519117,
+      "gops": 24,
+      "p05_gop_psnr_db": 25.421392861610446,
+      "high_motion_psnr_db": 25.59459357569061,
+      "source": {
+        "kind": "video",
+        "path": "D:\\学习与项目\\学习代码\\Conquering\\data\\03.mp4",
+        "reported_source_frames": 10333,
+        "fps": 59.48752720602698,
+        "first_source_frame": 8976,
+        "processed_frames": 96,
+        "preprocessing": "aspect-ratio resize and pad to 256x256",
+        "psnr_region": "valid resized RGB pixels"
+      }
+    },
+    {
+      "video": "03.mp4",
+      "start_frame": 8976,
+      "model": "rgb_only",
+      "checkpoint": "D:\\学习与项目\\学习代码\\Conquering\\outputs\\REDS\\mstvsclike_common32_wide_feature_distillation\\20261201_010418_810809\\rgb_only\\best.pt",
+      "gops_at_or_above_27_db": 0,
+      "mse": 0.002696467117330198,
+      "psnr_db": 25.69204871444471,
+      "gops": 24,
+      "p05_gop_psnr_db": 25.47861370072692,
+      "high_motion_psnr_db": 25.650001601852832,
+      "source": {
+        "kind": "video",
+        "path": "D:\\学习与项目\\学习代码\\Conquering\\data\\03.mp4",
+        "reported_source_frames": 10333,
+        "fps": 59.48752720602698,
+        "first_source_frame": 8976,
+        "processed_frames": 96,
+        "preprocessing": "aspect-ratio resize and pad to 256x256",
+        "psnr_region": "valid resized RGB pixels"
+      }
+    },
+    {
+      "video": "03.mp4",
+      "start_frame": 8976,
+      "model": "distilled",
+      "checkpoint": "D:\\学习与项目\\学习代码\\Conquering\\outputs\\REDS\\mstvsclike_common32_wide_feature_distillation\\20261201_010418_810809\\distilled\\best.pt",
+      "gops_at_or_above_27_db": 0,
+      "mse": 0.0027116391851847907,
+      "psnr_db": 25.667680988418965,
+      "gops": 24,
+      "p05_gop_psnr_db": 25.45211810864876,
+      "high_motion_psnr_db": 25.62407426581297,
+      "source": {
+        "kind": "video",
+        "path": "D:\\学习与项目\\学习代码\\Conquering\\data\\03.mp4",
+        "reported_source_frames": 10333,
+        "fps": 59.48752720602698,
+        "first_source_frame": 8976,
+        "processed_frames": 96,
+        "preprocessing": "aspect-ratio resize and pad to 256x256",
+        "psnr_region": "valid resized RGB pixels"
+      }
+    },
+    {
+      "video": "mobile_cif.y4m",
+      "start_frame": 0,
+      "model": "initial",
+      "checkpoint": "D:\\学习与项目\\学习代码\\Conquering\\outputs\\REDS\\mstvsclike_common32_wide_full_ft5e6\\20261130_130550\\training\\20261130_130609_514909\\mstvsclike_common32_wide_detail\\best.pt",
+      "gops_at_or_above_27_db": 0,
+      "mse": 0.004001795992575768,
+      "psnr_db": 23.977450550193783,
+      "gops": 75,
+      "p05_gop_psnr_db": 23.300387115307405,
+      "high_motion_psnr_db": 24.00354571510905,
+      "source": {
+        "kind": "video",
+        "path": "D:\\Datasets\\Xiph\\derf_cif\\mobile_cif.y4m",
+        "reported_source_frames": 300,
+        "fps": 29.97002997002997,
+        "first_source_frame": 0,
+        "processed_frames": 300,
+        "preprocessing": "aspect-ratio resize and pad to 256x256",
+        "psnr_region": "valid resized RGB pixels"
+      }
+    },
+    {
+      "video": "mobile_cif.y4m",
+      "start_frame": 0,
+      "model": "rgb_only",
+      "checkpoint": "D:\\学习与项目\\学习代码\\Conquering\\outputs\\REDS\\mstvsclike_common32_wide_feature_distillation\\20261201_010418_810809\\rgb_only\\best.pt",
+      "gops_at_or_above_27_db": 0,
+      "mse": 0.0039351510390138065,
+      "psnr_db": 24.050385938890614,
+      "gops": 75,
+      "p05_gop_psnr_db": 23.36617204920401,
+      "high_motion_psnr_db": 24.073450482726443,
+      "source": {
+        "kind": "video",
+        "path": "D:\\Datasets\\Xiph\\derf_cif\\mobile_cif.y4m",
+        "reported_source_frames": 300,
+        "fps": 29.97002997002997,
+        "first_source_frame": 0,
+        "processed_frames": 300,
+        "preprocessing": "aspect-ratio resize and pad to 256x256",
+        "psnr_region": "valid resized RGB pixels"
+      }
+    },
+    {
+      "video": "mobile_cif.y4m",
+      "start_frame": 0,
+      "model": "distilled",
+      "checkpoint": "D:\\学习与项目\\学习代码\\Conquering\\outputs\\REDS\\mstvsclike_common32_wide_feature_distillation\\20261201_010418_810809\\distilled\\best.pt",
+      "gops_at_or_above_27_db": 0,
+      "mse": 0.003951968343857817,
+      "psnr_db": 24.031865428655156,
+      "gops": 75,
+      "p05_gop_psnr_db": 23.34583808332607,
+      "high_motion_psnr_db": 24.055160044761145,
+      "source": {
+        "kind": "video",
+        "path": "D:\\Datasets\\Xiph\\derf_cif\\mobile_cif.y4m",
+        "reported_source_frames": 300,
+        "fps": 29.97002997002997,
+        "first_source_frame": 0,
+        "processed_frames": 300,
+        "preprocessing": "aspect-ratio resize and pad to 256x256",
+        "psnr_region": "valid resized RGB pixels"
+      }
+    }
+  ]
+}

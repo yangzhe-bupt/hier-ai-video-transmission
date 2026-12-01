@@ -1,0 +1,441 @@
+{
+  "source": "https://hf-mirror.com/datasets/snah/REDS/resolve/main/val_sharp.zip?download=true",
+  "source_bytes": 4273865704,
+  "split": "val",
+  "gops": {
+    "001": [
+      0,
+      96
+    ],
+    "004": [
+      0,
+      96
+    ],
+    "006": [
+      0,
+      96
+    ],
+    "009": [
+      0,
+      96
+    ],
+    "010": [
+      0,
+      96
+    ],
+    "014": [
+      0,
+      96
+    ],
+    "015": [
+      0,
+      96
+    ],
+    "019": [
+      0,
+      96
+    ],
+    "020": [
+      0,
+      96
+    ],
+    "023": [
+      0,
+      96
+    ],
+    "025": [
+      0,
+      96
+    ],
+    "028": [
+      0,
+      96
+    ]
+  },
+  "frames": [
+    {
+      "name": "val/val_sharp/001/00000000.png",
+      "crc32": "5f4c2f70"
+    },
+    {
+      "name": "val/val_sharp/001/00000001.png",
+      "crc32": "299aeb4d"
+    },
+    {
+      "name": "val/val_sharp/001/00000002.png",
+      "crc32": "80b22d6b"
+    },
+    {
+      "name": "val/val_sharp/001/00000003.png",
+      "crc32": "ce18bfce"
+    },
+    {
+      "name": "val/val_sharp/001/00000096.png",
+      "crc32": "0a410486"
+    },
+    {
+      "name": "val/val_sharp/001/00000097.png",
+      "crc32": "4cb91f42"
+    },
+    {
+      "name": "val/val_sharp/001/00000098.png",
+      "crc32": "8212927b"
+    },
+    {
+      "name": "val/val_sharp/001/00000099.png",
+      "crc32": "485fd345"
+    },
+    {
+      "name": "val/val_sharp/004/00000000.png",
+      "crc32": "2b6f9530"
+    },
+    {
+      "name": "val/val_sharp/004/00000001.png",
+      "crc32": "e1ff8757"
+    },
+    {
+      "name": "val/val_sharp/004/00000002.png",
+      "crc32": "bd0793bb"
+    },
+    {
+      "name": "val/val_sharp/004/00000003.png",
+      "crc32": "7e91d92c"
+    },
+    {
+      "name": "val/val_sharp/004/00000096.png",
+      "crc32": "ae7b49fc"
+    },
+    {
+      "name": "val/val_sharp/004/00000097.png",
+      "crc32": "15191ab2"
+    },
+    {
+      "name": "val/val_sharp/004/00000098.png",
+      "crc32": "ef4b2998"
+    },
+    {
+      "name": "val/val_sharp/004/00000099.png",
+      "crc32": "8eafef92"
+    },
+    {
+      "name": "val/val_sharp/006/00000000.png",
+      "crc32": "e758b742"
+    },
+    {
+      "name": "val/val_sharp/006/00000001.png",
+      "crc32": "08e0c206"
+    },
+    {
+      "name": "val/val_sharp/006/00000002.png",
+      "crc32": "bcec24cf"
+    },
+    {
+      "name": "val/val_sharp/006/00000003.png",
+      "crc32": "1cc718ff"
+    },
+    {
+      "name": "val/val_sharp/006/00000096.png",
+      "crc32": "f21632bf"
+    },
+    {
+      "name": "val/val_sharp/006/00000097.png",
+      "crc32": "4cd7c722"
+    },
+    {
+      "name": "val/val_sharp/006/00000098.png",
+      "crc32": "17929f8e"
+    },
+    {
+      "name": "val/val_sharp/006/00000099.png",
+      "crc32": "2a720949"
+    },
+    {
+      "name": "val/val_sharp/009/00000000.png",
+      "crc32": "3c8219c1"
+    },
+    {
+      "name": "val/val_sharp/009/00000001.png",
+      "crc32": "1d2407e9"
+    },
+    {
+      "name": "val/val_sharp/009/00000002.png",
+      "crc32": "bc393924"
+    },
+    {
+      "name": "val/val_sharp/009/00000003.png",
+      "crc32": "d3f03f68"
+    },
+    {
+      "name": "val/val_sharp/009/00000096.png",
+      "crc32": "3c776376"
+    },
+    {
+      "name": "val/val_sharp/009/00000097.png",
+      "crc32": "e36d7178"
+    },
+    {
+      "name": "val/val_sharp/009/00000098.png",
+      "crc32": "f0f3be3c"
+    },
+    {
+      "name": "val/val_sharp/009/00000099.png",
+      "crc32": "12a6d970"
+    },
+    {
+      "name": "val/val_sharp/010/00000000.png",
+      "crc32": "09c2258d"
+    },
+    {
+      "name": "val/val_sharp/010/00000001.png",
+      "crc32": "b207ef4a"
+    },
+    {
+      "name": "val/val_sharp/010/00000002.png",
+      "crc32": "45e3df52"
+    },
+    {
+      "name": "val/val_sharp/010/00000003.png",
+      "crc32": "2cea7dec"
+    },
+    {
+      "name": "val/val_sharp/010/00000096.png",
+      "crc32": "8910e729"
+    },
+    {
+      "name": "val/val_sharp/010/00000097.png",
+      "crc32": "fc60711e"
+    },
+    {
+      "name": "val/val_sharp/010/00000098.png",
+      "crc32": "cd3e1b59"
+    },
+    {
+      "name": "val/val_sharp/010/00000099.png",
+      "crc32": "c1cab003"
+    },
+    {
+      "name": "val/val_sharp/014/00000000.png",
+      "crc32": "ae5f0fcb"
+    },
+    {
+      "name": "val/val_sharp/014/00000001.png",
+      "crc32": "a7dc2526"
+    },
+    {
+      "name": "val/val_sharp/014/00000002.png",
+      "crc32": "1fa7732f"
+    },
+    {
+      "name": "val/val_sharp/014/00000003.png",
+      "crc32": "7735a16d"
+    },
+    {
+      "name": "val/val_sharp/014/00000096.png",
+      "crc32": "ff5cd4ef"
+    },
+    {
+      "name": "val/val_sharp/014/00000097.png",
+      "crc32": "75a66d68"
+    },
+    {
+      "name": "val/val_sharp/014/00000098.png",
+      "crc32": "dedef4d6"
+    },
+    {
+      "name": "val/val_sharp/014/00000099.png",
+      "crc32": "b9f5a5e3"
+    },
+    {
+      "name": "val/val_sharp/015/00000000.png",
+      "crc32": "4756633d"
+    },
+    {
+      "name": "val/val_sharp/015/00000001.png",
+      "crc32": "d9867753"
+    },
+    {
+      "name": "val/val_sharp/015/00000002.png",
+      "crc32": "2ef931ed"
+    },
+    {
+      "name": "val/val_sharp/015/00000003.png",
+      "crc32": "d3764a80"
+    },
+    {
+      "name": "val/val_sharp/015/00000096.png",
+      "crc32": "23e8f196"
+    },
+    {
+      "name": "val/val_sharp/015/00000097.png",
+      "crc32": "9d5ca62d"
+    },
+    {
+      "name": "val/val_sharp/015/00000098.png",
+      "crc32": "ad3523f6"
+    },
+    {
+      "name": "val/val_sharp/015/00000099.png",
+      "crc32": "51d59c6b"
+    },
+    {
+      "name": "val/val_sharp/019/00000000.png",
+      "crc32": "419633bc"
+    },
+    {
+      "name": "val/val_sharp/019/00000001.png",
+      "crc32": "e7c9bbbd"
+    },
+    {
+      "name": "val/val_sharp/019/00000002.png",
+      "crc32": "0be64c00"
+    },
+    {
+      "name": "val/val_sharp/019/00000003.png",
+      "crc32": "5a7a0755"
+    },
+    {
+      "name": "val/val_sharp/019/00000096.png",
+      "crc32": "652209d5"
+    },
+    {
+      "name": "val/val_sharp/019/00000097.png",
+      "crc32": "f9e99850"
+    },
+    {
+      "name": "val/val_sharp/019/00000098.png",
+      "crc32": "3f95c642"
+    },
+    {
+      "name": "val/val_sharp/019/00000099.png",
+      "crc32": "350177ef"
+    },
+    {
+      "name": "val/val_sharp/020/00000000.png",
+      "crc32": "b3de0e04"
+    },
+    {
+      "name": "val/val_sharp/020/00000001.png",
+      "crc32": "6605482f"
+    },
+    {
+      "name": "val/val_sharp/020/00000002.png",
+      "crc32": "3614642e"
+    },
+    {
+      "name": "val/val_sharp/020/00000003.png",
+      "crc32": "c8a55965"
+    },
+    {
+      "name": "val/val_sharp/020/00000096.png",
+      "crc32": "f6026102"
+    },
+    {
+      "name": "val/val_sharp/020/00000097.png",
+      "crc32": "7ea4d052"
+    },
+    {
+      "name": "val/val_sharp/020/00000098.png",
+      "crc32": "455b5d4f"
+    },
+    {
+      "name": "val/val_sharp/020/00000099.png",
+      "crc32": "6cb02d5f"
+    },
+    {
+      "name": "val/val_sharp/023/00000000.png",
+      "crc32": "069efc8a"
+    },
+    {
+      "name": "val/val_sharp/023/00000001.png",
+      "crc32": "8d18ed2b"
+    },
+    {
+      "name": "val/val_sharp/023/00000002.png",
+      "crc32": "90481c0c"
+    },
+    {
+      "name": "val/val_sharp/023/00000003.png",
+      "crc32": "dfab140a"
+    },
+    {
+      "name": "val/val_sharp/023/00000096.png",
+      "crc32": "6c7f3c79"
+    },
+    {
+      "name": "val/val_sharp/023/00000097.png",
+      "crc32": "a3c1c580"
+    },
+    {
+      "name": "val/val_sharp/023/00000098.png",
+      "crc32": "2699d9f4"
+    },
+    {
+      "name": "val/val_sharp/023/00000099.png",
+      "crc32": "a44993d9"
+    },
+    {
+      "name": "val/val_sharp/025/00000000.png",
+      "crc32": "a7c4a874"
+    },
+    {
+      "name": "val/val_sharp/025/00000001.png",
+      "crc32": "ee8225af"
+    },
+    {
+      "name": "val/val_sharp/025/00000002.png",
+      "crc32": "d8edb9ea"
+    },
+    {
+      "name": "val/val_sharp/025/00000003.png",
+      "crc32": "42b4698a"
+    },
+    {
+      "name": "val/val_sharp/025/00000096.png",
+      "crc32": "81672b26"
+    },
+    {
+      "name": "val/val_sharp/025/00000097.png",
+      "crc32": "2984733f"
+    },
+    {
+      "name": "val/val_sharp/025/00000098.png",
+      "crc32": "b2c8aa49"
+    },
+    {
+      "name": "val/val_sharp/025/00000099.png",
+      "crc32": "debd419c"
+    },
+    {
+      "name": "val/val_sharp/028/00000000.png",
+      "crc32": "f2efb419"
+    },
+    {
+      "name": "val/val_sharp/028/00000001.png",
+      "crc32": "f415eebc"
+    },
+    {
+      "name": "val/val_sharp/028/00000002.png",
+      "crc32": "73846334"
+    },
+    {
+      "name": "val/val_sharp/028/00000003.png",
+      "crc32": "01895c33"
+    },
+    {
+      "name": "val/val_sharp/028/00000096.png",
+      "crc32": "d475b0e9"
+    },
+    {
+      "name": "val/val_sharp/028/00000097.png",
+      "crc32": "df756d78"
+    },
+    {
+      "name": "val/val_sharp/028/00000098.png",
+      "crc32": "892ebb4d"
+    },
+    {
+      "name": "val/val_sharp/028/00000099.png",
+      "crc32": "c1c8c5fd"
+    }
+  ]
+}

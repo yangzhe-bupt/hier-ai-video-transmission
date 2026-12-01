@@ -1,0 +1,46 @@
+{
+  "model_variant": "residual_branches_moe_3bit",
+  "checkpoint_sha256": "b77d15cafdc65bf1b2dbfa1b073ab0422643a5416284591caeae384fd9cc4224",
+  "frames": 16,
+  "fps": 24.0,
+  "quantized_shapes_btchw": {
+    "common": [
+      1,
+      1,
+      120,
+      8,
+      8
+    ],
+    "individual": [
+      1,
+      4,
+      144,
+      4,
+      4
+    ]
+  },
+  "gops": [
+    {
+      "start_frame": 0,
+      "psnr_db": 21.25625879104998
+    },
+    {
+      "start_frame": 4,
+      "psnr_db": 21.30444297656045
+    },
+    {
+      "start_frame": 8,
+      "psnr_db": 21.267035861306724
+    },
+    {
+      "start_frame": 12,
+      "psnr_db": 21.291572043318133
+    }
+  ],
+  "psnr_db": 21.279785313606542,
+  "metric": "RGB float32 center crop, pooled MSE before MP4 encoding",
+  "device": "cpu",
+  "python": "3.11.17",
+  "torch": "2.6.0+cu124",
+  "opencv": "5.0.0"
+}

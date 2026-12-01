@@ -1,0 +1,24 @@
+{
+  "checkpoint": "D:\\学习与项目\\学习代码\\Conquering\\outputs\\step46_reds_multivideo_ablation\\residual_branches_moe_3bit\\20261126_064623_466927\\best.pt",
+  "epoch": 15,
+  "variant": "residual_branches_moe_3bit",
+  "metrics": {
+    "val": {
+      "mse": 0.007557976328601312,
+      "psnr_db": 21.21594472616666,
+      "gops": 750,
+      "total_gops": 750,
+      "scope": "full",
+      "passed25": 79
+    }
+  },
+  "quantization": "clamp/round 3bit",
+  "sample_every": 1,
+  "crop": "fixed_center_256_RGB",
+  "optimizer_updates": 0,
+  "val_reproduction_delta_db": -1.92754185945887e-08,
+  "weights_unchanged": true,
+  "checkpoint_unchanged": true,
+  "device": "cuda",
+  "note": "Different latent sizes/quantization: diagnostic comparison, not rate-matched; old weights must not be relabeled postadd."
+}

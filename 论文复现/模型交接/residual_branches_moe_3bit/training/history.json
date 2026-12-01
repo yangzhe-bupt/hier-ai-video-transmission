@@ -1,0 +1,212 @@
+[
+  {
+    "epoch": 1,
+    "updates": 188,
+    "train_noise_mse": 0.0304367669277514,
+    "train_aux": 1.0126723964214326,
+    "elapsed_seconds": 1063.7614057000028,
+    "val_rounded": {
+      "mse": 0.016350276364573764,
+      "psnr_db": 17.864749021721963,
+      "gops": 750,
+      "pixels": 589824000,
+      "quantization": "clamp and round 3bit"
+    }
+  },
+  {
+    "epoch": 2,
+    "updates": 376,
+    "train_noise_mse": 0.01336093273277705,
+    "train_aux": 1.002059416214625,
+    "elapsed_seconds": 2129.140310499999,
+    "val_rounded": {
+      "mse": 0.013664468784653994,
+      "psnr_db": 18.64407247131057,
+      "gops": 750,
+      "pixels": 589824000,
+      "quantization": "clamp and round 3bit"
+    }
+  },
+  {
+    "epoch": 3,
+    "updates": 564,
+    "train_noise_mse": 0.011588784425985068,
+    "train_aux": 1.0014125675360361,
+    "elapsed_seconds": 3196.0397034999987,
+    "val_rounded": {
+      "mse": 0.012530226957089274,
+      "psnr_db": 19.020410626595737,
+      "gops": 750,
+      "pixels": 589824000,
+      "quantization": "clamp and round 3bit"
+    }
+  },
+  {
+    "epoch": 4,
+    "updates": 752,
+    "train_noise_mse": 0.010089446146662037,
+    "train_aux": 1.0012666165033977,
+    "elapsed_seconds": 4265.117314199997,
+    "val_rounded": {
+      "mse": 0.011210465316642168,
+      "psnr_db": 19.50376360620372,
+      "gops": 750,
+      "pixels": 589824000,
+      "quantization": "clamp and round 3bit"
+    }
+  },
+  {
+    "epoch": 5,
+    "updates": 940,
+    "train_noise_mse": 0.009216134957658748,
+    "train_aux": 1.001098521153132,
+    "elapsed_seconds": 5332.243524800004,
+    "val_rounded": {
+      "mse": 0.01050961346758549,
+      "psnr_db": 19.78413256567541,
+      "gops": 750,
+      "pixels": 589824000,
+      "quantization": "clamp and round 3bit"
+    }
+  },
+  {
+    "epoch": 6,
+    "updates": 1128,
+    "train_noise_mse": 0.008746275862523665,
+    "train_aux": 1.0010404417117438,
+    "elapsed_seconds": 6400.319086900003,
+    "val_rounded": {
+      "mse": 0.00981178818163511,
+      "psnr_db": 20.08251835979308,
+      "gops": 750,
+      "pixels": 589824000,
+      "quantization": "clamp and round 3bit"
+    }
+  },
+  {
+    "epoch": 7,
+    "updates": 1316,
+    "train_noise_mse": 0.008237753754481674,
+    "train_aux": 1.0009876171747842,
+    "elapsed_seconds": 7467.819271799999,
+    "val_rounded": {
+      "mse": 0.00923695397811992,
+      "psnr_db": 20.34471220185557,
+      "gops": 750,
+      "pixels": 589824000,
+      "quantization": "clamp and round 3bit"
+    }
+  },
+  {
+    "epoch": 8,
+    "updates": 1504,
+    "train_noise_mse": 0.007831908205524088,
+    "train_aux": 1.0008248965740203,
+    "elapsed_seconds": 8536.251475199999,
+    "val_rounded": {
+      "mse": 0.008819324341137105,
+      "psnr_db": 20.545646854073773,
+      "gops": 750,
+      "pixels": 589824000,
+      "quantization": "clamp and round 3bit"
+    }
+  },
+  {
+    "epoch": 9,
+    "updates": 1692,
+    "train_noise_mse": 0.007480101412938287,
+    "train_aux": 1.000847139755885,
+    "elapsed_seconds": 9603.872033300002,
+    "val_rounded": {
+      "mse": 0.008596303508395804,
+      "psnr_db": 20.65688259339907,
+      "gops": 750,
+      "pixels": 589824000,
+      "quantization": "clamp and round 3bit"
+    }
+  },
+  {
+    "epoch": 10,
+    "updates": 1880,
+    "train_noise_mse": 0.00718866689891244,
+    "train_aux": 1.0008750693003337,
+    "elapsed_seconds": 10670.995210000001,
+    "val_rounded": {
+      "mse": 0.008259345176833448,
+      "psnr_db": 20.83054383352863,
+      "gops": 750,
+      "pixels": 589824000,
+      "quantization": "clamp and round 3bit"
+    }
+  },
+  {
+    "epoch": 11,
+    "updates": 2068,
+    "train_noise_mse": 0.007130814807334294,
+    "train_aux": 1.0006821723779042,
+    "elapsed_seconds": 11739.435588100001,
+    "val_rounded": {
+      "mse": 0.008100507578760654,
+      "psnr_db": 20.914877673252533,
+      "gops": 750,
+      "pixels": 589824000,
+      "quantization": "clamp and round 3bit"
+    }
+  },
+  {
+    "epoch": 12,
+    "updates": 2256,
+    "train_noise_mse": 0.007061251158670833,
+    "train_aux": 1.0007274644374848,
+    "elapsed_seconds": 12807.579678399998,
+    "val_rounded": {
+      "mse": 0.007980578057722705,
+      "psnr_db": 20.97965650229858,
+      "gops": 750,
+      "pixels": 589824000,
+      "quantization": "clamp and round 3bit"
+    }
+  },
+  {
+    "epoch": 13,
+    "updates": 2444,
+    "train_noise_mse": 0.0069213291913426175,
+    "train_aux": 1.0006946770747502,
+    "elapsed_seconds": 13873.859118699998,
+    "val_rounded": {
+      "mse": 0.007873595554735794,
+      "psnr_db": 21.03826897503332,
+      "gops": 750,
+      "pixels": 589824000,
+      "quantization": "clamp and round 3bit"
+    }
+  },
+  {
+    "epoch": 14,
+    "updates": 2632,
+    "train_noise_mse": 0.006790877064689994,
+    "train_aux": 1.0008099508285522,
+    "elapsed_seconds": 14942.555364799999,
+    "val_rounded": {
+      "mse": 0.007721915332104132,
+      "psnr_db": 21.12274964561433,
+      "gops": 750,
+      "pixels": 589824000,
+      "quantization": "clamp and round 3bit"
+    }
+  },
+  {
+    "epoch": 15,
+    "updates": 2820,
+    "train_noise_mse": 0.006695188366652777,
+    "train_aux": 1.000564019004504,
+    "elapsed_seconds": 16072.700549399997,
+    "val_rounded": {
+      "mse": 0.007557976295056528,
+      "psnr_db": 21.21594474544208,
+      "gops": 750,
+      "pixels": 589824000,
+      "quantization": "clamp and round 3bit"
+    }
+  }
+]

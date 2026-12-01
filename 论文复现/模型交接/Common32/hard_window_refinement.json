@@ -1,0 +1,51 @@
+{
+  "variant": "mstvsclike_common32_wide_detail",
+  "checkpoint": "D:\\学习与项目\\学习代码\\Conquering\\outputs\\REDS\\mstvsclike_common32_wide_full_ft5e6\\20261130_130550\\training\\20261130_130609_514909\\mstvsclike_common32_wide_detail\\best.pt",
+  "source": {
+    "kind": "video",
+    "path": "D:\\学习与项目\\学习代码\\Conquering\\data\\03.mp4",
+    "reported_source_frames": 10333,
+    "fps": 59.48752720602698,
+    "first_source_frame": 8976,
+    "processed_frames": 96,
+    "preprocessing": "aspect-ratio resize and pad to 256x256",
+    "psnr_region": "valid resized RGB pixels"
+  },
+  "packet_loss": 0,
+  "bits": 6,
+  "refine_lr": 0.05,
+  "results": {
+    "direct": {
+      "psnr_db": 25.63631930519117,
+      "p05_gop_psnr_db": 25.421392861610446,
+      "latent_bytes_per_gop": 196608,
+      "gops": 24,
+      "gops_ge_27": 0,
+      "median_decode_and_search_seconds": 0.012790649998351
+    },
+    "step_16": {
+      "psnr_db": 27.52848154928623,
+      "p05_gop_psnr_db": 27.323593670261314,
+      "latent_bytes_per_gop": 196608,
+      "gops": 24,
+      "gops_ge_27": 24,
+      "median_decode_and_search_seconds": 0.5015363999991678
+    },
+    "step_48": {
+      "psnr_db": 28.136144230144655,
+      "p05_gop_psnr_db": 27.929024632164786,
+      "latent_bytes_per_gop": 196608,
+      "gops": 24,
+      "gops_ge_27": 24,
+      "median_decode_and_search_seconds": 1.4754691499983892
+    },
+    "step_96": {
+      "psnr_db": 28.321757175476048,
+      "p05_gop_psnr_db": 28.115851439882157,
+      "latent_bytes_per_gop": 196608,
+      "gops": 24,
+      "gops_ge_27": 24,
+      "median_decode_and_search_seconds": 2.94305919999897
+    }
+  }
+}

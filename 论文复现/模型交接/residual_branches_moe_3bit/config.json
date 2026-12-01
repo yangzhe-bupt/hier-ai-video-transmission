@@ -1,0 +1,46 @@
+{
+  "model_variant": "residual_branches_moe_3bit",
+  "factory": "source/tools/40_residual_full_codec.py::factory",
+  "checkpoint": "best.pt",
+  "checkpoint_sha256": "b77d15cafdc65bf1b2dbfa1b073ab0422643a5416284591caeae384fd9cc4224",
+  "state_dict_key": "model",
+  "epoch": 15,
+  "optimizer_updates": 2820,
+  "includes_optimizer_state": true,
+  "input": {
+    "layout": "BTCHW",
+    "shape": ["B", 4, 3, 256, 256],
+    "gop": "4 consecutive frames, non-overlapping",
+    "training_crop": "one shared 256x256 random crop per GOP",
+    "inference_crop": "256x256 center crop on each frame, no resizing",
+    "color": "RGB",
+    "dtype": "float32",
+    "range": [0, 1],
+    "normalization": "divide decoded uint8 by 255"
+  },
+  "architecture": {
+    "spatial_encoder": "hierarchical 2D Swin",
+    "temporal_codec": "3D Swin with residual groups and MoE",
+    "moe_experts": 4,
+    "moe_top_k": 2,
+    "output_activation": "sigmoid",
+    "common_shape": ["B", 1, 120, 8, 8],
+    "individual_shape": ["B", 4, 144, 4, 4],
+    "feature_bytes_per_gop_if_packed_at_3bit": 6336
+  },
+  "quantization": {
+    "target": "common and individual latent features",
+    "bits": 3,
+    "range": [-1, 1],
+    "step": 0.2857142857142857,
+    "extra_prequantization_normalization": false,
+    "inference_code": "round((clamp(z, -1, 1) + 1) / (2/7))",
+    "inverse": "code * (2/7) - 1",
+    "training": "clamp then uniform noise of half a quantization step in either direction"
+  },
+  "validation": {"dataset": "Official REDS Sharp validation", "gops": 750, "psnr_db": 21.21594472616666},
+  "training_commit": null,
+  "matching_repository_commit": "cdd0d8ff80641731194f30a9dcfbc0fead4628fc",
+  "training_source": "source/",
+  "source_hashes": "source_manifest.json"
+}

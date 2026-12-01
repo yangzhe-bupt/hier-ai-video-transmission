@@ -1,0 +1,29 @@
+{
+  "best_epoch": 8,
+  "results": [
+    {
+      "nominal_loss": 0.0,
+      "gops": 60,
+      "zero_fill_psnr_db": 31.512461178452156,
+      "recovered_psnr_db": 31.512461178452156,
+      "gain_db": 0.0,
+      "recovered_mse": 0.0007059173923599419
+    },
+    {
+      "nominal_loss": 0.1,
+      "gops": 60,
+      "zero_fill_psnr_db": 27.82450151248353,
+      "recovered_psnr_db": 29.169946392907026,
+      "gain_db": 1.3454448804234964,
+      "recovered_mse": 0.0012106130766478351
+    },
+    {
+      "nominal_loss": 0.2,
+      "gops": 60,
+      "zero_fill_psnr_db": 25.210988162102524,
+      "recovered_psnr_db": 27.574081813388673,
+      "gain_db": 2.3630936512861496,
+      "recovered_mse": 0.0017482028288821666
+    }
+  ]
+}
