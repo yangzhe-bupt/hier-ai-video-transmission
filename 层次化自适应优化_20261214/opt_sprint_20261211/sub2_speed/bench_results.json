@@ -1,0 +1,94 @@
+{
+  "evidence_kind": "sub2_speed_inference_engine",
+  "baseline_ms_per_frame": 54.11,
+  "realtime_line_ms": 41.67,
+  "bits": 3,
+  "onnx_path": "E:\\PING_6G_AI_Codec_20261209\\opt_sprint_20261211\\sub2_speed\\decoder.onnx",
+  "limit": "single CPU platform; model weights unchanged; LPIPS=NA",
+  "smoke": {
+    "ok": true,
+    "out_shape": [
+      1,
+      4,
+      3,
+      256,
+      256
+    ],
+    "mae": 4.4441907931513924e-08,
+    "max_abs_diff": 2.980232238769531e-07,
+    "note": "onnx fp32 vs pytorch fp32; mae<5e-3 gate"
+  },
+  "engines": {
+    "ort_t2": {
+      "mean_ms": 118.158,
+      "p95_ms": 145.11,
+      "samples": 20,
+      "threads": 2,
+      "speedup_vs_54_11": 0.458
+    },
+    "ort_t4": {
+      "mean_ms": 83.398,
+      "p95_ms": 115.031,
+      "samples": 20,
+      "threads": 4,
+      "speedup_vs_54_11": 0.649
+    },
+    "ort_t8": {
+      "mean_ms": 75.263,
+      "p95_ms": 107.821,
+      "samples": 20,
+      "threads": 8,
+      "speedup_vs_54_11": 0.719
+    },
+    "openvino_latency": {
+      "mean_ms": 64.187,
+      "p95_ms": 95.657,
+      "samples": 20,
+      "perf_hint": "LATENCY",
+      "precision_hint": "f32",
+      "note": "IR saved to disk; inference compiles ONNX directly with f32 hint (bf16 default breaks lossless)",
+      "ir_xml": "E:\\PING_6G_AI_Codec_20261209\\opt_sprint_20261211\\sub2_speed\\decoder_ir\\decoder.xml",
+      "ir_bin": "E:\\PING_6G_AI_Codec_20261209\\opt_sprint_20261211\\sub2_speed\\decoder_ir\\decoder.bin",
+      "speedup_vs_54_11": 0.843
+    }
+  },
+  "accuracy": {
+    "engine": "openvino",
+    "psnr_delta_max_db": 8.55e-07,
+    "psnr_delta_mean_db": 1.4e-07,
+    "ssim_delta_max": 2.98e-07,
+    "max_abs_diff": 5.96e-07,
+    "n_frames": 48,
+    "on_time_frames": 4,
+    "on_time_ratio": 0.0833,
+    "frame_time_mean_ms": 144.76,
+    "frame_time_p95_ms": 550.025,
+    "deadline_ms": 41.67,
+    "per_video": {
+      "reference": {
+        "n_frames": 12,
+        "psnr_delta_max": 5.41e-07,
+        "ssim_delta_max": 1.19e-07
+      },
+      "sample": {
+        "n_frames": 12,
+        "psnr_delta_max": 7.01e-07,
+        "ssim_delta_max": 2.98e-07
+      },
+      "Johnny": {
+        "n_frames": 12,
+        "psnr_delta_max": 8.55e-07,
+        "ssim_delta_max": 2.38e-07
+      },
+      "FourPeople": {
+        "n_frames": 12,
+        "psnr_delta_max": 5.69e-07,
+        "ssim_delta_max": 1.19e-07
+      }
+    },
+    "lpips": "NA"
+  },
+  "best_engine": "openvino_latency",
+  "best_mean_ms": 64.187,
+  "elapsed_s": 123.1
+}

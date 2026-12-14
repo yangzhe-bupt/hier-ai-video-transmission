@@ -1,0 +1,251 @@
+{
+  "created_at": "2026-12-14",
+  "agent": "main-r4-task1",
+  "evidence_kind": "bidir_udp_vs_nonecausal_with_freeze_concealment",
+  "status": "MEASURED_local_loopback_not_internet",
+  "budget_compare": {
+    "8": {
+      "A": {
+        "true_decodable_rate": 0.9467,
+        "freeze_gop_count": 0,
+        "black_gop_count": 4,
+        "psnr_decoded_only": 23.10185,
+        "psnr_all_with_black": 7.57234,
+        "psnr_all_with_freeze": 7.57234,
+        "ssim_decoded_only": 0.65142,
+        "feedback_sent": 0,
+        "feedback_arrived": 0,
+        "feedback_arrival_rate": null,
+        "feedback_kbps": null,
+        "video_natural_kbps": 198.66,
+        "enc_ms_per_frame": 33.07855,
+        "dec_ms_per_frame": 34.46798,
+        "proc_ms_per_gop": 404.05065,
+        "proc_ms_per_frame": 101.013,
+        "feedback_proc_ms_per_gop": 0.0,
+        "wire_per_gop": 6304,
+        "spread": 0.0,
+        "mode": "Mode_A_Unidir_NonCausal",
+        "causal": false,
+        "use_freeze": false
+      },
+      "B": {
+        "true_decodable_rate": 0.9067,
+        "freeze_gop_count": 0,
+        "black_gop_count": 7,
+        "psnr_decoded_only": 23.21451,
+        "psnr_all_with_black": 7.57234,
+        "psnr_all_with_freeze": 7.57234,
+        "ssim_decoded_only": 0.6543,
+        "feedback_sent": 65,
+        "feedback_arrived": 64,
+        "feedback_arrival_rate": 0.9846,
+        "feedback_kbps": 1.789,
+        "video_natural_kbps": 198.66,
+        "enc_ms_per_frame": 39.75991,
+        "dec_ms_per_frame": 33.91312,
+        "proc_ms_per_gop": 431.95878,
+        "proc_ms_per_frame": 107.99,
+        "feedback_proc_ms_per_gop": 28.4488,
+        "wire_per_gop": 6304,
+        "spread": 0.0,
+        "mode": "Mode_B_Bidir_Causal_Black",
+        "causal": true,
+        "use_freeze": false
+      },
+      "C": {
+        "true_decodable_rate": 0.9067,
+        "freeze_gop_count": 7,
+        "black_gop_count": 0,
+        "psnr_decoded_only": 23.21451,
+        "psnr_all_with_black": 7.57234,
+        "psnr_all_with_freeze": 22.909,
+        "ssim_decoded_only": 0.6543,
+        "feedback_sent": 65,
+        "feedback_arrived": 64,
+        "feedback_arrival_rate": 0.9846,
+        "feedback_kbps": 1.789,
+        "video_natural_kbps": 198.66,
+        "enc_ms_per_frame": 36.84356,
+        "dec_ms_per_frame": 32.88516,
+        "proc_ms_per_gop": 410.32721,
+        "proc_ms_per_frame": 102.582,
+        "feedback_proc_ms_per_gop": 27.87063,
+        "wire_per_gop": 6304,
+        "spread": 0.0,
+        "mode": "Mode_C_Bidir_Causal_Freeze",
+        "causal": true,
+        "use_freeze": true
+      }
+    },
+    "9": {
+      "A": {
+        "true_decodable_rate": 0.8933,
+        "freeze_gop_count": 0,
+        "black_gop_count": 8,
+        "psnr_decoded_only": 23.77878,
+        "psnr_all_with_black": 7.57234,
+        "psnr_all_with_freeze": 7.57234,
+        "ssim_decoded_only": 0.66879,
+        "feedback_sent": 0,
+        "feedback_arrived": 0,
+        "feedback_arrival_rate": null,
+        "feedback_kbps": null,
+        "video_natural_kbps": 198.66,
+        "enc_ms_per_frame": 29.09739,
+        "dec_ms_per_frame": 32.40106,
+        "proc_ms_per_gop": 380.6228,
+        "proc_ms_per_frame": 95.156,
+        "feedback_proc_ms_per_gop": 0.0,
+        "wire_per_gop": 7092,
+        "spread": 0.0,
+        "mode": "Mode_A_Unidir_NonCausal",
+        "causal": false,
+        "use_freeze": false
+      },
+      "B": {
+        "true_decodable_rate": 0.88,
+        "freeze_gop_count": 0,
+        "black_gop_count": 9,
+        "psnr_decoded_only": 23.78226,
+        "psnr_all_with_black": 7.57234,
+        "psnr_all_with_freeze": 7.57234,
+        "ssim_decoded_only": 0.6688,
+        "feedback_sent": 68,
+        "feedback_arrived": 67,
+        "feedback_arrival_rate": 0.9853,
+        "feedback_kbps": 1.871,
+        "video_natural_kbps": 198.66,
+        "enc_ms_per_frame": 37.32154,
+        "dec_ms_per_frame": 32.3657,
+        "proc_ms_per_gop": 411.17466,
+        "proc_ms_per_frame": 102.794,
+        "feedback_proc_ms_per_gop": 27.64995,
+        "wire_per_gop": 7092,
+        "spread": 0.0,
+        "mode": "Mode_B_Bidir_Causal_Black",
+        "causal": true,
+        "use_freeze": false
+      },
+      "C": {
+        "true_decodable_rate": 0.88,
+        "freeze_gop_count": 9,
+        "black_gop_count": 0,
+        "psnr_decoded_only": 23.78226,
+        "psnr_all_with_black": 7.57234,
+        "psnr_all_with_freeze": 23.42105,
+        "ssim_decoded_only": 0.6688,
+        "feedback_sent": 68,
+        "feedback_arrived": 67,
+        "feedback_arrival_rate": 0.9853,
+        "feedback_kbps": 1.871,
+        "video_natural_kbps": 198.66,
+        "enc_ms_per_frame": 38.326,
+        "dec_ms_per_frame": 31.73331,
+        "proc_ms_per_gop": 414.3081,
+        "proc_ms_per_frame": 103.577,
+        "feedback_proc_ms_per_gop": 28.50572,
+        "wire_per_gop": 7092,
+        "spread": 0.0,
+        "mode": "Mode_C_Bidir_Causal_Freeze",
+        "causal": true,
+        "use_freeze": true
+      }
+    }
+  },
+  "audits": [
+    {
+      "budget": 8,
+      "mode": "Mode_A_Unidir_NonCausal",
+      "causal": false,
+      "causal_flag_all_details": true,
+      "freeze_never_decodable": true,
+      "m_values": [
+        0,
+        2,
+        3
+      ],
+      "n_gop": 75
+    },
+    {
+      "budget": 8,
+      "mode": "Mode_B_Bidir_Causal_Black",
+      "causal": true,
+      "causal_flag_all_details": true,
+      "freeze_never_decodable": true,
+      "m_values": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "n_gop": 75
+    },
+    {
+      "budget": 8,
+      "mode": "Mode_C_Bidir_Causal_Freeze",
+      "causal": true,
+      "causal_flag_all_details": true,
+      "freeze_never_decodable": true,
+      "m_values": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "n_gop": 75
+    },
+    {
+      "budget": 9,
+      "mode": "Mode_A_Unidir_NonCausal",
+      "causal": false,
+      "causal_flag_all_details": true,
+      "freeze_never_decodable": true,
+      "m_values": [
+        0,
+        3,
+        4
+      ],
+      "n_gop": 75
+    },
+    {
+      "budget": 9,
+      "mode": "Mode_B_Bidir_Causal_Black",
+      "causal": true,
+      "causal_flag_all_details": true,
+      "freeze_never_decodable": true,
+      "m_values": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "n_gop": 75
+    },
+    {
+      "budget": 9,
+      "mode": "Mode_C_Bidir_Causal_Freeze",
+      "causal": true,
+      "causal_flag_all_details": true,
+      "freeze_never_decodable": true,
+      "m_values": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "n_gop": 75
+    }
+  ],
+  "note": "Mode_A 非因果（直接用 pi/burst）仅对照；Mode_B/C 的 m 仅来自真实 UDP 反馈位图。FREEZE_CONCEAL decodable=False，不计入 true_decodable_rate；psnr_all_with_freeze 是观感兜底口径，非画质提升。LPIPS=NA。",
+  "limits": [
+    "本机回环非真实互联网",
+    "GE丢包程序注入",
+    "缺失通道填中性0.0",
+    "Model A 3bit 未混用 Model B",
+    "4独立视频禁check.mp4",
+    "可解码性恢复/冻帧兜底不等于画质提升"
+  ]
+}

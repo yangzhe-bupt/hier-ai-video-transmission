@@ -1,0 +1,242 @@
+{
+  "generated_at": "2026-12-14",
+  "fairness": {
+    "n_gop": 75,
+    "n_frame": 300,
+    "duration_s": 12.5,
+    "video": "FourPeople 前60 + Johnny 前15，真实不重复，禁循环，禁 check.mp4",
+    "budget_packets_per_gop": 8,
+    "wire_per_gop_bytes": 6304,
+    "spread": 0.0,
+    "loss_trace": "两版逐包共用同一固定 seed(20261365) 三幕 GE 轨迹",
+    "storm_pi": 0.15,
+    "storm_burst": 4,
+    "missing_channel": "反量化填中性 0.0",
+    "model": "Model A 3bit MoE，未混用 Model B",
+    "lpips": "NA",
+    "loopback_not_internet": true
+  },
+  "engines": {
+    "V0": "PyTorch-8thread+legacyXOR+no-compress+per_gop_energy",
+    "V3": "ORT-FP32-16thread+TemporalDelta_U8_Zstd+RS(4,4+m)+Arm5"
+  },
+  "segments": {
+    "全程": {
+      "V0": {
+        "gops": 75,
+        "frames": 300,
+        "psnr_all": 21.1254,
+        "ssim_all": 0.58691,
+        "psnr_decodable": 22.2494,
+        "ssim_decodable": 0.63788,
+        "decodable_rate": 0.92,
+        "black_gops": 6,
+        "black_frames": 24,
+        "recover_xor": 1,
+        "recover_rs": 0,
+        "enc_ms": 55.044,
+        "dec_ms": 66.842,
+        "proc_ms": 494.66,
+        "sent_wire": 472800,
+        "natural_bytes": 324000,
+        "channels_kept": 57.4
+      },
+      "V3": {
+        "gops": 75,
+        "frames": 300,
+        "psnr_all": 22.5699,
+        "ssim_all": 0.62677,
+        "psnr_decodable": 23.1683,
+        "ssim_decodable": 0.65286,
+        "decodable_rate": 0.96,
+        "black_gops": 3,
+        "black_frames": 12,
+        "recover_xor": 0,
+        "recover_rs": 72,
+        "enc_ms": 29.986,
+        "dec_ms": 57.402,
+        "proc_ms": 356.55,
+        "sent_wire": 472800,
+        "natural_bytes": 310410,
+        "channels_kept": 95.4
+      }
+    },
+    "晴天段": {
+      "V0": {
+        "gops": 25,
+        "frames": 100,
+        "psnr_all": 22.4497,
+        "ssim_all": 0.63091,
+        "psnr_decodable": 22.4497,
+        "ssim_decodable": 0.63091,
+        "decodable_rate": 1.0,
+        "black_gops": 0,
+        "black_frames": 0,
+        "recover_xor": 0,
+        "recover_rs": 0,
+        "enc_ms": 54.345,
+        "dec_ms": 70.238,
+        "proc_ms": 505.68,
+        "sent_wire": 157600,
+        "natural_bytes": 108000,
+        "channels_kept": 60.0
+      },
+      "V3": {
+        "gops": 25,
+        "frames": 100,
+        "psnr_all": 23.7369,
+        "ssim_all": 0.6538,
+        "psnr_decodable": 23.7369,
+        "ssim_decodable": 0.6538,
+        "decodable_rate": 1.0,
+        "black_gops": 0,
+        "black_frames": 0,
+        "recover_xor": 0,
+        "recover_rs": 25,
+        "enc_ms": 28.842,
+        "dec_ms": 58.776,
+        "proc_ms": 357.92,
+        "sent_wire": 157600,
+        "natural_bytes": 96020,
+        "channels_kept": 120.0
+      }
+    },
+    "风暴段": {
+      "V0": {
+        "gops": 25,
+        "frames": 100,
+        "psnr_all": 19.0022,
+        "ssim_all": 0.48129,
+        "psnr_decodable": 22.4139,
+        "ssim_decodable": 0.63304,
+        "decodable_rate": 0.76,
+        "black_gops": 6,
+        "black_frames": 24,
+        "recover_xor": 1,
+        "recover_rs": 0,
+        "enc_ms": 54.119,
+        "dec_ms": 57.555,
+        "proc_ms": 453.21,
+        "sent_wire": 157600,
+        "natural_bytes": 108000,
+        "channels_kept": 50.5
+      },
+      "V3": {
+        "gops": 25,
+        "frames": 100,
+        "psnr_all": 20.3145,
+        "ssim_all": 0.54946,
+        "psnr_decodable": 21.9654,
+        "ssim_decodable": 0.62429,
+        "decodable_rate": 0.88,
+        "black_gops": 3,
+        "black_frames": 12,
+        "recover_xor": 0,
+        "recover_rs": 22,
+        "enc_ms": 32.374,
+        "dec_ms": 52.029,
+        "proc_ms": 344.14,
+        "sent_wire": 157600,
+        "natural_bytes": 102815,
+        "channels_kept": 39.5
+      }
+    },
+    "雨后恢复段": {
+      "V0": {
+        "gops": 25,
+        "frames": 100,
+        "psnr_all": 21.9242,
+        "ssim_all": 0.64853,
+        "psnr_decodable": 21.9242,
+        "ssim_decodable": 0.64853,
+        "decodable_rate": 1.0,
+        "black_gops": 0,
+        "black_frames": 0,
+        "recover_xor": 0,
+        "recover_rs": 0,
+        "enc_ms": 56.667,
+        "dec_ms": 72.733,
+        "proc_ms": 525.1,
+        "sent_wire": 157600,
+        "natural_bytes": 108000,
+        "channels_kept": 60.0
+      },
+      "V3": {
+        "gops": 25,
+        "frames": 100,
+        "psnr_all": 23.6583,
+        "ssim_all": 0.67705,
+        "psnr_decodable": 23.6583,
+        "ssim_decodable": 0.67705,
+        "decodable_rate": 1.0,
+        "black_gops": 0,
+        "black_frames": 0,
+        "recover_xor": 0,
+        "recover_rs": 25,
+        "enc_ms": 28.743,
+        "dec_ms": 61.403,
+        "proc_ms": 367.59,
+        "sent_wire": 157600,
+        "natural_bytes": 111575,
+        "channels_kept": 120.0
+      }
+    }
+  },
+  "storm_rescue": {
+    "v0_black_storm_gops": [
+      28,
+      33,
+      35,
+      38,
+      44,
+      46
+    ],
+    "v3_black_storm_gops": [
+      28,
+      35,
+      44
+    ],
+    "v3_rescue_gops": [
+      33,
+      38,
+      46
+    ],
+    "rescue_count": 3
+  },
+  "traffic": {
+    "equal_wire_bytes_per_gop": 6304,
+    "equal_wire_kbps_both": 302.59,
+    "V0_natural_kbps": 207.36,
+    "V3_natural_kbps": 198.66,
+    "V0_natural_plus_audio": {
+      "32": 239.36,
+      "64": 271.36
+    },
+    "V3_natural_plus_audio": {
+      "32": 230.66,
+      "64": 262.66
+    },
+    "audio_note": "音频 32/64 kbps 独立列账，不并入视频码率"
+  },
+  "speed": {
+    "V0": {
+      "enc_ms": 55.044,
+      "dec_ms": 66.842,
+      "proc_ms": 494.665
+    },
+    "V3": {
+      "enc_ms": 29.986,
+      "dec_ms": 57.402,
+      "proc_ms": 356.549
+    }
+  },
+  "limits": [
+    "本机回环非真实互联网",
+    "丢包为GE程序注入且两版逐包共用同一轨迹",
+    "缺失通道填中性0.0",
+    "LPIPS=NA",
+    "Model A 3bit 未混用 Model B",
+    "可解码性恢复不等于画质提升",
+    "禁循环拼接，真实不重复GOP"
+  ]
+}

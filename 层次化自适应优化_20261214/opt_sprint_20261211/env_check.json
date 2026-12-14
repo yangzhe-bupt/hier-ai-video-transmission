@@ -1,0 +1,123 @@
+{
+  "created_at": "2026-12-10T23:30:00+08:00",
+  "phase": "第一阶段环境体检完成",
+  "source_policy": {
+    "desktop_original": "C:/Users/1/Desktop/still-use/PING班课程 —— 绝对只读，本次不写任何文件",
+    "readonly_archive": "E:/PING_6G_AI_Codec_20261209/_桌面主副本_PING班课程 —— 与桌面逐文件哈希一致的只读工作副本，作为唯一可信数据源",
+    "all_writes_to": "E:/PING_6G_AI_Codec_20261209/opt_sprint_20261211/"
+  },
+  "directories": [
+    "opt_sprint_20261211/sub1_quant",
+    "opt_sprint_20261211/sub2_speed",
+    "opt_sprint_20261211/sub3_fec_adapt",
+    "opt_sprint_20261211/sub4_model_tune",
+    "opt_sprint_20261211/final_combo",
+    "opt_sprint_20261211/data",
+    "opt_sprint_20261211/scripts"
+  ],
+  "runtime": {
+    "python": "3.11.15 (MSC v.1944 64bit AMD64)",
+    "python_exe": "E:/PING_6G_AI_Codec_20261209/_桌面主副本_PING班课程/.venv-ping-lan/Scripts/python.exe",
+    "torch": "2.15.0+cpu",
+    "cuda_available": false,
+    "cuda_device_count": 0,
+    "gpu_memory_mb": null,
+    "cpu_cores": 24,
+    "mode_for_sub4": "CPU 轻量快速验证模式（冻结编码器主干，只微调解码器尾部/小模块，单项 ≤30 分钟，每 5 step 打印 loss 与留出集 PSNR/SSIM）"
+  },
+  "libraries": {
+    "onnxruntime": {
+      "installed_version": "1.19.2",
+      "import_status": "OK",
+      "note": "已从崩溃的 1.32.0 降级到 1.19.2，实测 import onnxruntime 成功（版本 1.19.2）。子Agent2 可直接用 ORT CPUExecutionProvider 测试，无需走回退",
+      "update_needed": false
+    },
+    "openvino": {
+      "installed_version": "2026.5.1-23908",
+      "import_status": "OK",
+      "note": "openvino 2026.5.1 安装完成，实测 import openvino 成功。子Agent2 可直接转 IR 测 LATENCY",
+      "update_needed": false
+    },
+    "zfec": {"status": "OK", "version": "1.6.0.0", "import": "verified", "note": "子Agent3 RS 纠删码首选"},
+    "reedsolo": {"status": "OK", "version": "1.7.0", "import": "verified", "note": "子Agent3 RS 备选"},
+    "zstandard": {"status": "OK", "version": "0.26.0", "import": "verified", "note": "子Agent1 熵编码可用"},
+    "zlib": {"status": "OK", "version": "1.0", "import": "verified", "note": "子Agent1 熵编码可用（level 6）"},
+    "scipy": {"status": "OK", "version": "1.17.1", "import": "verified"},
+    "numpy": {"status": "OK", "version": "2.4.6"},
+    "cv2": {"status": "OK", "version": "5.1.0"},
+    "PIL": {"status": "OK"},
+    "torch": {"status": "OK", "version": "2.15.0+cpu"},
+    "lpips": {"status": "MISSING", "note": "本环境不可计算，严禁伪造，用 PSNR/SSIM/MS-SSIM/GMSD 替代"},
+    "timm": {"status": "MISSING"},
+    "torchvision": {"status": "MISSING"},
+    "skimage": {"status": "MISSING"}
+  },
+  "models": {
+    "model_a": {
+      "name": "PING_LAN_TRAINED_20261201（3bit MoE, common+individual 双分支）",
+      "checkpoint": "E:/PING_6G_AI_Codec_20261209/_桌面主副本_PING班课程/PING_LAN_TRAINED_20261201/assets/mst_trained.pt",
+      "sha256": "b77d15cafdc65bf1b2dbfa1b073ab0422643a5416284591caeae384fd9cc4224",
+      "readable": true,
+      "shapes": {"common": "[1,1,120,8,8]", "individual": "[1,4,144,4,4]"},
+      "baseline": {
+        "A_dB": 19.21, "B25_dB": 19.72, "B50_dB": 20.40, "C_dB": 21.28,
+        "wire_bytes_per_gop": {"A": 2880, "B25": 3744, "B50": 4608, "C": 6336},
+        "kbps_24fps_C": 304,
+        "decode_ms_per_frame_threads8": 54.11,
+        "realtime_line_ms": 41.67
+      }
+    },
+    "model_b": {
+      "name": "PING_PAW_6BIT（Common32 wide 6bit）",
+      "checkpoint": "E:/PING_6G_AI_Codec_20261209/_桌面主副本_PING班课程/PING_PAW_6BIT/assets/wide/best.pt",
+      "config": "E:/PING_6G_AI_Codec_20261209/_桌面主副本_PING班课程/PING_PAW_6BIT/assets/wide/config.json",
+      "sha256": "a390a67d9408555ebb73d37df810799b8cc2690b214549487ba75fab6ca0e1b4",
+      "readable": true,
+      "baseline": {"psnr_dB": 35.3, "kbps": 10111},
+      "warning": "绝不可与 Model A 数字混用"
+    }
+  },
+  "videos": {
+    "reference": {
+      "path": "E:/PING_6G_AI_Codec_20261209/_桌面主副本_PING班课程/PING_LAN_TRAINED_20261201/assets/reference_original.mp4",
+      "sha256": "dd034882cf960dca406d6dea738eccc8728bbe39b716f846052211b0e4bb1c3e",
+      "role": "训练/调参集"
+    },
+    "sample": {
+      "path": "E:/PING_6G_AI_Codec_20261209/_桌面主副本_PING班课程/PING_LAN_20261201/assets/sample.mp4",
+      "sha256": "2892966a2385e88cd42322ab2fca1c917937a5dd4d97c5ab7746c48082d96160",
+      "role": "训练/调参集"
+    },
+    "Johnny": {
+      "path": "E:/PING_6G_AI_Codec_20261209/_桌面主副本_PING班课程/tmp/codec_build_probe/public_sample/Johnny_raw_prefix_1s_20261016.y4m",
+      "sha256": "911b11f1d3defd6d3bd29a613d585a4a91ae3dc2c575d6315e8642213010993a",
+      "role": "留出验证集（y4m，header 形如 W1280 H720，无等号）"
+    },
+    "FourPeople": {
+      "path": "E:/PING_6G_AI_Codec_20261209/_桌面主副本_PING班课程/tmp/codec_build_probe/public_sample/FourPeople_raw_prefix_5s.y4m",
+      "sha256": "6fa72f9c39292902a958acabb7d30fdfeced1d6d58d600d06d47dfb3751db324",
+      "role": "留出验证集（y4m）"
+    },
+    "check_FORBIDDEN": {
+      "path": "E:/PING_6G_AI_Codec_20261209/_桌面主副本_PING班课程/PING_PAW_6BIT/assets/check.mp4",
+      "sha256": "dd034882cf960dca406d6dea738eccc8728bbe39b716f846052211b0e4bb1c3e",
+      "role": "禁止作为第 5 个视频：与 reference 同 SHA256，是同一视频副本"
+    },
+    "integrity": "4 个独立视频 SHA256 互异；check.mp4 与 reference 完全相同，已剔除（事实）"
+  },
+  "redlines_for_all_agents": [
+    "桌面原始目录绝对只读；所有产物只写 opt_sprint_20261211/ 各自子目录",
+    "缺失通道反量化后必须填中性 0.0，绝不能填量化码 0（那对应 -1.0）；改编解码逻辑先跑基线 A≈19.21/C≈21.28 dB 校验",
+    "模型确定性推理，禁止伪造多推理 seed；随机种子只用于网络丢包轨迹且对比策略共用同一条轨迹",
+    "Model A(3bit MoE,304kbps) 与 Model B(6bit wide,10.111Mbps) 严禁混用",
+    "救回黑屏 GOP 只能写'可解码性恢复'，严禁写'画质提升'",
+    "每个脚本先 1 GOP 烟雾测试（10 秒），再跑全量；单子实验超 45 分钟保存中间结果并切换，绝不死等",
+    "LPIPS 缺失=NA，不得伪造；bits=4 未训练仅作 RD 上界，禁止称可交付"
+  ],
+  "reusable_assets": {
+    "shared_lib": "E:/PING_6G_AI_Codec_20261209/overnight_iter_20261210/scripts/common.py（编解码/量化/字节/指标统一口径，直接 sys.path 复用）",
+    "baseline_reports": "E:/PING_6G_AI_Codec_20261209/overnight_iter_20261210/reports/",
+    "handover": "E:/PING_6G_AI_Codec_20261209/overnight_iter_20261210/handover/",
+    "cache": "E:/PING_6G_AI_Codec_20261209/overnight_iter_20261210/data/cache/（3 GOP/视频，改准则无需重编码）"
+  }
+}

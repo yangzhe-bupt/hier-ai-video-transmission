@@ -1,0 +1,111 @@
+{
+  "test": "rs_fec_exhaustive",
+  "backend_default": "zfec",
+  "available": [
+    "zfec",
+    "reedsolo",
+    "pure_gf256"
+  ],
+  "split": {
+    "shards": 4,
+    "shard_bytes": 720,
+    "total_bytes": 2880,
+    "pass_": true
+  },
+  "systematic": {
+    "zfec": true,
+    "reedsolo": true,
+    "pure_gf256": true
+  },
+  "exhaustive": {
+    "zfec": {
+      "0": {
+        "cases": 1,
+        "expected": 1,
+        "pass_": true
+      },
+      "1": {
+        "cases": 5,
+        "expected": 5,
+        "pass_": true
+      },
+      "2": {
+        "cases": 15,
+        "expected": 15,
+        "pass_": true
+      },
+      "3": {
+        "cases": 35,
+        "expected": 35,
+        "pass_": true
+      },
+      "4": {
+        "cases": 70,
+        "expected": 70,
+        "pass_": true
+      }
+    },
+    "reedsolo": {
+      "0": {
+        "cases": 1,
+        "expected": 1,
+        "pass_": true
+      },
+      "1": {
+        "cases": 5,
+        "expected": 5,
+        "pass_": true
+      },
+      "2": {
+        "cases": 15,
+        "expected": 15,
+        "pass_": true
+      },
+      "3": {
+        "cases": 35,
+        "expected": 35,
+        "pass_": true
+      },
+      "4": {
+        "cases": 70,
+        "expected": 70,
+        "pass_": true
+      }
+    },
+    "pure_gf256": {
+      "0": {
+        "cases": 1,
+        "expected": 1,
+        "pass_": true
+      },
+      "1": {
+        "cases": 5,
+        "expected": 5,
+        "pass_": true
+      },
+      "2": {
+        "cases": 15,
+        "expected": 15,
+        "pass_": true
+      },
+      "3": {
+        "cases": 35,
+        "expected": 35,
+        "pass_": true
+      },
+      "4": {
+        "cases": 70,
+        "expected": 70,
+        "pass_": true
+      }
+    }
+  },
+  "beyond_capability": {
+    "zfec": true,
+    "reedsolo": true,
+    "pure_gf256": true
+  },
+  "all_pass": true,
+  "errors": [],
+  "elapsed_s": 11.59
+}

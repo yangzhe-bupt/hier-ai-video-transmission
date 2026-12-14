@@ -1,0 +1,17 @@
+{
+  "device": "CPU",
+  "threads": 8,
+  "video": "Johnny",
+  "gop": 0,
+  "modelA_base_K0_ms": 76.464,
+  "tune1_K0_ms": 82.031,
+  "tune2_K0_ms": 78.166,
+  "tune3_student_full_K0_ms": 13.933,
+  "modelA_base_K144_ms": 84.589,
+  "tune1_K144_ms": 79.402,
+  "tune2_K144_ms": 68.585,
+  "tune3_student_full_K144_ms": 18.136,
+  "modelB_unslim_ms": 64.637,
+  "tune4_bn_only_ms": 61.004,
+  "tune4_bn_decoder_ms": 62.12
+}

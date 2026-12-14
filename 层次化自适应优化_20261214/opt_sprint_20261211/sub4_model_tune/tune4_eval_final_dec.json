@@ -1,0 +1,14 @@
+{
+  "tag": "final_dec",
+  "device": "CPU",
+  "results": {
+    "Johnny": {
+      "psnr": 12.0238,
+      "ssim": 0.54357
+    },
+    "FourPeople": {
+      "psnr": 9.7628,
+      "ssim": 0.4677
+    }
+  }
+}

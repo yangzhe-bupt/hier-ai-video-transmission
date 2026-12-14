@@ -1,0 +1,150 @@
+{
+  "evidence_kind": "common32_cross_video_three_tier_offline",
+  "status": "OFFLINE_ONLY_not_realtime_not_loss_not_1Mbps",
+  "checkpoint_sha256": "b77d15cafdc65bf1b2dbfa1b073ab0422643a5416284591caeae384fd9cc4224",
+  "bits": 3,
+  "videos": [
+    {
+      "video": "C:\\Users\\1\\Desktop\\still-use\\PING班课程\\PING_LAN_TRAINED_20261201\\assets\\reference_original.mp4",
+      "sha256": "dd034882cf960dca406d6dea738eccc8728bbe39b716f846052211b0e4bb1c3e",
+      "gops": 3,
+      "summary": {
+        "A_common_only": {
+          "psnr_mean": 19.2115,
+          "ssim_mean": 0.58556,
+          "bytes": 2880,
+          "frames": 12
+        },
+        "B_ch25": {
+          "psnr_mean": 19.6338,
+          "ssim_mean": 0.56292,
+          "bytes": 3744,
+          "frames": 12
+        },
+        "B_ch50": {
+          "psnr_mean": 20.2348,
+          "ssim_mean": 0.59232,
+          "bytes": 4608,
+          "frames": 12
+        },
+        "C_full": {
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "bytes": 6336,
+          "frames": 12
+        }
+      },
+      "psnr_monotonic": true,
+      "ssim_monotonic": false,
+      "bytes_strict": true
+    },
+    {
+      "video": "C:\\Users\\1\\Desktop\\still-use\\PING班课程\\PING_LAN_20261201\\assets\\sample.mp4",
+      "sha256": "2892966a2385e88cd42322ab2fca1c917937a5dd4d97c5ab7746c48082d96160",
+      "gops": 3,
+      "summary": {
+        "A_common_only": {
+          "psnr_mean": 17.4331,
+          "ssim_mean": 0.50569,
+          "bytes": 2880,
+          "frames": 12
+        },
+        "B_ch25": {
+          "psnr_mean": 19.2276,
+          "ssim_mean": 0.54028,
+          "bytes": 3744,
+          "frames": 12
+        },
+        "B_ch50": {
+          "psnr_mean": 20.2606,
+          "ssim_mean": 0.57332,
+          "bytes": 4608,
+          "frames": 12
+        },
+        "C_full": {
+          "psnr_mean": 22.1401,
+          "ssim_mean": 0.62166,
+          "bytes": 6336,
+          "frames": 12
+        }
+      },
+      "psnr_monotonic": true,
+      "ssim_monotonic": true,
+      "bytes_strict": true
+    },
+    {
+      "video": "C:\\Users\\1\\Desktop\\still-use\\PING班课程\\tmp\\codec_build_probe\\public_sample\\Johnny_raw_prefix_1s_20261016.y4m",
+      "sha256": "911b11f1d3defd6d3bd29a613d585a4a91ae3dc2c575d6315e8642213010993a",
+      "gops": 3,
+      "summary": {
+        "A_common_only": {
+          "psnr_mean": 19.1404,
+          "ssim_mean": 0.5978,
+          "bytes": 2880,
+          "frames": 12
+        },
+        "B_ch25": {
+          "psnr_mean": 20.6708,
+          "ssim_mean": 0.62,
+          "bytes": 3744,
+          "frames": 12
+        },
+        "B_ch50": {
+          "psnr_mean": 21.9582,
+          "ssim_mean": 0.65997,
+          "bytes": 4608,
+          "frames": 12
+        },
+        "C_full": {
+          "psnr_mean": 24.4991,
+          "ssim_mean": 0.71263,
+          "bytes": 6336,
+          "frames": 12
+        }
+      },
+      "psnr_monotonic": true,
+      "ssim_monotonic": true,
+      "bytes_strict": true
+    },
+    {
+      "video": "C:\\Users\\1\\Desktop\\still-use\\PING班课程\\tmp\\codec_build_probe\\public_sample\\FourPeople_raw_prefix_5s.y4m",
+      "sha256": "6fa72f9c39292902a958acabb7d30fdfeced1d6d58d600d06d47dfb3751db324",
+      "gops": 3,
+      "summary": {
+        "A_common_only": {
+          "psnr_mean": 20.5743,
+          "ssim_mean": 0.5806,
+          "bytes": 2880,
+          "frames": 12
+        },
+        "B_ch25": {
+          "psnr_mean": 21.604,
+          "ssim_mean": 0.59443,
+          "bytes": 3744,
+          "frames": 12
+        },
+        "B_ch50": {
+          "psnr_mean": 22.6754,
+          "ssim_mean": 0.62433,
+          "bytes": 4608,
+          "frames": 12
+        },
+        "C_full": {
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "bytes": 6336,
+          "frames": 12
+        }
+      },
+      "psnr_monotonic": true,
+      "ssim_monotonic": true,
+      "bytes_strict": true
+    }
+  ],
+  "limitations": [
+    "single seed (torch.manual_seed=0); >=5 seed not run",
+    "no LPIPS (package unavailable)",
+    "channel truncation uses first-k channels, not saliency-ranked",
+    "offline, lossless, no deadline, no physical network"
+  ]
+}

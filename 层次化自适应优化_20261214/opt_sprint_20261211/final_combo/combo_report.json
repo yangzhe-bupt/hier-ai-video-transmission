@@ -1,0 +1,216 @@
+{
+  "agent": "main-combo",
+  "created_at": "2026-12-11",
+  "evidence_kind": "final_combo_real_udp_loopback",
+  "status": "MEASURED_local_loopback_not_internet",
+  "checkpoint_sha": "b77d15cafdc65bf1b2dbfa1b073ab0422643a5416284591caeae384fd9cc4224",
+  "composition": {
+    "sub1": "KEEP_ENTROPY_ONLY: zlib level6 无损压缩（画质不变）",
+    "sub2": "ORT CPUExecutionProvider intra_op=8 无损加速解码",
+    "sub3": "RS(4,4+m)+跨包交织+Adaptive-Joint-RS（可解码性恢复）",
+    "sub4": "四项均负结果/不可交付，不采纳新权重，沿用原权重"
+  },
+  "fairness": {
+    "budget_packets": 12,
+    "packet_wire_bytes": 788,
+    "wire_bytes_per_gop": 9456,
+    "wire_spread": 0.0,
+    "shared_loss_traces": true,
+    "equal_wire": true,
+    "missing_channel_fill": "中性0.0",
+    "black_screen_claim": "可解码性恢复",
+    "lpips": "NA"
+  },
+  "scenarios": [
+    {
+      "video": "reference",
+      "tag": "no_loss",
+      "arms": {
+        "baseline": {
+          "decodable_rate": 1.0,
+          "common_ok_rate": 1.0,
+          "bytes_exact_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "dec_ms_mean": 114.873,
+          "dec_ms_p95": 140.498,
+          "video_kbps_mean": 649.31,
+          "sent_wire_per_gop": 9456,
+          "m_history": [
+            1,
+            1,
+            1
+          ]
+        },
+        "combo": {
+          "decodable_rate": 1.0,
+          "common_ok_rate": 1.0,
+          "bytes_exact_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "dec_ms_mean": 88.779,
+          "dec_ms_p95": 119.848,
+          "video_kbps_mean": 648.78,
+          "sent_wire_per_gop": 9456,
+          "m_history": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "video": "reference",
+      "tag": "ge10_b4",
+      "arms": {
+        "baseline": {
+          "decodable_rate": 1.0,
+          "common_ok_rate": 1.0,
+          "bytes_exact_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "dec_ms_mean": 110.709,
+          "dec_ms_p95": 131.728,
+          "video_kbps_mean": 649.06,
+          "sent_wire_per_gop": 9456,
+          "m_history": [
+            1,
+            1,
+            1
+          ]
+        },
+        "combo": {
+          "decodable_rate": 1.0,
+          "common_ok_rate": 1.0,
+          "bytes_exact_rate": 1.0,
+          "psnr_mean": 21.173,
+          "ssim_mean": 0.62454,
+          "dec_ms_mean": 83.68,
+          "dec_ms_p95": 92.529,
+          "video_kbps_mean": 649.45,
+          "sent_wire_per_gop": 9456,
+          "m_history": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "video": "Johnny",
+      "tag": "ge10_b4",
+      "arms": {
+        "baseline": {
+          "decodable_rate": 1.0,
+          "common_ok_rate": 1.0,
+          "bytes_exact_rate": 1.0,
+          "psnr_mean": 24.0483,
+          "ssim_mean": 0.70134,
+          "dec_ms_mean": 96.548,
+          "dec_ms_p95": 98.53,
+          "video_kbps_mean": 650.29,
+          "sent_wire_per_gop": 9456,
+          "m_history": [
+            1,
+            1,
+            1
+          ]
+        },
+        "combo": {
+          "decodable_rate": 1.0,
+          "common_ok_rate": 1.0,
+          "bytes_exact_rate": 1.0,
+          "psnr_mean": 24.2416,
+          "ssim_mean": 0.70586,
+          "dec_ms_mean": 78.901,
+          "dec_ms_p95": 95.866,
+          "video_kbps_mean": 650.2,
+          "sent_wire_per_gop": 9456,
+          "m_history": [
+            2,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "video": "FourPeople",
+      "tag": "ge20_b8",
+      "arms": {
+        "baseline": {
+          "decodable_rate": 1.0,
+          "common_ok_rate": 1.0,
+          "bytes_exact_rate": 1.0,
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "dec_ms_mean": 131.97,
+          "dec_ms_p95": 173.928,
+          "video_kbps_mean": 649.43,
+          "sent_wire_per_gop": 9456,
+          "m_history": [
+            1,
+            1,
+            1
+          ]
+        },
+        "combo": {
+          "decodable_rate": 1.0,
+          "common_ok_rate": 1.0,
+          "bytes_exact_rate": 1.0,
+          "psnr_mean": 23.6745,
+          "ssim_mean": 0.65187,
+          "dec_ms_mean": 82.339,
+          "dec_ms_p95": 102.014,
+          "video_kbps_mean": 648.67,
+          "sent_wire_per_gop": 9456,
+          "m_history": [
+            4,
+            4,
+            4
+          ]
+        }
+      }
+    }
+  ],
+  "summary": {
+    "baseline": {
+      "decodable_rate_mean": 1.0,
+      "psnr_mean": 22.7693,
+      "ssim_mean": 0.65678,
+      "dec_ms_mean": 113.525,
+      "dec_ms_max": 131.97,
+      "video_kbps_mean": 649.52
+    },
+    "combo": {
+      "decodable_rate_mean": 1.0,
+      "psnr_mean": 22.5913,
+      "ssim_mean": 0.65203,
+      "dec_ms_mean": 83.425,
+      "dec_ms_max": 88.779,
+      "video_kbps_mean": 649.27
+    }
+  },
+  "audio_billing": {
+    "32": {
+      "kbps": 32,
+      "note": "独立音频旁路，不混入视频裸特征码流",
+      "combined_video_kbps": 681.27
+    },
+    "64": {
+      "kbps": 64,
+      "note": "独立音频旁路，不混入视频裸特征码流",
+      "combined_video_kbps": 713.27
+    }
+  },
+  "limits": [
+    "local loopback only, not internet",
+    "实时线 41.67ms 为本机低负载口径；当前联调 ORT 均值略高于该线",
+    "增强片通道映射为按能量顺序 30 通道/片的简化实现",
+    "LPIPS=NA，未伪造",
+    "S4 无可交付正收益，未并入主线权重"
+  ],
+  "elapsed_s": 17.1
+}

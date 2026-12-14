@@ -1,0 +1,184 @@
+{
+  "evidence_kind": "handover_phase3_udp_and_decode",
+  "udp": {
+    "evidence_kind": "phase3_real_udp_loopback_system_bitrate",
+    "status": "MEASURED_local_loopback_not_internet",
+    "bits": 3,
+    "fps": 24,
+    "ip_udp_bytes": 28,
+    "scenarios": {
+      "reference_600000_no_loss": {
+        "video_payload_bytes": 19008,
+        "packet_header_bytes": 861,
+        "ip_udp_bytes": 588,
+        "control_bytes": 276,
+        "fec_bytes": 0,
+        "video_total_wire_bytes": 20457,
+        "send_span_s": 1.0719,
+        "elapsed_s": 1.5424,
+        "video_system_kbps_measured": 152.67,
+        "video_system_kbps_nominal": 327.31,
+        "configured_pacing_kbps": 600.0,
+        "note": "measured=wire_bytes/send_span; nominal=wire_bytes/(N_GOP*GOP_MS); audio billed separately"
+      },
+      "reference_600000_ge10": {
+        "video_payload_bytes": 19008,
+        "packet_header_bytes": 861,
+        "ip_udp_bytes": 588,
+        "control_bytes": 276,
+        "fec_bytes": 0,
+        "video_total_wire_bytes": 20457,
+        "send_span_s": 1.0588,
+        "elapsed_s": 1.5543,
+        "video_system_kbps_measured": 154.56,
+        "video_system_kbps_nominal": 327.31,
+        "configured_pacing_kbps": 600.0,
+        "note": "measured=wire_bytes/send_span; nominal=wire_bytes/(N_GOP*GOP_MS); audio billed separately"
+      },
+      "reference_300000_dynamic_bw": {
+        "video_payload_bytes": 19008,
+        "packet_header_bytes": 861,
+        "ip_udp_bytes": 588,
+        "control_bytes": 276,
+        "fec_bytes": 0,
+        "video_total_wire_bytes": 20457,
+        "send_span_s": 1.1518,
+        "elapsed_s": 1.6605,
+        "video_system_kbps_measured": 142.09,
+        "video_system_kbps_nominal": 327.31,
+        "configured_pacing_kbps": 300.0,
+        "note": "measured=wire_bytes/send_span; nominal=wire_bytes/(N_GOP*GOP_MS); audio billed separately"
+      },
+      "Johnny_600000_no_loss": {
+        "video_payload_bytes": 19008,
+        "packet_header_bytes": 861,
+        "ip_udp_bytes": 588,
+        "control_bytes": 276,
+        "fec_bytes": 0,
+        "video_total_wire_bytes": 20457,
+        "send_span_s": 1.1393,
+        "elapsed_s": 1.6623,
+        "video_system_kbps_measured": 143.64,
+        "video_system_kbps_nominal": 327.31,
+        "configured_pacing_kbps": 600.0,
+        "note": "measured=wire_bytes/send_span; nominal=wire_bytes/(N_GOP*GOP_MS); audio billed separately"
+      },
+      "FourPeople_300000_ge10": {
+        "video_payload_bytes": 19008,
+        "packet_header_bytes": 861,
+        "ip_udp_bytes": 588,
+        "control_bytes": 276,
+        "fec_bytes": 0,
+        "video_total_wire_bytes": 20457,
+        "send_span_s": 1.1955,
+        "elapsed_s": 1.7001,
+        "video_system_kbps_measured": 136.9,
+        "video_system_kbps_nominal": 327.31,
+        "configured_pacing_kbps": 300.0,
+        "note": "measured=wire_bytes/send_span; nominal=wire_bytes/(N_GOP*GOP_MS); audio billed separately"
+      }
+    },
+    "audio_billing": {
+      "32": {
+        "kbps": 32,
+        "note": "independent audio bypass, NOT video feature"
+      },
+      "64": {
+        "kbps": 64,
+        "note": "independent audio bypass, NOT video feature"
+      }
+    },
+    "limits": [
+      "local loopback only",
+      "no LPIPS",
+      "FEC not enabled in this UDP baseline",
+      "deadline includes measured decode time; pacing by token bucket"
+    ],
+    "elapsed_s": 10.1
+  },
+  "decode_profile": {
+    "evidence_kind": "phase3_decode_profile",
+    "status": "MEASURED_cpu",
+    "realtime_ms_per_frame": 41.67,
+    "bits": 3,
+    "limits": [
+      "single CPU platform",
+      "no LPIPS",
+      "model not retrained"
+    ],
+    "module_profile": {
+      "spatial_encoder": 430.703,
+      "temporal_encoder": 51.119,
+      "common_extractor": 2.888,
+      "individual_extractor": 4.223,
+      "individual_upsample": 4.295,
+      "temporal_decoder": 51.097,
+      "spatial_decoder": 431.502,
+      "decode_full_gop_ms": 511.842,
+      "decode_per_frame_ms": 127.96
+    },
+    "threads": {
+      "1": {
+        "decode_per_frame_ms": 214.726,
+        "speedup_vs_baseline": 0.596,
+        "psnr": 21.2563,
+        "ssim": 0.62489
+      },
+      "2": {
+        "decode_per_frame_ms": 127.129,
+        "speedup_vs_baseline": 1.007,
+        "psnr": 21.2563,
+        "ssim": 0.62489
+      },
+      "4": {
+        "decode_per_frame_ms": 87.439,
+        "speedup_vs_baseline": 1.463,
+        "psnr": 21.2563,
+        "ssim": 0.62489
+      },
+      "8": {
+        "decode_per_frame_ms": 54.11,
+        "speedup_vs_baseline": 2.365,
+        "psnr": 21.2563,
+        "ssim": 0.62489
+      }
+    },
+    "jit": {
+      "decode_per_frame_ms": 116.353,
+      "speedup_vs_baseline": 1.1,
+      "psnr": 21.1883,
+      "status": "ok"
+    },
+    "layout": {
+      "status": "failed",
+      "error": "required rank 4 tensor to use channels_last format"
+    },
+    "dtype": {
+      "bfloat16": {
+        "status": "failed",
+        "error": "mat1 and mat2 must have the same dtype, but got BFloat16 and Float"
+      }
+    },
+    "quantization": {
+      "dynamic_int8": {
+        "decode_per_frame_ms": 121.578,
+        "speedup_vs_baseline": 1.052,
+        "psnr": 21.231,
+        "ssim": 0.61509,
+        "status": "ok"
+      }
+    },
+    "realtime_gap": {
+      "best_ms_per_frame": 54.11,
+      "realtime_line_ms": 41.67,
+      "x_slower_than_realtime": 1.3,
+      "verdict": "current implementation far from realtime; implementation efficiency, not theoretical route contradiction"
+    }
+  },
+  "limits": [
+    "local loopback",
+    "audio billed separately",
+    "no LPIPS",
+    "decodability restoration is not quality improvement"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "summary": {
+    "all_pass": true,
+    "worst_common_max_abs_diff": 8.940696716308594e-07,
+    "worst_individual_max_abs_diff": 3.2186508178710938e-06,
+    "worst_psnr_dev_db": 2.037189581471921e-07,
+    "tol_psnr_db": 0.0001,
+    "tol_feature": 1e-05
+  },
+  "per_video": {
+    "reference": {
+      "n_gop_checked": 3,
+      "common_max_abs_diff": 8.940696716308594e-07,
+      "individual_max_abs_diff": 2.86102294921875e-06,
+      "psnr_pytorch_mean": 21.276091065710762,
+      "psnr_ort_mean": 21.276090999145765,
+      "psnr_dev_db": 2.037189581471921e-07,
+      "pass_feature": true,
+      "pass_psnr": true
+    },
+    "sample": {
+      "n_gop_checked": 3,
+      "common_max_abs_diff": 8.344650268554688e-07,
+      "individual_max_abs_diff": 3.2186508178710938e-06,
+      "psnr_pytorch_mean": 22.14005792348027,
+      "psnr_ort_mean": 22.140057867703817,
+      "psnr_dev_db": 1.7218463810309004e-07,
+      "pass_feature": true,
+      "pass_psnr": true
+    },
+    "Johnny": {
+      "n_gop_checked": 3,
+      "common_max_abs_diff": 6.556510925292969e-07,
+      "individual_max_abs_diff": 2.682209014892578e-06,
+      "psnr_pytorch_mean": 24.49908806732203,
+      "psnr_ort_mean": 24.499088090102166,
+      "psnr_dev_db": 7.283024672233296e-08,
+      "pass_feature": true,
+      "pass_psnr": true
+    },
+    "FourPeople": {
+      "n_gop_checked": 3,
+      "common_max_abs_diff": 6.854534149169922e-07,
+      "individual_max_abs_diff": 3.2186508178710938e-06,
+      "psnr_pytorch_mean": 24.476825362236962,
+      "psnr_ort_mean": 24.4768253856022,
+      "psnr_dev_db": 1.4141145854296155e-07,
+      "pass_feature": true,
+      "pass_psnr": true
+    }
+  }
+}

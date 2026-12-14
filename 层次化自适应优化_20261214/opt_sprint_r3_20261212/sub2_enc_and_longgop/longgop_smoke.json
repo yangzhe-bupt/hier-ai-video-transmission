@@ -1,0 +1,402 @@
+{
+  "summary": {
+    "mode": "smoke",
+    "max_gop_per_video": 2,
+    "total_gop": 8,
+    "total_real_frames": 32,
+    "all_nonrepeat": true,
+    "all_bit_exact": true,
+    "total_psnr_violations_strict": 0,
+    "total_ssim_violations_strict": 3,
+    "total_psnr_violations_phase1": 0,
+    "total_ssim_violations_phase1": 0,
+    "elapsed_s": 14.66
+  },
+  "per_video": {
+    "reference": {
+      "n_gop": 2,
+      "real_frames": 8,
+      "duplicate_adjacent_gop_pairs": 0,
+      "nonrepeat_declaration": "顺序读取真实帧，无循环拼接；相邻 GOP 首帧重复对数=0",
+      "monotonic": {
+        "psnr": {
+          "strict": {
+            "violations": 0,
+            "comparisons": 24,
+            "max_delta": 0.0,
+            "details": []
+          },
+          "phase1_mean_first": {
+            "violations": 0,
+            "comparisons": 12,
+            "max_delta": 0.0,
+            "details": []
+          }
+        },
+        "ssim": {
+          "strict": {
+            "violations": 3,
+            "comparisons": 24,
+            "max_delta": 0.000754833221,
+            "details": [
+              {
+                "tier_pair": "B25>B50",
+                "delta": 0.000207185745
+              },
+              {
+                "tier_pair": "B25>B50",
+                "delta": 0.000693261623
+              },
+              {
+                "tier_pair": "B25>B50",
+                "delta": 0.000754833221
+              }
+            ]
+          },
+          "phase1_mean_first": {
+            "violations": 0,
+            "comparisons": 12,
+            "max_delta": 0.0,
+            "details": []
+          }
+        }
+      },
+      "tier_means": {
+        "A": {
+          "psnr": 19.20698863083649,
+          "ssim": 0.5848204493522644
+        },
+        "B25": {
+          "psnr": 19.703214836398708,
+          "ssim": 0.6065650582313538
+        },
+        "B50": {
+          "psnr": 20.414533250044325,
+          "ssim": 0.6088917031884193
+        },
+        "C": {
+          "psnr": 21.280513537372492,
+          "ssim": 0.6257532089948654
+        }
+      },
+      "compression": {
+        "scheme": "TemporalDelta_U8_Zstd",
+        "bit_exact_all": true,
+        "raw_uncompressed": {
+          "total_bytes": 12708,
+          "mean_bytes": 6354.0,
+          "kbps": 304.99
+        },
+        "zlib6": {
+          "total_bytes": 10658,
+          "mean_bytes": 5329.0,
+          "kbps": 255.79
+        },
+        "td_zstd": {
+          "total_bytes": 9351,
+          "mean_bytes": 4675.5,
+          "kbps": 224.42
+        },
+        "header_included": true
+      },
+      "per_gop_byte_detail": [
+        {
+          "gop": 0,
+          "actual": 4,
+          "raw": 6354,
+          "zlib6": 5296,
+          "td_zstd": 4645,
+          "bit_exact": true
+        },
+        {
+          "gop": 1,
+          "actual": 4,
+          "raw": 6354,
+          "zlib6": 5362,
+          "td_zstd": 4706,
+          "bit_exact": true
+        }
+      ],
+      "elapsed_s": 3.26
+    },
+    "sample": {
+      "n_gop": 2,
+      "real_frames": 8,
+      "duplicate_adjacent_gop_pairs": 0,
+      "nonrepeat_declaration": "顺序读取真实帧，无循环拼接；相邻 GOP 首帧重复对数=0",
+      "monotonic": {
+        "psnr": {
+          "strict": {
+            "violations": 0,
+            "comparisons": 24,
+            "max_delta": 0.0,
+            "details": []
+          },
+          "phase1_mean_first": {
+            "violations": 0,
+            "comparisons": 12,
+            "max_delta": 0.0,
+            "details": []
+          }
+        },
+        "ssim": {
+          "strict": {
+            "violations": 0,
+            "comparisons": 24,
+            "max_delta": 0.0,
+            "details": []
+          },
+          "phase1_mean_first": {
+            "violations": 0,
+            "comparisons": 12,
+            "max_delta": 0.0,
+            "details": []
+          }
+        }
+      },
+      "tier_means": {
+        "A": {
+          "psnr": 17.449202308326377,
+          "ssim": 0.5074435360729694
+        },
+        "B25": {
+          "psnr": 18.956604197222408,
+          "ssim": 0.544091708958149
+        },
+        "B50": {
+          "psnr": 20.0085612176643,
+          "ssim": 0.5700646191835403
+        },
+        "C": {
+          "psnr": 22.06308685074525,
+          "ssim": 0.6211263164877892
+        }
+      },
+      "compression": {
+        "scheme": "TemporalDelta_U8_Zstd",
+        "bit_exact_all": true,
+        "raw_uncompressed": {
+          "total_bytes": 12708,
+          "mean_bytes": 6354.0,
+          "kbps": 304.99
+        },
+        "zlib6": {
+          "total_bytes": 11282,
+          "mean_bytes": 5641.0,
+          "kbps": 270.77
+        },
+        "td_zstd": {
+          "total_bytes": 10970,
+          "mean_bytes": 5485.0,
+          "kbps": 263.28
+        },
+        "header_included": true
+      },
+      "per_gop_byte_detail": [
+        {
+          "gop": 0,
+          "actual": 4,
+          "raw": 6354,
+          "zlib6": 5651,
+          "td_zstd": 5580,
+          "bit_exact": true
+        },
+        {
+          "gop": 1,
+          "actual": 4,
+          "raw": 6354,
+          "zlib6": 5631,
+          "td_zstd": 5390,
+          "bit_exact": true
+        }
+      ],
+      "elapsed_s": 3.13
+    },
+    "Johnny": {
+      "n_gop": 2,
+      "real_frames": 8,
+      "duplicate_adjacent_gop_pairs": 0,
+      "nonrepeat_declaration": "顺序读取真实帧，无循环拼接；相邻 GOP 首帧重复对数=0",
+      "monotonic": {
+        "psnr": {
+          "strict": {
+            "violations": 0,
+            "comparisons": 24,
+            "max_delta": 0.0,
+            "details": []
+          },
+          "phase1_mean_first": {
+            "violations": 0,
+            "comparisons": 12,
+            "max_delta": 0.0,
+            "details": []
+          }
+        },
+        "ssim": {
+          "strict": {
+            "violations": 0,
+            "comparisons": 24,
+            "max_delta": 0.0,
+            "details": []
+          },
+          "phase1_mean_first": {
+            "violations": 0,
+            "comparisons": 12,
+            "max_delta": 0.0,
+            "details": []
+          }
+        }
+      },
+      "tier_means": {
+        "A": {
+          "psnr": 19.17408410869607,
+          "ssim": 0.5986221730709076
+        },
+        "B25": {
+          "psnr": 20.152732448220583,
+          "ssim": 0.6405456736683846
+        },
+        "B50": {
+          "psnr": 22.53797099280541,
+          "ssim": 0.6707900837063789
+        },
+        "C": {
+          "psnr": 24.53672160044045,
+          "ssim": 0.7143395096063614
+        }
+      },
+      "compression": {
+        "scheme": "TemporalDelta_U8_Zstd",
+        "bit_exact_all": true,
+        "raw_uncompressed": {
+          "total_bytes": 12708,
+          "mean_bytes": 6354.0,
+          "kbps": 304.99
+        },
+        "zlib6": {
+          "total_bytes": 9755,
+          "mean_bytes": 4877.5,
+          "kbps": 234.12
+        },
+        "td_zstd": {
+          "total_bytes": 8722,
+          "mean_bytes": 4361.0,
+          "kbps": 209.33
+        },
+        "header_included": true
+      },
+      "per_gop_byte_detail": [
+        {
+          "gop": 0,
+          "actual": 4,
+          "raw": 6354,
+          "zlib6": 4609,
+          "td_zstd": 4183,
+          "bit_exact": true
+        },
+        {
+          "gop": 1,
+          "actual": 4,
+          "raw": 6354,
+          "zlib6": 5146,
+          "td_zstd": 4539,
+          "bit_exact": true
+        }
+      ],
+      "elapsed_s": 3.25
+    },
+    "FourPeople": {
+      "n_gop": 2,
+      "real_frames": 8,
+      "duplicate_adjacent_gop_pairs": 0,
+      "nonrepeat_declaration": "顺序读取真实帧，无循环拼接；相邻 GOP 首帧重复对数=0",
+      "monotonic": {
+        "psnr": {
+          "strict": {
+            "violations": 0,
+            "comparisons": 24,
+            "max_delta": 0.0,
+            "details": []
+          },
+          "phase1_mean_first": {
+            "violations": 0,
+            "comparisons": 12,
+            "max_delta": 0.0,
+            "details": []
+          }
+        },
+        "ssim": {
+          "strict": {
+            "violations": 0,
+            "comparisons": 24,
+            "max_delta": 0.0,
+            "details": []
+          },
+          "phase1_mean_first": {
+            "violations": 0,
+            "comparisons": 12,
+            "max_delta": 0.0,
+            "details": []
+          }
+        }
+      },
+      "tier_means": {
+        "A": {
+          "psnr": 20.559818829946597,
+          "ssim": 0.5800007581710815
+        },
+        "B25": {
+          "psnr": 21.32526846553304,
+          "ssim": 0.6110348850488663
+        },
+        "B50": {
+          "psnr": 22.893677236857194,
+          "ssim": 0.6357591450214386
+        },
+        "C": {
+          "psnr": 24.47518091988144,
+          "ssim": 0.6734414771199226
+        }
+      },
+      "compression": {
+        "scheme": "TemporalDelta_U8_Zstd",
+        "bit_exact_all": true,
+        "raw_uncompressed": {
+          "total_bytes": 12708,
+          "mean_bytes": 6354.0,
+          "kbps": 304.99
+        },
+        "zlib6": {
+          "total_bytes": 7690,
+          "mean_bytes": 3845.0,
+          "kbps": 184.56
+        },
+        "td_zstd": {
+          "total_bytes": 7308,
+          "mean_bytes": 3654.0,
+          "kbps": 175.39
+        },
+        "header_included": true
+      },
+      "per_gop_byte_detail": [
+        {
+          "gop": 0,
+          "actual": 4,
+          "raw": 6354,
+          "zlib6": 3770,
+          "td_zstd": 3568,
+          "bit_exact": true
+        },
+        {
+          "gop": 1,
+          "actual": 4,
+          "raw": 6354,
+          "zlib6": 3920,
+          "td_zstd": 3740,
+          "bit_exact": true
+        }
+      ],
+      "elapsed_s": 3.04
+    }
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "device": "CPU",
+  "direction": "modelb_bottleneck_slim_4bit",
+  "checkpoint_sha256": "a390a67d9408555ebb73d37df810799b8cc2690b214549487ba75fab6ca0e1b4",
+  "max_steps": 25,
+  "max_seconds": 1500,
+  "loss": "L1+0.5*(1-SSIM)",
+  "bottleneck": "Conv3d 64->10 1x1 stride(1,2,2) + 4bit STE + ConvTranspose3d 10->64",
+  "nominal_bytes_per_gop_original": 196608,
+  "nominal_bytes_per_gop_slim": 5120,
+  "nominal_mbps_original_24fps": 37.749,
+  "nominal_mbps_slim_24fps": 0.983,
+  "note": "Model B 10.111Mbps 为项目既有口径；此处名义码率按特征元素×bit 透明计算，勿与 Model A 混用",
+  "holdout": [
+    "Johnny",
+    "FourPeople"
+  ],
+  "baseline_unslim": {
+    "Johnny": {
+      "psnr": 40.0401,
+      "ssim": 0.97701
+    },
+    "FourPeople": {
+      "psnr": 41.0711,
+      "ssim": 0.98298
+    }
+  },
+  "baseline_slim_untrained": {
+    "Johnny": {
+      "psnr": 13.52,
+      "ssim": 0.20711
+    },
+    "FourPeople": {
+      "psnr": 12.9704,
+      "ssim": 0.18934
+    }
+  },
+  "steps": [
+    {
+      "step": 1,
+      "train": "sample_g2",
+      "loss": 0.65686,
+      "l1": 0.250479,
+      "ssim": 0.18724
+    },
+    {
+      "step": 2,
+      "train": "sample_g0",
+      "loss": 0.666111,
+      "l1": 0.259361,
+      "ssim": 0.186501
+    },
+    {
+      "step": 3,
+      "train": "sample_g0",
+      "loss": 0.664511,
+      "l1": 0.258837,
+      "ssim": 0.188653
+    },
+    {
+      "step": 4,
+      "train": "sample_g2",
+      "loss": 0.652276,
+      "l1": 0.248925,
+      "ssim": 0.193299
+    },
+    {
+      "step": 5,
+      "train": "reference_g2",
+      "loss": 0.509257,
+      "l1": 0.127343,
+      "ssim": 0.236171,
+      "holdout": {
+        "Johnny": {
+          "psnr": 13.5738,
+          "ssim": 0.21816
+        },
+        "FourPeople": {
+          "psnr": 12.991,
+          "ssim": 0.19854
+        }
+      }
+    },
+    {
+      "step": 6,
+      "train": "reference_g2",
+      "loss": 0.508144,
+      "l1": 0.127253,
+      "ssim": 0.238219
+    },
+    {
+      "step": 7,
+      "train": "reference_g0",
+      "loss": 0.505775,
+      "l1": 0.125915,
+      "ssim": 0.24028
+    },
+    {
+      "step": 8,
+      "train": "reference_g1",
+      "loss": 0.504805,
+      "l1": 0.126361,
+      "ssim": 0.243111
+    },
+    {
+      "step": 9,
+      "train": "sample_g0",
+      "loss": 0.659424,
+      "l1": 0.257711,
+      "ssim": 0.196573
+    },
+    {
+      "step": 10,
+      "train": "sample_g0",
+      "loss": 0.658829,
+      "l1": 0.257636,
+      "ssim": 0.197614,
+      "holdout": {
+        "Johnny": {
+          "psnr": 13.6002,
+          "ssim": 0.22692
+        },
+        "FourPeople": {
+          "psnr": 13.0331,
+          "ssim": 0.2057
+        }
+      }
+    },
+    {
+      "step": 11,
+      "train": "reference_g1",
+      "loss": 0.50144,
+      "l1": 0.126051,
+      "ssim": 0.249222
+    },
+    {
+      "step": 12,
+      "train": "reference_g2",
+      "loss": 0.501204,
+      "l1": 0.12659,
+      "ssim": 0.250773
+    },
+    {
+      "step": 13,
+      "train": "reference_g1",
+      "loss": 0.499289,
+      "l1": 0.125876,
+      "ssim": 0.253174
+    },
+    {
+      "step": 14,
+      "train": "sample_g1",
+      "loss": 0.646306,
+      "l1": 0.249798,
+      "ssim": 0.206985
+    },
+    {
+      "step": 15,
+      "train": "reference_g0",
+      "loss": 0.496788,
+      "l1": 0.125053,
+      "ssim": 0.25653,
+      "holdout": {
+        "Johnny": {
+          "psnr": 13.6251,
+          "ssim": 0.23371
+        },
+        "FourPeople": {
+          "psnr": 13.0753,
+          "ssim": 0.21189
+        }
+      }
+    },
+    {
+      "step": 16,
+      "train": "reference_g1",
+      "loss": 0.496208,
+      "l1": 0.12549,
+      "ssim": 0.258563
+    },
+    {
+      "step": 17,
+      "train": "sample_g0",
+      "loss": 0.655038,
+      "l1": 0.257146,
+      "ssim": 0.204217
+    },
+    {
+      "step": 18,
+      "train": "reference_g0",
+      "loss": 0.493908,
+      "l1": 0.124684,
+      "ssim": 0.261554
+    },
+    {
+      "step": 19,
+      "train": "sample_g0",
+      "loss": 0.65416,
+      "l1": 0.257128,
+      "ssim": 0.205937
+    },
+    {
+      "step": 20,
+      "train": "sample_g0",
+      "loss": 0.653698,
+      "l1": 0.257114,
+      "ssim": 0.206831,
+      "holdout": {
+        "Johnny": {
+          "psnr": 13.64,
+          "ssim": 0.23949
+        },
+        "FourPeople": {
+          "psnr": 13.1088,
+          "ssim": 0.21754
+        }
+      }
+    },
+    {
+      "step": 21,
+      "train": "sample_g2",
+      "loss": 0.641914,
+      "l1": 0.247342,
+      "ssim": 0.210857
+    },
+    {
+      "step": 22,
+      "train": "reference_g0",
+      "loss": 0.491015,
+      "l1": 0.124427,
+      "ssim": 0.266824
+    },
+    {
+      "step": 23,
+      "train": "sample_g1",
+      "loss": 0.641826,
+      "l1": 0.249281,
+      "ssim": 0.214909
+    },
+    {
+      "step": 24,
+      "train": "reference_g1",
+      "loss": 0.490185,
+      "l1": 0.124956,
+      "ssim": 0.269543
+    },
+    {
+      "step": 25,
+      "train": "reference_g2",
+      "loss": 0.490331,
+      "l1": 0.125495,
+      "ssim": 0.270327,
+      "holdout": {
+        "Johnny": {
+          "psnr": 13.6526,
+          "ssim": 0.24486
+        },
+        "FourPeople": {
+          "psnr": 13.128,
+          "ssim": 0.22215
+        }
+      }
+    }
+  ],
+  "elapsed_s": 40.3,
+  "final": {
+    "Johnny": {
+      "psnr": 13.6526,
+      "ssim": 0.24486
+    },
+    "FourPeople": {
+      "psnr": 13.128,
+      "ssim": 0.22215
+    }
+  },
+  "weights": "tune4_bottleneck_4bit.pt",
+  "model_a_reference_only": {
+    "C_dB": 21.28,
+    "note": "不同模型/码率，仅作跨模型参考，不混用口径"
+  }
+}

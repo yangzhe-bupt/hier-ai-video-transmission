@@ -1,0 +1,361 @@
+{
+  "evidence_kind": "common32_real_trained_three_tier_psnr_local",
+  "status": "OFFLINE_QUALITY_ONLY_not_realtime_not_loss_not_1Mbps",
+  "model": {
+    "checkpoint": "C:\\Users\\1\\Desktop\\still-use\\PING班课程\\PING_LAN_TRAINED_20261201\\assets\\mst_trained.pt",
+    "checkpoint_sha256": "b77d15cafdc65bf1b2dbfa1b073ab0422643a5416284591caeae384fd9cc4224",
+    "variant": "residual_branches_moe_3bit",
+    "bits": 3,
+    "common_shape": [
+      1,
+      1,
+      120,
+      8,
+      8
+    ],
+    "individual_shape": [
+      1,
+      4,
+      144,
+      4,
+      4
+    ]
+  },
+  "reference": {
+    "video": "C:\\Users\\1\\Desktop\\still-use\\PING班课程\\PING_LAN_TRAINED_20261201\\assets\\reference_original.mp4",
+    "sha256": "dd034882cf960dca406d6dea738eccc8728bbe39b716f846052211b0e4bb1c3e",
+    "gops": 4,
+    "frames": 16,
+    "crop": "256x256 center"
+  },
+  "metric": {
+    "psnr": "per-frame, on 256x256 center crop GT",
+    "lpips": "NA (lpips package unavailable in this env, not fabricated)",
+    "byte_scope": "branch payload after 3bit pack; excludes per-packet header/IP-UDP; rho>0 bytes are ESTIMATES by channel fraction"
+  },
+  "summary": {
+    "A_common_only": {
+      "psnr_mean": 19.2089,
+      "psnr_std": 0.0072,
+      "bytes_total": 2880
+    },
+    "B_ch25": {
+      "psnr_mean": 19.6135,
+      "psnr_std": 0.0628,
+      "bytes_total": 3744
+    },
+    "B_ch50": {
+      "psnr_mean": 20.229,
+      "psnr_std": 0.0422,
+      "bytes_total": 4608
+    },
+    "C_full": {
+      "psnr_mean": 21.2799,
+      "psnr_std": 0.019,
+      "bytes_total": 6336
+    }
+  },
+  "monotonicity": {
+    "psnr_mean_monotonic": true,
+    "bytes_strict_monotonic": true,
+    "per_frame_violations": 0,
+    "per_frame_comparisons": 48,
+    "violation_rate": 0.0
+  },
+  "rows": [
+    {
+      "gop": 0,
+      "variant": "A_common_only",
+      "rho": 0.0,
+      "actual_frames": 4,
+      "psnr_per_frame": [
+        19.0588,
+        19.3938,
+        19.3817,
+        18.9882
+      ],
+      "psnr_mean": 19.2056,
+      "bytes_common": 2880,
+      "bytes_individual": 0,
+      "bytes_total": 2880,
+      "byte_kind": "exact_channel_truncated_repacked",
+      "channels_kept": 0
+    },
+    {
+      "gop": 0,
+      "variant": "B_ch25",
+      "rho": 0.25,
+      "actual_frames": 4,
+      "psnr_per_frame": [
+        19.5027,
+        19.7404,
+        19.8171,
+        19.6728
+      ],
+      "psnr_mean": 19.6832,
+      "bytes_common": 2880,
+      "bytes_individual": 864,
+      "bytes_total": 3744,
+      "byte_kind": "exact_channel_truncated_repacked",
+      "channels_kept": 36
+    },
+    {
+      "gop": 0,
+      "variant": "B_ch50",
+      "rho": 0.5,
+      "actual_frames": 4,
+      "psnr_per_frame": [
+        20.1748,
+        20.3725,
+        20.293,
+        20.1935
+      ],
+      "psnr_mean": 20.2584,
+      "bytes_common": 2880,
+      "bytes_individual": 1728,
+      "bytes_total": 4608,
+      "byte_kind": "exact_channel_truncated_repacked",
+      "channels_kept": 72
+    },
+    {
+      "gop": 0,
+      "variant": "C_full",
+      "rho": 1.0,
+      "actual_frames": 4,
+      "psnr_per_frame": [
+        21.1883,
+        21.3246,
+        21.264,
+        21.2493
+      ],
+      "psnr_mean": 21.2565,
+      "bytes_common": 2880,
+      "bytes_individual": 3456,
+      "bytes_total": 6336,
+      "byte_kind": "exact_channel_truncated_repacked",
+      "channels_kept": 144
+    },
+    {
+      "gop": 1,
+      "variant": "A_common_only",
+      "rho": 0.0,
+      "actual_frames": 4,
+      "psnr_per_frame": [
+        19.0953,
+        19.3203,
+        19.3448,
+        19.073
+      ],
+      "psnr_mean": 19.2083,
+      "bytes_common": 2880,
+      "bytes_individual": 0,
+      "bytes_total": 2880,
+      "byte_kind": "exact_channel_truncated_repacked",
+      "channels_kept": 0
+    },
+    {
+      "gop": 1,
+      "variant": "B_ch25",
+      "rho": 0.25,
+      "actual_frames": 4,
+      "psnr_per_frame": [
+        19.7235,
+        19.7606,
+        19.7225,
+        19.4684
+      ],
+      "psnr_mean": 19.6688,
+      "bytes_common": 2880,
+      "bytes_individual": 864,
+      "bytes_total": 3744,
+      "byte_kind": "exact_channel_truncated_repacked",
+      "channels_kept": 36
+    },
+    {
+      "gop": 1,
+      "variant": "B_ch50",
+      "rho": 0.5,
+      "actual_frames": 4,
+      "psnr_per_frame": [
+        20.2568,
+        20.3389,
+        20.357,
+        20.1559
+      ],
+      "psnr_mean": 20.2771,
+      "bytes_common": 2880,
+      "bytes_individual": 1728,
+      "bytes_total": 4608,
+      "byte_kind": "exact_channel_truncated_repacked",
+      "channels_kept": 72
+    },
+    {
+      "gop": 1,
+      "variant": "C_full",
+      "rho": 1.0,
+      "actual_frames": 4,
+      "psnr_per_frame": [
+        21.3223,
+        21.2768,
+        21.329,
+        21.2899
+      ],
+      "psnr_mean": 21.3045,
+      "bytes_common": 2880,
+      "bytes_individual": 3456,
+      "bytes_total": 6336,
+      "byte_kind": "exact_channel_truncated_repacked",
+      "channels_kept": 144
+    },
+    {
+      "gop": 2,
+      "variant": "A_common_only",
+      "rho": 0.0,
+      "actual_frames": 4,
+      "psnr_per_frame": [
+        19.1543,
+        19.3951,
+        19.3296,
+        19.0033
+      ],
+      "psnr_mean": 19.2206,
+      "bytes_common": 2880,
+      "bytes_individual": 0,
+      "bytes_total": 2880,
+      "byte_kind": "exact_channel_truncated_repacked",
+      "channels_kept": 0
+    },
+    {
+      "gop": 2,
+      "variant": "B_ch25",
+      "rho": 0.25,
+      "actual_frames": 4,
+      "psnr_per_frame": [
+        19.4382,
+        19.5857,
+        19.6648,
+        19.5085
+      ],
+      "psnr_mean": 19.5493,
+      "bytes_common": 2880,
+      "bytes_individual": 864,
+      "bytes_total": 3744,
+      "byte_kind": "exact_channel_truncated_repacked",
+      "channels_kept": 36
+    },
+    {
+      "gop": 2,
+      "variant": "B_ch50",
+      "rho": 0.5,
+      "actual_frames": 4,
+      "psnr_per_frame": [
+        20.1393,
+        20.1782,
+        20.246,
+        20.1115
+      ],
+      "psnr_mean": 20.1687,
+      "bytes_common": 2880,
+      "bytes_individual": 1728,
+      "bytes_total": 4608,
+      "byte_kind": "exact_channel_truncated_repacked",
+      "channels_kept": 72
+    },
+    {
+      "gop": 2,
+      "variant": "C_full",
+      "rho": 1.0,
+      "actual_frames": 4,
+      "psnr_per_frame": [
+        21.22,
+        21.3341,
+        21.2721,
+        21.2428
+      ],
+      "psnr_mean": 21.2672,
+      "bytes_common": 2880,
+      "bytes_individual": 3456,
+      "bytes_total": 6336,
+      "byte_kind": "exact_channel_truncated_repacked",
+      "channels_kept": 144
+    },
+    {
+      "gop": 3,
+      "variant": "A_common_only",
+      "rho": 0.0,
+      "actual_frames": 4,
+      "psnr_per_frame": [
+        19.1352,
+        19.4351,
+        19.3338,
+        18.9007
+      ],
+      "psnr_mean": 19.2012,
+      "bytes_common": 2880,
+      "bytes_individual": 0,
+      "bytes_total": 2880,
+      "byte_kind": "exact_channel_truncated_repacked",
+      "channels_kept": 0
+    },
+    {
+      "gop": 3,
+      "variant": "B_ch25",
+      "rho": 0.25,
+      "actual_frames": 4,
+      "psnr_per_frame": [
+        19.4135,
+        19.6522,
+        19.7838,
+        19.3606
+      ],
+      "psnr_mean": 19.5525,
+      "bytes_common": 2880,
+      "bytes_individual": 864,
+      "bytes_total": 3744,
+      "byte_kind": "exact_channel_truncated_repacked",
+      "channels_kept": 36
+    },
+    {
+      "gop": 3,
+      "variant": "B_ch50",
+      "rho": 0.5,
+      "actual_frames": 4,
+      "psnr_per_frame": [
+        20.1258,
+        20.2254,
+        20.2919,
+        20.203
+      ],
+      "psnr_mean": 20.2116,
+      "bytes_common": 2880,
+      "bytes_individual": 1728,
+      "bytes_total": 4608,
+      "byte_kind": "exact_channel_truncated_repacked",
+      "channels_kept": 72
+    },
+    {
+      "gop": 3,
+      "variant": "C_full",
+      "rho": 1.0,
+      "actual_frames": 4,
+      "psnr_per_frame": [
+        21.2908,
+        21.2554,
+        21.3118,
+        21.3085
+      ],
+      "psnr_mean": 21.2916,
+      "bytes_common": 2880,
+      "bytes_individual": 3456,
+      "bytes_total": 6336,
+      "byte_kind": "exact_channel_truncated_repacked",
+      "channels_kept": 144
+    }
+  ],
+  "limitations": [
+    "C' upper bound equals C because encoder outputs decomposed branches; original un-decomposed latent not exposed by this codec",
+    "intermediate bytes are exact wire payloads of channel-truncated individual codes (k/144 channels packed at 3bit); decoder receives zero-filled full-shape branch",
+    "PSNR only; no LPIPS (env lacks lpips/torchvision)",
+    "offline, lossless, no deadline integration, no physical network"
+  ]
+}

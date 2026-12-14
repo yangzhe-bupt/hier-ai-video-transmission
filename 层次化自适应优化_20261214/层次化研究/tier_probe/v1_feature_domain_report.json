@@ -1,0 +1,52 @@
+{
+  "schema_version": "tier-probe-v0",
+  "evidence_kind": "feature_domain_tier_mechanism_selfcheck_no_decoder_no_quality",
+  "shape": [
+    1,
+    4,
+    24,
+    32,
+    32
+  ],
+  "downsample_factor": 2,
+  "tiers": {
+    "tier0_common_only": {
+      "channel_fraction": 0.0,
+      "individual_channels_kept": 0,
+      "error": {
+        "mse": 5.2654024758963096e-05,
+        "relative_frobenius": 0.09001345103382298
+      },
+      "payload_float32_bytes": 98304
+    },
+    "tier1_common_partial": {
+      "channel_fraction": 0.5,
+      "individual_channels_kept": 12,
+      "error": {
+        "mse": 3.631476352574134e-05,
+        "relative_frobenius": 0.07475379341988148
+      },
+      "payload_float32_bytes": 147456
+    },
+    "tier2_full": {
+      "channel_fraction": 1.0,
+      "individual_channels_kept": 24,
+      "error": {
+        "mse": 2.5327160584423458e-05,
+        "relative_frobenius": 0.062428784296983536
+      },
+      "payload_float32_bytes": 196608
+    }
+  },
+  "checks": {
+    "tier_error_monotone_nonincreasing": true,
+    "tier_payload_monotone_nondecreasing": true
+  },
+  "passed": true,
+  "limitations": [
+    "feature-domain errors only; no RGB decoder, no LPIPS/PSNR",
+    "v1 sample features come from an untrained patch-embedding/downsample model",
+    "byte counts are uncompressed float32 tensor payload, not wire bytes",
+    "does not prove independent video decodability or Common32 hierarchy"
+  ]
+}

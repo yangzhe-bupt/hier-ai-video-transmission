@@ -1,0 +1,50 @@
+{
+  "created_at": "2026-12-14",
+  "venv": "E:\\PING_6G_AI_Codec_20261209\\.venv-gpu",
+  "strategy": "create independent .venv-gpu; NEVER touch .venv-ping-lan",
+  "steps": [
+    {
+      "cmd": "E:\\PING_6G_AI_Codec_20261209\\_桌面主副本_PING班课程\\.venv-ping-lan\\Scripts\\python.exe -m venv E:\\PING_6G_AI_Codec_20261209\\.venv-gpu",
+      "rc": 0,
+      "sec": 35.9,
+      "tail": ""
+    },
+    {
+      "cmd": "E:\\PING_6G_AI_Codec_20261209\\.venv-gpu\\Scripts\\python.exe -m pip install --index-url https://download.pytorch.org/whl/cu128",
+      "rc": 0,
+      "sec": 529.2,
+      "tail": "----------------------- 162.5/162.5 kB 4.9 MB/s eta 0:00:00\nDownloading https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl (134 kB)\n   ---------------------------------------- 134.9/134.9 kB 4.0 MB/s eta 0:00:00\nUsing cached numpy-2.4.6-cp311-cp311-win_amd64.whl (12.6 MB)\nDownloading https://download.pytorch.org/whl/markupsafe-3.0.3-cp311-cp311-win_amd64.whl (15 kB)\nUsing cached mpmath-1.3.0-py3-none-any.whl (536 kB)\nInstalling collected packages: mpmath, typing-extensions, sympy, pillow, numpy, networkx, MarkupSafe, fsspec, filelock, jinja2, torch, torchvision\nSuccessfully installed MarkupSafe-3.0.3 filelock-4.2.4 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.6.1 numpy-2.4.6 pillow-13.0.0 sympy-1.14.0 torch-2.11.0+cu128 torchvision-0.26.0+cu128 typing-extensions-4.16.0\n"
+    },
+    {
+      "cmd": "E:\\PING_6G_AI_Codec_20261209\\.venv-gpu\\Scripts\\python.exe -m pip install lpips",
+      "rc": 0,
+      "sec": 59.3,
+      "tail": "MarkupSafe>=2.0 in e:\\ping_6g_ai_codec_20261209\\.venv-gpu\\lib\\site-packages (from jinja2->torch>=0.4.0->lpips) (3.0.3)\nDownloading lpips-0.1.4-py3-none-any.whl (53 kB)\n   ---------------------------------------- 53.8/53.8 kB 702.0 kB/s eta 0:00:00\nUsing cached scipy-1.17.1-cp311-cp311-win_amd64.whl (36.6 MB)\nDownloading tqdm-4.70.1-py3-none-any.whl (80 kB)\n   ---------------------------------------- 80.2/80.2 kB 1.5 MB/s eta 0:00:00\nDownloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)\nInstalling collected packages: scipy, colorama, tqdm, lpips\nSuccessfully installed colorama-0.4.6 lpips-0.1.4 scipy-1.17.1 tqdm-4.70.1\n\n[notice] A new release of pip is available: 24.0 -> 26.3.1\n[notice] To update, run: E:\\PING_6G_AI_Codec_20261209\\.venv-gpu\\Scripts\\python.exe -m pip install --upgrade pip\n"
+    },
+    {
+      "pkg": "lpips",
+      "ok": true
+    },
+    {
+      "cmd": "E:\\PING_6G_AI_Codec_20261209\\.venv-gpu\\Scripts\\python.exe -m pip install onnxruntime-gpu",
+      "rc": 0,
+      "sec": 24.2,
+      "tail": "ting protobuf>=4.25.8 (from onnxruntime-gpu)\n  Using cached protobuf-7.37.0-cp310-abi3-win_amd64.whl.metadata (587 bytes)\nDownloading onnxruntime_gpu-1.32.0-cp311-cp311-win_amd64.whl (157.8 MB)\n   --------------------------------------- 157.8/157.8 MB 16.4 MB/s eta 0:00:00\nUsing cached protobuf-7.37.0-cp310-abi3-win_amd64.whl (473 kB)\nDownloading flatbuffers-26.12.11-py3-none-any.whl (30 kB)\nUsing cached packaging-26.4-py3-none-any.whl (140 kB)\nInstalling collected packages: flatbuffers, protobuf, packaging, onnxruntime-gpu\nSuccessfully installed flatbuffers-26.12.11 onnxruntime-gpu-1.32.0 packaging-26.4 protobuf-7.37.0\n\n[notice] A new release of pip is available: 24.0 -> 26.3.1\n[notice] To update, run: E:\\PING_6G_AI_Codec_20261209\\.venv-gpu\\Scripts\\python.exe -m pip install --upgrade pip\n"
+    },
+    {
+      "pkg": "onnxruntime-gpu",
+      "ok": true
+    },
+    {
+      "cmd": "E:\\PING_6G_AI_Codec_20261209\\.venv-gpu\\Scripts\\python.exe -c import torch;print('CUDA',torch.cuda.is_available());print('DEV',torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'none')",
+      "rc": 0,
+      "sec": 19.8,
+      "tail": "CUDA True\nDEV NVIDIA GeForce RTX 5070 Laptop GPU\n"
+    }
+  ],
+  "status": "READY",
+  "detail": "elapsed=668.5s cuda=True",
+  "cuda_available": true,
+  "verify_tail": "CUDA True\nDEV NVIDIA GeForce RTX 5070 Laptop GPU\n",
+  "elapsed_s": 668.5
+}

@@ -1,0 +1,14 @@
+{
+  "tag": "step10",
+  "device": "CPU",
+  "results": {
+    "Johnny": {
+      "psnr": 13.6002,
+      "ssim": 0.22692
+    },
+    "FourPeople": {
+      "psnr": 13.0331,
+      "ssim": 0.2057
+    }
+  }
+}

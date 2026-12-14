@@ -1,0 +1,53 @@
+{
+  "evidence_kind": "best_quant_config",
+  "decision": "KEEP_ENTROPY_ONLY",
+  "recommended": {
+    "name": "entropy_zlib_baseline",
+    "quantizer": "baseline_global_uniform_3bit [-1,1], step=2/7",
+    "entropy": "zlib level 6 对每 GOP 的 common/individual 打包码流无损压缩",
+    "order": "per_gop_energy (18B 位图头未压缩)",
+    "why": [
+      "画质与冻结基线逐帧完全一致（无损压缩），PSNR/SSIM 零回退",
+      "C 档真实线字节 6354 -> 5344 (-1010B, 15.9%)，304.99 -> 256.51 kbps",
+      "A 档 2898 -> 2053 (29.16%)，B25 3762 -> 2893 (23.1%)，B50 4626 -> 3706 (19.89%)",
+      "4 视频平均、同字节预算 3762B/GOP 的 PSNR 20.011 -> 21.682 dB，4626B/GOP 21.451 -> 22.533 dB",
+      "4 视频 × 4 档 PSNR/SSIM 逐帧单调违例均为 0，真实线字节严格递增"
+    ]
+  },
+  "alternatives": {
+    "raw_only_mu3": {
+      "name": "mulaw_mu3",
+      "note": "仅 +2B mu 档位头、4 视频全 0 违例；A/B25/B50/C 平均 PSNR 增益 +0.045/+0.033/+0.021/+0.004 dB，SSIM 四档全正；幅度很小，且加 zlib 后 RD 不如 baseline+zlib",
+      "c_tier_delta": {
+        "psnr_db": 0.0038,
+        "ssim": 0.00079,
+        "bytes": 2,
+        "kbps": 0.1
+      }
+    },
+    "zstd": {
+      "name": "entropy_zstd_baseline",
+      "note": "同样无损，C 档 5436B / 260.93kbps，略逊于 zlib（zlib 少 92B）"
+    },
+    "rd_upper_bound_only": {
+      "names": [
+        "asym_c4_i3",
+        "asym_c5_i3",
+        "asym_c5_i4"
+      ],
+      "note": "bits=4/5 未在本模型训练，仅 RD 上界；C 档均值 +0.115~0.171dB （Johnny 最高 +0.264dB）但多 2016~4128B（+96.8~198.1kbps），禁止称可交付"
+    },
+    "rejected": {
+      "perchannel_3bit": "B25 平均 +0.379dB 但 SSIM -0.0066；C 档 +0.098dB 但 +1056B，reference 逐帧 SSIM 4 违例；逐通道 min/max 使码流更接近均匀，zlib 压缩收益从 15.9% 跌到 ~3%",
+      "mulaw_mu7_mu15": "留出集 Johnny/FourPeople C 档 PSNR 下降 0.04~0.17dB，未过 gate"
+    }
+  },
+  "limits": [
+    "离线 CPU-only 实验；未做 UDP/丢包/deadline 端到端验证",
+    "LPIPS=NA（环境缺失，未伪造）",
+    "熵编码仅压缩码流，未压缩排序头/scale 头；需收发双方同步 zlib level6 或 zstd level6",
+    "所有字节口径含 per_gop_energy 18B 头；与旧报告未含头的 2880/3744/4608/6336 相差 18B",
+    "kbps = bytes_per_gop × 8 × 24 / 4 / 1000（4 帧/GOP，24fps）"
+  ],
+  "source_report": "E:\\PING_6G_AI_Codec_20261209\\opt_sprint_20261211\\sub1_quant\\report.json"
+}

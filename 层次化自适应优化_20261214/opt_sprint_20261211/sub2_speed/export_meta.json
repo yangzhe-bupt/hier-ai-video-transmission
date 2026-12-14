@@ -1,0 +1,27 @@
+{
+  "opset": 17,
+  "status": "ok",
+  "out_shape": [
+    1,
+    4,
+    3,
+    256,
+    256
+  ],
+  "shape_common": [
+    1,
+    1,
+    120,
+    8,
+    8
+  ],
+  "shape_individual": [
+    1,
+    4,
+    144,
+    4,
+    4
+  ],
+  "export_seconds": 17.76,
+  "onnx_bytes": 20857879
+}

@@ -1,0 +1,111 @@
+{
+  "phase": "Phase0",
+  "evidence_kind": "guard_tests_baseline_freeze",
+  "status": "PASS",
+  "limits": [
+    "offline_only",
+    "3bit",
+    "no LPIPS (package unavailable)",
+    "seed is NOT a variation dimension (METH-01)"
+  ],
+  "checks": {
+    "G0_checkpoint_sha256": {
+      "value": "b77d15cafdc65bf1b2dbfa1b073ab0422643a5416284591caeae384fd9cc4224",
+      "expected": "b77d15cafdc65bf1b2dbfa1b073ab0422643a5416284591caeae384fd9cc4224",
+      "pass": true
+    },
+    "G1_four_videos_distinct": {
+      "file_sha256": {
+        "reference": "dd034882cf960dca406d6dea738eccc8728bbe39b716f846052211b0e4bb1c3e",
+        "sample": "2892966a2385e88cd42322ab2fca1c917937a5dd4d97c5ab7746c48082d96160",
+        "Johnny": "911b11f1d3defd6d3bd29a613d585a4a91ae3dc2c575d6315e8642213010993a",
+        "FourPeople": "6fa72f9c39292902a958acabb7d30fdfeced1d6d58d600d06d47dfb3751db324"
+      },
+      "pixel_sha256": {
+        "reference": "2acc12a0c1d72a5ea43da185e1e2beb5087d4aef1f5d0f7b0cdf29b66816f55d",
+        "sample": "8f58ad55f59b80ffd745c8aab017c89060fb2a4197852bf6fa67cb221f9b8893",
+        "Johnny": "4ff154dd1cd3ef45bd67a5adfd14535946609873b090344e6194698d04265e62",
+        "FourPeople": "1445b519750cefeb31aa0da51a5c6b63484fc69e16c4b0e81ff09859f0100edc"
+      },
+      "all_files_distinct": true,
+      "all_pixels_distinct": true,
+      "check_is_reference_copy": true,
+      "pass": true
+    },
+    "G2_neutral_zero_baseline": {
+      "gops": 4,
+      "summary": {
+        "A_common_only": {
+          "psnr_mean": 19.2089,
+          "ssim_mean": 0.58589,
+          "bytes": 2880,
+          "frames": 16
+        },
+        "B_ch25": {
+          "psnr_mean": 19.7194,
+          "ssim_mean": 0.6078,
+          "bytes": 3744,
+          "frames": 16
+        },
+        "B_ch50": {
+          "psnr_mean": 20.3991,
+          "ssim_mean": 0.60929,
+          "bytes": 4608,
+          "frames": 16
+        },
+        "C_full": {
+          "psnr_mean": 21.28,
+          "ssim_mean": 0.62597,
+          "bytes": 6336,
+          "frames": 16
+        }
+      },
+      "A_expected_approx": 19.21,
+      "C_expected_approx": 21.27978,
+      "pass": true
+    },
+    "G3_minus_one_counterexample": {
+      "B50_wrong_fill_psnr_mean": 16.8185,
+      "B50_correct_fill_psnr_mean": 20.3991,
+      "pass": true
+    },
+    "G4_monotonic": {
+      "scope": "energy_desc (current best layering criterion)",
+      "psnr_means": [
+        19.2089,
+        19.7194,
+        20.3991,
+        21.28
+      ],
+      "ssim_means": [
+        0.58589,
+        0.6078,
+        0.60929,
+        0.62597
+      ],
+      "bytes": [
+        2880,
+        3744,
+        4608,
+        6336
+      ],
+      "index_ssim_means_known_artifact": [
+        0.58589,
+        0.56126,
+        0.59177,
+        0.62597
+      ],
+      "index_ssim_drops_at_B25": true,
+      "note": "index 排序 B25 SSIM 下降是 11号文档已裁决的索引截断伪影；能量降序消除，故护栏以能量降序为准",
+      "psnr_nonincreasing_violations": 0,
+      "ssim_nonincreasing_violations": 0,
+      "bytes_strict": true,
+      "pass": true
+    },
+    "G5_deterministic_inference": {
+      "same_bits_after_seed_change": true,
+      "pass": true
+    }
+  },
+  "all_pass": true
+}

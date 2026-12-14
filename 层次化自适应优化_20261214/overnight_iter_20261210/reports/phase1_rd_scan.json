@@ -1,0 +1,1074 @@
+{
+  "evidence_kind": "phase1_k_bits_rd_scan",
+  "status": "OFFLINE_ONLY",
+  "best_order": "static_ablation_gain",
+  "gops": 3,
+  "k_list": [
+    0,
+    18,
+    36,
+    54,
+    72,
+    108,
+    144
+  ],
+  "bits_list": [
+    2,
+    3,
+    4
+  ],
+  "videos": {
+    "reference": {
+      "2": {
+        "table": {
+          "0": {
+            "psnr": 19.04358934987945,
+            "ssim": 0.5626518030961355,
+            "mssim": 0.5944660703341166,
+            "gmsd": 0.31654450049002963,
+            "bytes": 1920,
+            "bytes_common": 1920,
+            "bytes_ind": 0,
+            "bytes_header": 0
+          },
+          "18": {
+            "psnr": 19.27344223647597,
+            "ssim": 0.5355694790681204,
+            "mssim": 0.5959035257498423,
+            "gmsd": 0.31310349702835083,
+            "bytes": 2208,
+            "bytes_common": 1920,
+            "bytes_ind": 288,
+            "bytes_header": 0
+          },
+          "36": {
+            "psnr": 19.47527572510377,
+            "ssim": 0.5366893311341604,
+            "mssim": 0.6136249353488287,
+            "gmsd": 0.3121374025940895,
+            "bytes": 2496,
+            "bytes_common": 1920,
+            "bytes_ind": 576,
+            "bytes_header": 0
+          },
+          "54": {
+            "psnr": 19.773086415971814,
+            "ssim": 0.5462136914332708,
+            "mssim": 0.6320716639359792,
+            "gmsd": 0.3123590325315793,
+            "bytes": 2784,
+            "bytes_common": 1920,
+            "bytes_ind": 864,
+            "bytes_header": 0
+          },
+          "72": {
+            "psnr": 19.889296001727175,
+            "ssim": 0.5458100289106369,
+            "mssim": 0.6408090144395828,
+            "gmsd": 0.31123480449120206,
+            "bytes": 3072,
+            "bytes_common": 1920,
+            "bytes_ind": 1152,
+            "bytes_header": 0
+          },
+          "108": {
+            "psnr": 20.238518125429078,
+            "ssim": 0.5663621574640274,
+            "mssim": 0.6672774453957876,
+            "gmsd": 0.31141584863265354,
+            "bytes": 3648,
+            "bytes_common": 1920,
+            "bytes_ind": 1728,
+            "bytes_header": 0
+          },
+          "144": {
+            "psnr": 20.915549191070287,
+            "ssim": 0.5961751192808151,
+            "mssim": 0.715180441737175,
+            "gmsd": 0.31313608835140866,
+            "bytes": 4224,
+            "bytes_common": 1920,
+            "bytes_ind": 2304,
+            "bytes_header": 0
+          }
+        },
+        "mean_psnr_mono": true,
+        "mean_ssim_mono": false,
+        "bytes_strict": true,
+        "frame_monotonic_psnr": {
+          "violations": 0,
+          "comparisons": 24
+        },
+        "frame_monotonic_ssim": {
+          "violations": 7,
+          "comparisons": 24
+        },
+        "bd_psnr_area": 45869.8,
+        "bd_ssim_area": 1280.85
+      },
+      "3": {
+        "table": {
+          "0": {
+            "psnr": 19.211521215743307,
+            "ssim": 0.5855558117230734,
+            "mssim": 0.6154962331056595,
+            "gmsd": 0.3182825744152069,
+            "bytes": 2880,
+            "bytes_common": 2880,
+            "bytes_ind": 0,
+            "bytes_header": 0
+          },
+          "18": {
+            "psnr": 19.537422269820432,
+            "ssim": 0.5581057816743851,
+            "mssim": 0.619608203570048,
+            "gmsd": 0.31466339031855267,
+            "bytes": 3312,
+            "bytes_common": 2880,
+            "bytes_ind": 432,
+            "bytes_header": 0
+          },
+          "36": {
+            "psnr": 19.83074773821478,
+            "ssim": 0.56294517715772,
+            "mssim": 0.6428393026192983,
+            "gmsd": 0.3135547911127408,
+            "bytes": 3744,
+            "bytes_common": 2880,
+            "bytes_ind": 864,
+            "bytes_header": 0
+          },
+          "54": {
+            "psnr": 20.161120856547296,
+            "ssim": 0.5768471856911978,
+            "mssim": 0.6662167012691498,
+            "gmsd": 0.31473161031802493,
+            "bytes": 4176,
+            "bytes_common": 2880,
+            "bytes_ind": 1296,
+            "bytes_header": 0
+          },
+          "72": {
+            "psnr": 20.296127234238657,
+            "ssim": 0.5742150445779165,
+            "mssim": 0.6720207879940668,
+            "gmsd": 0.31289612998565036,
+            "bytes": 4608,
+            "bytes_common": 2880,
+            "bytes_ind": 1728,
+            "bytes_header": 0
+          },
+          "108": {
+            "psnr": 20.688972014688606,
+            "ssim": 0.5994221518437067,
+            "mssim": 0.7061165571212769,
+            "gmsd": 0.3140266612172127,
+            "bytes": 5472,
+            "bytes_common": 2880,
+            "bytes_ind": 2592,
+            "bytes_header": 0
+          },
+          "144": {
+            "psnr": 21.276091021318624,
+            "ssim": 0.6258692840735117,
+            "mssim": 0.7508794764677683,
+            "gmsd": 0.3167465503017108,
+            "bytes": 6336,
+            "bytes_common": 2880,
+            "bytes_ind": 3456,
+            "bytes_header": 0
+          }
+        },
+        "mean_psnr_mono": true,
+        "mean_ssim_mono": false,
+        "bytes_strict": true,
+        "frame_monotonic_psnr": {
+          "violations": 0,
+          "comparisons": 24
+        },
+        "frame_monotonic_ssim": {
+          "violations": 8,
+          "comparisons": 24
+        },
+        "bd_psnr_area": 70084.78,
+        "bd_ssim_area": 2020.34
+      },
+      "4": {
+        "table": {
+          "0": {
+            "psnr": 19.260390786313028,
+            "ssim": 0.5901077737410864,
+            "mssim": 0.6236788680156072,
+            "gmsd": 0.31831177572409314,
+            "bytes": 3840,
+            "bytes_common": 3840,
+            "bytes_ind": 0,
+            "bytes_header": 0
+          },
+          "18": {
+            "psnr": 19.620482363925834,
+            "ssim": 0.5640039294958115,
+            "mssim": 0.6279679934183756,
+            "gmsd": 0.31499190131823224,
+            "bytes": 4416,
+            "bytes_common": 3840,
+            "bytes_ind": 576,
+            "bytes_header": 0
+          },
+          "36": {
+            "psnr": 19.910862159369902,
+            "ssim": 0.5685515900452932,
+            "mssim": 0.6503666291634241,
+            "gmsd": 0.3139776140451431,
+            "bytes": 4992,
+            "bytes_common": 3840,
+            "bytes_ind": 1152,
+            "bytes_header": 0
+          },
+          "54": {
+            "psnr": 20.25687547200059,
+            "ssim": 0.5835518588622411,
+            "mssim": 0.6749310245116552,
+            "gmsd": 0.3153974339365959,
+            "bytes": 5568,
+            "bytes_common": 3840,
+            "bytes_ind": 1728,
+            "bytes_header": 0
+          },
+          "72": {
+            "psnr": 20.401577337544957,
+            "ssim": 0.5812306851148605,
+            "mssim": 0.6810464014609655,
+            "gmsd": 0.3135354295372963,
+            "bytes": 6144,
+            "bytes_common": 3840,
+            "bytes_ind": 2304,
+            "bytes_header": 0
+          },
+          "108": {
+            "psnr": 20.788474314217193,
+            "ssim": 0.6068095018466314,
+            "mssim": 0.7154068102439245,
+            "gmsd": 0.3147766838471095,
+            "bytes": 7296,
+            "bytes_common": 3840,
+            "bytes_ind": 3456,
+            "bytes_header": 0
+          },
+          "144": {
+            "psnr": 21.340047794328417,
+            "ssim": 0.6314944426218668,
+            "mssim": 0.7583676526943842,
+            "gmsd": 0.31747936954100925,
+            "bytes": 8448,
+            "bytes_common": 3840,
+            "bytes_ind": 4608,
+            "bytes_header": 0
+          }
+        },
+        "mean_psnr_mono": true,
+        "mean_ssim_mono": false,
+        "bytes_strict": true,
+        "frame_monotonic_psnr": {
+          "violations": 0,
+          "comparisons": 24
+        },
+        "frame_monotonic_ssim": {
+          "violations": 8,
+          "comparisons": 24
+        },
+        "bd_psnr_area": 93852.16,
+        "bd_ssim_area": 2723.4
+      }
+    },
+    "sample": {
+      "2": {
+        "table": {
+          "0": {
+            "psnr": 17.100251578005714,
+            "ssim": 0.49147891998291016,
+            "mssim": 0.5613837639490763,
+            "gmsd": 0.309965247909228,
+            "bytes": 1920,
+            "bytes_common": 1920,
+            "bytes_ind": 0,
+            "bytes_header": 0
+          },
+          "18": {
+            "psnr": 18.57654273338052,
+            "ssim": 0.5092275391022364,
+            "mssim": 0.6190522561470667,
+            "gmsd": 0.30448195338249207,
+            "bytes": 2208,
+            "bytes_common": 1920,
+            "bytes_ind": 288,
+            "bytes_header": 0
+          },
+          "36": {
+            "psnr": 19.037165272303067,
+            "ssim": 0.5268912514050802,
+            "mssim": 0.6677373896042506,
+            "gmsd": 0.30157723526159924,
+            "bytes": 2496,
+            "bytes_common": 1920,
+            "bytes_ind": 576,
+            "bytes_header": 0
+          },
+          "54": {
+            "psnr": 19.567268646987856,
+            "ssim": 0.5434249043464661,
+            "mssim": 0.6996442625919977,
+            "gmsd": 0.2996031989653905,
+            "bytes": 2784,
+            "bytes_common": 1920,
+            "bytes_ind": 864,
+            "bytes_header": 0
+          },
+          "72": {
+            "psnr": 19.930324413463865,
+            "ssim": 0.5572409182786942,
+            "mssim": 0.730810135602951,
+            "gmsd": 0.29862839728593826,
+            "bytes": 3072,
+            "bytes_common": 1920,
+            "bytes_ind": 1152,
+            "bytes_header": 0
+          },
+          "108": {
+            "psnr": 20.78455159811464,
+            "ssim": 0.5820407619078954,
+            "mssim": 0.7776463230450948,
+            "gmsd": 0.2956261063615481,
+            "bytes": 3648,
+            "bytes_common": 1920,
+            "bytes_ind": 1728,
+            "bytes_header": 0
+          },
+          "144": {
+            "psnr": 21.548378019123685,
+            "ssim": 0.6026786963144938,
+            "mssim": 0.8121113628149033,
+            "gmsd": 0.2941128859917323,
+            "bytes": 4224,
+            "bytes_common": 1920,
+            "bytes_ind": 2304,
+            "bytes_header": 0
+          }
+        },
+        "mean_psnr_mono": true,
+        "mean_ssim_mono": true,
+        "bytes_strict": true,
+        "frame_monotonic_psnr": {
+          "violations": 0,
+          "comparisons": 24
+        },
+        "frame_monotonic_ssim": {
+          "violations": 0,
+          "comparisons": 24
+        },
+        "bd_psnr_area": 45718.29,
+        "bd_ssim_area": 1275.24
+      },
+      "3": {
+        "table": {
+          "0": {
+            "psnr": 17.433073970359192,
+            "ssim": 0.5056934257348379,
+            "mssim": 0.5820981313784918,
+            "gmsd": 0.30993367234865826,
+            "bytes": 2880,
+            "bytes_common": 2880,
+            "bytes_ind": 0,
+            "bytes_header": 0
+          },
+          "18": {
+            "psnr": 18.800525354028878,
+            "ssim": 0.5237440566221873,
+            "mssim": 0.6417401780684789,
+            "gmsd": 0.30497076114018756,
+            "bytes": 3312,
+            "bytes_common": 2880,
+            "bytes_ind": 432,
+            "bytes_header": 0
+          },
+          "36": {
+            "psnr": 19.30536181949732,
+            "ssim": 0.5447373936573664,
+            "mssim": 0.6941335449616114,
+            "gmsd": 0.30204422771930695,
+            "bytes": 3744,
+            "bytes_common": 2880,
+            "bytes_ind": 864,
+            "bytes_header": 0
+          },
+          "54": {
+            "psnr": 19.966647246792515,
+            "ssim": 0.5623780836661657,
+            "mssim": 0.7272292822599411,
+            "gmsd": 0.29973937074343365,
+            "bytes": 4176,
+            "bytes_common": 2880,
+            "bytes_ind": 1296,
+            "bytes_header": 0
+          },
+          "72": {
+            "psnr": 20.294366940024933,
+            "ssim": 0.5752451171477636,
+            "mssim": 0.7572986831267675,
+            "gmsd": 0.29868604242801666,
+            "bytes": 4608,
+            "bytes_common": 2880,
+            "bytes_ind": 1728,
+            "bytes_header": 0
+          },
+          "108": {
+            "psnr": 21.27938220883195,
+            "ssim": 0.6009660760561625,
+            "mssim": 0.804020032286644,
+            "gmsd": 0.2956208363175392,
+            "bytes": 5472,
+            "bytes_common": 2880,
+            "bytes_ind": 2592,
+            "bytes_header": 0
+          },
+          "144": {
+            "psnr": 22.140057948769,
+            "ssim": 0.6216611762841543,
+            "mssim": 0.838137224316597,
+            "gmsd": 0.29435020436843234,
+            "bytes": 6336,
+            "bytes_common": 2880,
+            "bytes_ind": 3456,
+            "bytes_header": 0
+          }
+        },
+        "mean_psnr_mono": true,
+        "mean_ssim_mono": true,
+        "bytes_strict": true,
+        "frame_monotonic_psnr": {
+          "violations": 0,
+          "comparisons": 24
+        },
+        "frame_monotonic_ssim": {
+          "violations": 0,
+          "comparisons": 24
+        },
+        "bd_psnr_area": 69953.52,
+        "bd_ssim_area": 1974.31
+      },
+      "4": {
+        "table": {
+          "0": {
+            "psnr": 17.45679123146368,
+            "ssim": 0.5084239194790522,
+            "mssim": 0.58674156665802,
+            "gmsd": 0.31006787717342377,
+            "bytes": 3840,
+            "bytes_common": 3840,
+            "bytes_ind": 0,
+            "bytes_header": 0
+          },
+          "18": {
+            "psnr": 18.837203061834256,
+            "ssim": 0.5263148297866186,
+            "mssim": 0.644893025358518,
+            "gmsd": 0.30510011066993076,
+            "bytes": 4416,
+            "bytes_common": 3840,
+            "bytes_ind": 576,
+            "bytes_header": 0
+          },
+          "36": {
+            "psnr": 19.357113829805364,
+            "ssim": 0.5473476896683375,
+            "mssim": 0.6987282534440359,
+            "gmsd": 0.30219421287377674,
+            "bytes": 4992,
+            "bytes_common": 3840,
+            "bytes_ind": 1152,
+            "bytes_header": 0
+          },
+          "54": {
+            "psnr": 20.023192630646683,
+            "ssim": 0.5644016961256663,
+            "mssim": 0.7309196392695109,
+            "gmsd": 0.2997748702764511,
+            "bytes": 5568,
+            "bytes_common": 3840,
+            "bytes_ind": 1728,
+            "bytes_header": 0
+          },
+          "72": {
+            "psnr": 20.364533102416193,
+            "ssim": 0.5775760561227798,
+            "mssim": 0.7610594828923544,
+            "gmsd": 0.29851967593034107,
+            "bytes": 6144,
+            "bytes_common": 3840,
+            "bytes_ind": 2304,
+            "bytes_header": 0
+          },
+          "108": {
+            "psnr": 21.39412256448172,
+            "ssim": 0.60419828693072,
+            "mssim": 0.8088752428690592,
+            "gmsd": 0.2954155628879865,
+            "bytes": 7296,
+            "bytes_common": 3840,
+            "bytes_ind": 3456,
+            "bytes_header": 0
+          },
+          "144": {
+            "psnr": 22.257492164732668,
+            "ssim": 0.6251684576272964,
+            "mssim": 0.8434135069449743,
+            "gmsd": 0.29434749732414883,
+            "bytes": 8448,
+            "bytes_common": 3840,
+            "bytes_ind": 4608,
+            "bytes_header": 0
+          }
+        },
+        "mean_psnr_mono": true,
+        "mean_ssim_mono": true,
+        "bytes_strict": true,
+        "frame_monotonic_psnr": {
+          "violations": 0,
+          "comparisons": 24
+        },
+        "frame_monotonic_ssim": {
+          "violations": 0,
+          "comparisons": 24
+        },
+        "bd_psnr_area": 93622.14,
+        "bd_ssim_area": 2645.11
+      }
+    },
+    "Johnny": {
+      "2": {
+        "table": {
+          "0": {
+            "psnr": 18.80846485770808,
+            "ssim": 0.5788824111223221,
+            "mssim": 0.6701482186714808,
+            "gmsd": 0.27221346149841946,
+            "bytes": 1920,
+            "bytes_common": 1920,
+            "bytes_ind": 0,
+            "bytes_header": 0
+          },
+          "18": {
+            "psnr": 19.89324620330127,
+            "ssim": 0.5753958523273468,
+            "mssim": 0.706342339515686,
+            "gmsd": 0.2682865212361018,
+            "bytes": 2208,
+            "bytes_common": 1920,
+            "bytes_ind": 288,
+            "bytes_header": 0
+          },
+          "36": {
+            "psnr": 20.54153291502244,
+            "ssim": 0.5885647187630335,
+            "mssim": 0.7364644606908163,
+            "gmsd": 0.2671327019731204,
+            "bytes": 2496,
+            "bytes_common": 1920,
+            "bytes_ind": 576,
+            "bytes_header": 0
+          },
+          "54": {
+            "psnr": 20.900833615398906,
+            "ssim": 0.600640798608462,
+            "mssim": 0.7564937969048818,
+            "gmsd": 0.2662028099099795,
+            "bytes": 2784,
+            "bytes_common": 1920,
+            "bytes_ind": 864,
+            "bytes_header": 0
+          },
+          "72": {
+            "psnr": 21.26134164941177,
+            "ssim": 0.6149536321560541,
+            "mssim": 0.7777019739151001,
+            "gmsd": 0.2649757117033005,
+            "bytes": 3072,
+            "bytes_common": 1920,
+            "bytes_ind": 1152,
+            "bytes_header": 0
+          },
+          "108": {
+            "psnr": 22.160811136208878,
+            "ssim": 0.6457075774669647,
+            "mssim": 0.8132131497065226,
+            "gmsd": 0.26264534642299014,
+            "bytes": 3648,
+            "bytes_common": 1920,
+            "bytes_ind": 1728,
+            "bytes_header": 0
+          },
+          "144": {
+            "psnr": 23.46536544245127,
+            "ssim": 0.6804037789503733,
+            "mssim": 0.8549726456403732,
+            "gmsd": 0.260202852388223,
+            "bytes": 4224,
+            "bytes_common": 1920,
+            "bytes_ind": 2304,
+            "bytes_header": 0
+          }
+        },
+        "mean_psnr_mono": true,
+        "mean_ssim_mono": false,
+        "bytes_strict": true,
+        "frame_monotonic_psnr": {
+          "violations": 0,
+          "comparisons": 24
+        },
+        "frame_monotonic_ssim": {
+          "violations": 4,
+          "comparisons": 24
+        },
+        "bd_psnr_area": 49080.63,
+        "bd_ssim_area": 1425.11
+      },
+      "3": {
+        "table": {
+          "0": {
+            "psnr": 19.140408693006183,
+            "ssim": 0.5978030761082967,
+            "mssim": 0.6915499567985535,
+            "gmsd": 0.27193954090277356,
+            "bytes": 2880,
+            "bytes_common": 2880,
+            "bytes_ind": 0,
+            "bytes_header": 0
+          },
+          "18": {
+            "psnr": 20.361472352731457,
+            "ssim": 0.6020400822162628,
+            "mssim": 0.7322553396224976,
+            "gmsd": 0.26804957538843155,
+            "bytes": 3312,
+            "bytes_common": 2880,
+            "bytes_ind": 432,
+            "bytes_header": 0
+          },
+          "36": {
+            "psnr": 21.184756786434914,
+            "ssim": 0.6175276935100555,
+            "mssim": 0.7658887108167013,
+            "gmsd": 0.264957216878732,
+            "bytes": 3744,
+            "bytes_common": 2880,
+            "bytes_ind": 864,
+            "bytes_header": 0
+          },
+          "54": {
+            "psnr": 21.66838428066995,
+            "ssim": 0.6306745857000351,
+            "mssim": 0.7879015207290649,
+            "gmsd": 0.264302817483743,
+            "bytes": 4176,
+            "bytes_common": 2880,
+            "bytes_ind": 1296,
+            "bytes_header": 0
+          },
+          "72": {
+            "psnr": 22.18244577570483,
+            "ssim": 0.6452962706486384,
+            "mssim": 0.8102933863798777,
+            "gmsd": 0.2636142000555992,
+            "bytes": 4608,
+            "bytes_common": 2880,
+            "bytes_ind": 1728,
+            "bytes_header": 0
+          },
+          "108": {
+            "psnr": 23.22060783109551,
+            "ssim": 0.6795893758535385,
+            "mssim": 0.8479390740394592,
+            "gmsd": 0.2603404720624288,
+            "bytes": 5472,
+            "bytes_common": 2880,
+            "bytes_ind": 2592,
+            "bytes_header": 0
+          },
+          "144": {
+            "psnr": 24.499088090380877,
+            "ssim": 0.7126254041989645,
+            "mssim": 0.8881058245897293,
+            "gmsd": 0.25989963362614316,
+            "bytes": 6336,
+            "bytes_common": 2880,
+            "bytes_ind": 3456,
+            "bytes_header": 0
+          }
+        },
+        "mean_psnr_mono": true,
+        "mean_ssim_mono": true,
+        "bytes_strict": true,
+        "frame_monotonic_psnr": {
+          "violations": 0,
+          "comparisons": 24
+        },
+        "frame_monotonic_ssim": {
+          "violations": 0,
+          "comparisons": 24
+        },
+        "bd_psnr_area": 76463.48,
+        "bd_ssim_area": 2241.6
+      },
+      "4": {
+        "table": {
+          "0": {
+            "psnr": 19.19978213904572,
+            "ssim": 0.6016663362582525,
+            "mssim": 0.6957844843467077,
+            "gmsd": 0.27252813428640366,
+            "bytes": 3840,
+            "bytes_common": 3840,
+            "bytes_ind": 0,
+            "bytes_header": 0
+          },
+          "18": {
+            "psnr": 20.452471894730326,
+            "ssim": 0.6067078659931818,
+            "mssim": 0.7372770806153616,
+            "gmsd": 0.26796092341343564,
+            "bytes": 4416,
+            "bytes_common": 3840,
+            "bytes_ind": 576,
+            "bytes_header": 0
+          },
+          "36": {
+            "psnr": 21.276915162470726,
+            "ssim": 0.6226601699988047,
+            "mssim": 0.7709786146879196,
+            "gmsd": 0.26492634663979214,
+            "bytes": 4992,
+            "bytes_common": 3840,
+            "bytes_ind": 1152,
+            "bytes_header": 0
+          },
+          "54": {
+            "psnr": 21.745289457836154,
+            "ssim": 0.6357836971680323,
+            "mssim": 0.7926352967818578,
+            "gmsd": 0.26459817091623944,
+            "bytes": 5568,
+            "bytes_common": 3840,
+            "bytes_ind": 1728,
+            "bytes_header": 0
+          },
+          "72": {
+            "psnr": 22.337792819986603,
+            "ssim": 0.6523925811052322,
+            "mssim": 0.8167699327071508,
+            "gmsd": 0.26308096448580426,
+            "bytes": 6144,
+            "bytes_common": 3840,
+            "bytes_ind": 2304,
+            "bytes_header": 0
+          },
+          "108": {
+            "psnr": 23.36101578595543,
+            "ssim": 0.6854684948921204,
+            "mssim": 0.853816956281662,
+            "gmsd": 0.2604959085583687,
+            "bytes": 7296,
+            "bytes_common": 3840,
+            "bytes_ind": 3456,
+            "bytes_header": 0
+          },
+          "144": {
+            "psnr": 24.69798280689277,
+            "ssim": 0.7181762854258219,
+            "mssim": 0.8942792067925135,
+            "gmsd": 0.2605504368742307,
+            "bytes": 8448,
+            "bytes_common": 3840,
+            "bytes_ind": 4608,
+            "bytes_header": 0
+          }
+        },
+        "mean_psnr_mono": true,
+        "mean_ssim_mono": true,
+        "bytes_strict": true,
+        "frame_monotonic_psnr": {
+          "violations": 0,
+          "comparisons": 24
+        },
+        "frame_monotonic_ssim": {
+          "violations": 0,
+          "comparisons": 24
+        },
+        "bd_psnr_area": 102528.73,
+        "bd_ssim_area": 3014.6
+      }
+    },
+    "FourPeople": {
+      "2": {
+        "table": {
+          "0": {
+            "psnr": 20.35140223226895,
+            "ssim": 0.5622588644425074,
+            "mssim": 0.6452830284833908,
+            "gmsd": 0.2870931252837181,
+            "bytes": 1920,
+            "bytes_common": 1920,
+            "bytes_ind": 0,
+            "bytes_header": 0
+          },
+          "18": {
+            "psnr": 21.02524452545686,
+            "ssim": 0.5626604159673055,
+            "mssim": 0.6826041539510092,
+            "gmsd": 0.2793703650434812,
+            "bytes": 2208,
+            "bytes_common": 1920,
+            "bytes_ind": 288,
+            "bytes_header": 0
+          },
+          "36": {
+            "psnr": 21.38832777962646,
+            "ssim": 0.5759408622980118,
+            "mssim": 0.7070936113595963,
+            "gmsd": 0.27857628216346103,
+            "bytes": 2496,
+            "bytes_common": 1920,
+            "bytes_ind": 576,
+            "bytes_header": 0
+          },
+          "54": {
+            "psnr": 21.974293129837662,
+            "ssim": 0.5912770877281824,
+            "mssim": 0.7343104730049769,
+            "gmsd": 0.27533333748579025,
+            "bytes": 2784,
+            "bytes_common": 1920,
+            "bytes_ind": 864,
+            "bytes_header": 0
+          },
+          "72": {
+            "psnr": 22.11626057351231,
+            "ssim": 0.5980512996514639,
+            "mssim": 0.7469189117352167,
+            "gmsd": 0.27327506244182587,
+            "bytes": 3072,
+            "bytes_common": 1920,
+            "bytes_ind": 1152,
+            "bytes_header": 0
+          },
+          "108": {
+            "psnr": 22.86627510095143,
+            "ssim": 0.619638795653979,
+            "mssim": 0.7811239510774612,
+            "gmsd": 0.2704143399993579,
+            "bytes": 3648,
+            "bytes_common": 1920,
+            "bytes_ind": 1728,
+            "bytes_header": 0
+          },
+          "144": {
+            "psnr": 23.84333806122339,
+            "ssim": 0.6472911536693573,
+            "mssim": 0.8259567817052206,
+            "gmsd": 0.26911231130361557,
+            "bytes": 4224,
+            "bytes_common": 1920,
+            "bytes_ind": 2304,
+            "bytes_header": 0
+          }
+        },
+        "mean_psnr_mono": true,
+        "mean_ssim_mono": true,
+        "bytes_strict": true,
+        "frame_monotonic_psnr": {
+          "violations": 0,
+          "comparisons": 24
+        },
+        "frame_monotonic_ssim": {
+          "violations": 0,
+          "comparisons": 24
+        },
+        "bd_psnr_area": 51066.39,
+        "bd_ssim_area": 1380.86
+      },
+      "3": {
+        "table": {
+          "0": {
+            "psnr": 20.57425307653068,
+            "ssim": 0.5806048015753428,
+            "mssim": 0.6721903582413992,
+            "gmsd": 0.2890108451247215,
+            "bytes": 2880,
+            "bytes_common": 2880,
+            "bytes_ind": 0,
+            "bytes_header": 0
+          },
+          "18": {
+            "psnr": 21.222883200319934,
+            "ssim": 0.5833944082260132,
+            "mssim": 0.7075653076171875,
+            "gmsd": 0.2804134165247281,
+            "bytes": 3312,
+            "bytes_common": 2880,
+            "bytes_ind": 432,
+            "bytes_header": 0
+          },
+          "36": {
+            "psnr": 21.64645838090122,
+            "ssim": 0.5996808459361395,
+            "mssim": 0.7366833438475927,
+            "gmsd": 0.2780364900827408,
+            "bytes": 3744,
+            "bytes_common": 2880,
+            "bytes_ind": 864,
+            "bytes_header": 0
+          },
+          "54": {
+            "psnr": 22.41270522053894,
+            "ssim": 0.6200333287318548,
+            "mssim": 0.7717138727506002,
+            "gmsd": 0.2752569342652957,
+            "bytes": 4176,
+            "bytes_common": 2880,
+            "bytes_ind": 1296,
+            "bytes_header": 0
+          },
+          "72": {
+            "psnr": 22.645583815805292,
+            "ssim": 0.626384824514389,
+            "mssim": 0.7842126140991846,
+            "gmsd": 0.27232584605614346,
+            "bytes": 4608,
+            "bytes_common": 2880,
+            "bytes_ind": 1728,
+            "bytes_header": 0
+          },
+          "108": {
+            "psnr": 23.449426917038707,
+            "ssim": 0.6510131706794103,
+            "mssim": 0.8213403671979904,
+            "gmsd": 0.27122978617747623,
+            "bytes": 5472,
+            "bytes_common": 2880,
+            "bytes_ind": 2592,
+            "bytes_header": 0
+          },
+          "144": {
+            "psnr": 24.476825362287673,
+            "ssim": 0.674053837855657,
+            "mssim": 0.8625490615765253,
+            "gmsd": 0.27087104320526123,
+            "bytes": 6336,
+            "bytes_common": 2880,
+            "bytes_ind": 3456,
+            "bytes_header": 0
+          }
+        },
+        "mean_psnr_mono": true,
+        "mean_ssim_mono": true,
+        "bytes_strict": true,
+        "frame_monotonic_psnr": {
+          "violations": 0,
+          "comparisons": 24
+        },
+        "frame_monotonic_ssim": {
+          "violations": 0,
+          "comparisons": 24
+        },
+        "bd_psnr_area": 78154.51,
+        "bd_ssim_area": 2163.92
+      },
+      "4": {
+        "table": {
+          "0": {
+            "psnr": 20.570794659193652,
+            "ssim": 0.5815759052832922,
+            "mssim": 0.6756668835878372,
+            "gmsd": 0.2900877967476845,
+            "bytes": 3840,
+            "bytes_common": 3840,
+            "bytes_ind": 0,
+            "bytes_header": 0
+          },
+          "18": {
+            "psnr": 21.304109081079744,
+            "ssim": 0.5869852801163992,
+            "mssim": 0.7129383782545725,
+            "gmsd": 0.28206098079681396,
+            "bytes": 4416,
+            "bytes_common": 3840,
+            "bytes_ind": 576,
+            "bytes_header": 0
+          },
+          "36": {
+            "psnr": 21.750177504974573,
+            "ssim": 0.6061474780241648,
+            "mssim": 0.7454023311535517,
+            "gmsd": 0.2787202099959056,
+            "bytes": 4992,
+            "bytes_common": 3840,
+            "bytes_ind": 1152,
+            "bytes_header": 0
+          },
+          "54": {
+            "psnr": 22.540321760999916,
+            "ssim": 0.6263117343187332,
+            "mssim": 0.7794500390688578,
+            "gmsd": 0.276644008855025,
+            "bytes": 5568,
+            "bytes_common": 3840,
+            "bytes_ind": 1728,
+            "bytes_header": 0
+          },
+          "72": {
+            "psnr": 22.781415995579966,
+            "ssim": 0.6339916040500005,
+            "mssim": 0.7927776724100113,
+            "gmsd": 0.27369319647550583,
+            "bytes": 6144,
+            "bytes_common": 3840,
+            "bytes_ind": 2304,
+            "bytes_header": 0
+          },
+          "108": {
+            "psnr": 23.590673840548686,
+            "ssim": 0.656696637471517,
+            "mssim": 0.8282745331525803,
+            "gmsd": 0.27256454279025394,
+            "bytes": 7296,
+            "bytes_common": 3840,
+            "bytes_ind": 3456,
+            "bytes_header": 0
+          },
+          "144": {
+            "psnr": 24.612551905932154,
+            "ssim": 0.6788952698310217,
+            "mssim": 0.8690699885288874,
+            "gmsd": 0.272202601035436,
+            "bytes": 8448,
+            "bytes_common": 3840,
+            "bytes_ind": 4608,
+            "bytes_header": 0
+          }
+        },
+        "mean_psnr_mono": true,
+        "mean_ssim_mono": true,
+        "bytes_strict": true,
+        "frame_monotonic_psnr": {
+          "violations": 0,
+          "comparisons": 24
+        },
+        "frame_monotonic_ssim": {
+          "violations": 0,
+          "comparisons": 24
+        },
+        "bd_psnr_area": 104743.31,
+        "bd_ssim_area": 2910.82
+      }
+    }
+  }
+}

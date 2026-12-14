@@ -1,0 +1,252 @@
+{
+  "agent": "main-r4-task1",
+  "mode": "Mode_C_Bidir_Causal_Freeze",
+  "mode_code": "C",
+  "causal": true,
+  "use_black_conceal": false,
+  "use_freeze": true,
+  "created_at": "2026-12-14",
+  "evidence_kind": "bidir_udp_loopback_causal_concealment",
+  "status": "MEASURED_local_loopback_not_internet",
+  "budget_packets": 8,
+  "packet_wire": 788,
+  "wire_per_gop": 6304,
+  "spread": 0.0,
+  "video_sources": {
+    "FourPeople": 3,
+    "Johnny": 0
+  },
+  "n_gop": 3,
+  "n_frame": 12,
+  "no_precache": true,
+  "streaming": true,
+  "seed": 910101,
+  "trace_segments": [
+    {
+      "start": 0,
+      "end": 25,
+      "pi": 0.0
+    },
+    {
+      "start": 25,
+      "end": 50,
+      "pi": 0.2
+    },
+    {
+      "start": 50,
+      "end": 75,
+      "pi": 0.0
+    }
+  ],
+  "video_natural_kbps": 178.74,
+  "wire_kbps": 302.59,
+  "audio_billing": {
+    "32": {
+      "kbps": 32,
+      "combined": 210.74
+    },
+    "64": {
+      "kbps": 64,
+      "combined": 242.74
+    }
+  },
+  "summary": {
+    "true_decodable_rate": 1.0,
+    "black_gop_count": 0,
+    "freeze_gop_count": 0,
+    "psnr_decoded_only": 23.6733,
+    "psnr_all_with_black": 8.41587,
+    "psnr_all_with_freeze": 23.66231,
+    "ssim_decoded_only": 0.6514,
+    "feedback_sent": 3,
+    "feedback_arrived": 2,
+    "feedback_arrival_rate": 0.6667,
+    "feedback_kbps": 2.064,
+    "enc_ms_per_frame": 43.61761,
+    "dec_ms_per_frame": 42.30402,
+    "proc_ms_per_gop": 557.95757,
+    "proc_ms_per_frame": 139.489,
+    "e2e_ms_per_frame_with_pacing": 156.165,
+    "feedback_proc_ms_per_gop": 21.89903
+  },
+  "concealment_note": "FREEZE_CONCEAL decodable=False，不计入 true_decodable_rate；psnr_all_with_freeze 为观感兜底口径，非画质提升",
+  "causality_note": "Mode_A 用 choose_m(pi,burst) 非因果，仅对照；Mode_B/C 的 m 仅来自真实反馈位图，pi/burst 不进控制器",
+  "limits": [
+    "本机回环非真实互联网",
+    "丢包为程序注入 GE 突发且三 Mode 逐包共用同一轨迹",
+    "缺失通道填中性0.0",
+    "LPIPS=NA",
+    "Model A 3bit 未混用 Model B",
+    "可解码性恢复/冻帧兜底不等于画质提升",
+    "真实不重复GOP禁循环拼接",
+    "反向反馈包<=15B payload（含IP/UDP头<=43B）"
+  ],
+  "elapsed_s": 13.3,
+  "detail": [
+    {
+      "idx": 0,
+      "video": "FourPeople",
+      "gop_in_video": 0,
+      "seg": "zero_loss",
+      "pi": 0.0,
+      "burst": 4,
+      "m": 0,
+      "causal": true,
+      "mode": "Mode_C_Bidir_Causal_Freeze",
+      "physical_loss": 0,
+      "loss_positions": [],
+      "sent_wire": 6304,
+      "recv_wire": 6304,
+      "natural_bytes": 3609,
+      "recover": "rs_ok",
+      "decodable": true,
+      "status": "DECODED",
+      "freeze": false,
+      "channels_kept": 120,
+      "psnr": 23.6514,
+      "ssim": 0.65082,
+      "psnr_frames": [
+        23.6571,
+        23.6573,
+        23.6556,
+        23.6357
+      ],
+      "ssim_frames": [
+        0.65059,
+        0.65075,
+        0.65133,
+        0.6506
+      ],
+      "enc_ms": 60.149,
+      "dec_ms": 52.668,
+      "proc_ms": 778.44,
+      "e2e_ms": 844.9,
+      "pacing_ms": 66.45,
+      "feedback_sent": true,
+      "feedback_dropped_by_link": false,
+      "feedback_info": null,
+      "feedback_miss_streak": 1,
+      "feedback_proc_ms": 21.053
+    },
+    {
+      "idx": 1,
+      "video": "FourPeople",
+      "gop_in_video": 1,
+      "seg": "zero_loss",
+      "pi": 0.0,
+      "burst": 4,
+      "m": 0,
+      "causal": true,
+      "mode": "Mode_C_Bidir_Causal_Freeze",
+      "physical_loss": 0,
+      "loss_positions": [],
+      "sent_wire": 6304,
+      "recv_wire": 6304,
+      "natural_bytes": 3761,
+      "recover": "rs_ok",
+      "decodable": true,
+      "status": "DECODED",
+      "freeze": false,
+      "channels_kept": 120,
+      "psnr": 23.6618,
+      "ssim": 0.65148,
+      "psnr_frames": [
+        23.6601,
+        23.6642,
+        23.6662,
+        23.6566
+      ],
+      "ssim_frames": [
+        0.65093,
+        0.652,
+        0.65136,
+        0.65165
+      ],
+      "enc_ms": 38.83,
+      "dec_ms": 40.935,
+      "proc_ms": 475.69,
+      "e2e_ms": 542.91,
+      "pacing_ms": 67.23,
+      "feedback_sent": true,
+      "feedback_dropped_by_link": false,
+      "feedback_info": {
+        "gop_idx": 0,
+        "loss_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "decodable": true,
+        "recv_bytes": 6304,
+        "recv_span_ms": 74
+      },
+      "feedback_miss_streak": 0,
+      "feedback_proc_ms": 21.048
+    },
+    {
+      "idx": 2,
+      "video": "FourPeople",
+      "gop_in_video": 2,
+      "seg": "zero_loss",
+      "pi": 0.0,
+      "burst": 4,
+      "m": 0,
+      "causal": true,
+      "mode": "Mode_C_Bidir_Causal_Freeze",
+      "physical_loss": 0,
+      "loss_positions": [],
+      "sent_wire": 6304,
+      "recv_wire": 6304,
+      "natural_bytes": 3801,
+      "recover": "rs_ok",
+      "decodable": true,
+      "status": "DECODED",
+      "freeze": false,
+      "channels_kept": 120,
+      "psnr": 23.7067,
+      "ssim": 0.6519,
+      "psnr_frames": [
+        23.7081,
+        23.6955,
+        23.6885,
+        23.7346
+      ],
+      "ssim_frames": [
+        0.65217,
+        0.65087,
+        0.65281,
+        0.65175
+      ],
+      "enc_ms": 31.874,
+      "dec_ms": 33.309,
+      "proc_ms": 419.75,
+      "e2e_ms": 486.17,
+      "pacing_ms": 66.43,
+      "feedback_sent": true,
+      "feedback_dropped_by_link": false,
+      "feedback_info": {
+        "gop_idx": 1,
+        "loss_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "decodable": true,
+        "recv_bytes": 6304,
+        "recv_span_ms": 74
+      },
+      "feedback_miss_streak": 0,
+      "feedback_proc_ms": 23.597
+    }
+  ]
+}

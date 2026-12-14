@@ -1,0 +1,54 @@
+{
+  "created_at": "2026-12-12",
+  "round": "r3 收官优化冲刺",
+  "runtime": {
+    "python": "3.11.15",
+    "torch": "2.15.0+cpu",
+    "onnxruntime": "1.19.2",
+    "cv2": "5.1.0",
+    "numpy": "2.4.6",
+    "exe": "E:\\PING_6G_AI_Codec_20261209\\_桌面主副本_PING班课程\\.venv-ping-lan\\Scripts\\python.exe",
+    "cpu_count": 24
+  },
+  "loadavg_note": "阶段A并发不测绝对时延；阶段B须等A结束后独占CPU串行",
+  "venv_ok": true,
+  "ckpt_candidates": [
+    {
+      "name": "PING_LAN_TRAINED_20261201\\assets\\mst_trained.pt",
+      "bytes": 83525910,
+      "sha": "b77d15cafdc65bf1"
+    },
+    {
+      "name": "PING_LAN_TRAINED_20261201\\outputs\\trained_receive_clean_20261201_194458_789\\receiver_last.pt",
+      "bytes": 87385,
+      "sha": "5f49dec7cbb52e6a"
+    },
+    {
+      "name": "PING_LAN_TRAINED_20261201\\outputs\\trained_receive_clean_20261201_195359_427\\receiver_last.pt",
+      "bytes": 87385,
+      "sha": "12d83f43cdb5038c"
+    },
+    {
+      "name": "PING_LAN_TRAINED_20261201\\outputs\\trained_receive_clean_20261201_204146_839\\receiver_last.pt",
+      "bytes": 87385,
+      "sha": "b9cc0234053f0270"
+    }
+  ],
+  "libs": {
+    "zstd": true,
+    "zfec": true,
+    "reedsolo": true,
+    "lpips": "NA"
+  },
+  "iron_rules": [
+    "桌面原始目录绝对只读",
+    "4独立视频禁check.mp4",
+    "缺失通道填中性0.0",
+    "Model A/B不混用",
+    "可解码性恢复≠画质提升",
+    "LPIPS=NA不伪造",
+    "每脚本先10秒烟雾测试",
+    "单子任务超45分钟保存中间结果并切换",
+    "阶段B测速期间独占CPU"
+  ]
+}

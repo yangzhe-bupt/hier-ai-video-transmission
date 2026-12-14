@@ -1,0 +1,554 @@
+{
+  "agent": "sub4-model",
+  "task": "动模型本身：微调 / 轻量蒸馏 / Model B 瓶颈压缩",
+  "created_at": "2026-12-11",
+  "runtime": {
+    "device": "CPU",
+    "torch": "2.15.0+cpu",
+    "cpu_cores": 24,
+    "threads_used": 8,
+    "python_exe": "E:/PING_6G_AI_Codec_20261209/_桌面主副本_PING班课程/.venv-ping-lan/Scripts/python.exe",
+    "cuda_available": false,
+    "note": "按 env_check.json runtime 判定为 CPU 轻量快速验证模式；每项先 1 GOP 烟雾测试再全量，单项均 <30 分钟"
+  },
+  "evidence_rules": {
+    "writes_only_to": "E:/PING_6G_AI_Codec_20261209/opt_sprint_20261211/sub4_model_tune/",
+    "desktop_original_readonly": true,
+    "videos": "reference/sample 训练，Johnny/FourPeople 严格留出；check.mp4 禁用",
+    "missing_channel_fill": "中性 0.0（绝不填量化码 0=-1.0）",
+    "model_determinism": "确定性推理；随机性仅用于训练采样与丢包轨迹，无多推理 seed",
+    "lpips": "NA（环境缺失，未伪造）",
+    "model_separation": "Model A 3bit MoE 与 Model B Common32 wide 6bit 权重/口径严格分离",
+    "black_screen_claim": "丢分片实验基线未出现纯黑屏；仅记录可解码性退化，不称画质提升",
+    "bits4_note": "4bit/未训练路径仅作上界或探索，不作可交付画质"
+  },
+  "directions": [
+    {
+      "id": 1,
+      "name": "Nested Dropout 有序失活 + L1/0.5*(1-SSIM) 微调 Model A 解码尾部",
+      "device": "CPU",
+      "steps": 30,
+      "elapsed_s": 172.8,
+      "trained": "冻结编码器/上采样/decode_stage5；微调 temporal_decoder.decode_stage4 + spatial_decoder（999,324 参数）",
+      "k_list": [
+        0,
+        18,
+        36,
+        54,
+        72,
+        108,
+        144
+      ],
+      "loss": "L1+0.5*(1-SSIM)",
+      "holdout": {
+        "Johnny": {
+          "before": {
+            "A": [
+              19.1404,
+              0.5978
+            ],
+            "B25": [
+              20.6708,
+              0.62
+            ],
+            "B50": [
+              21.9582,
+              0.65997
+            ],
+            "C": [
+              24.4991,
+              0.71263
+            ]
+          },
+          "after": {
+            "A": [
+              19.2612,
+              0.61801
+            ],
+            "B25": [
+              20.778,
+              0.63086
+            ],
+            "B50": [
+              21.9233,
+              0.66581
+            ],
+            "C": [
+              24.3206,
+              0.71139
+            ]
+          },
+          "delta_psnr": {
+            "A": 0.1208,
+            "B25": 0.1072,
+            "B50": -0.0349,
+            "C": -0.1785
+          },
+          "delta_ssim": {
+            "A": 0.02021,
+            "B25": 0.01086,
+            "B50": 0.00584,
+            "C": -0.00124
+          },
+          "frame_monotonic_before": {
+            "psnr": 0,
+            "ssim": 0,
+            "comparisons": 24
+          },
+          "frame_monotonic_after": {
+            "psnr": 0,
+            "ssim": 0,
+            "comparisons": 24
+          }
+        },
+        "FourPeople": {
+          "before": {
+            "A": [
+              20.5743,
+              0.5806
+            ],
+            "B25": [
+              21.604,
+              0.59443
+            ],
+            "B50": [
+              22.6754,
+              0.62433
+            ],
+            "C": [
+              24.4768,
+              0.67405
+            ]
+          },
+          "after": {
+            "A": [
+              20.5036,
+              0.60278
+            ],
+            "B25": [
+              21.494,
+              0.6076
+            ],
+            "B50": [
+              22.557,
+              0.63331
+            ],
+            "C": [
+              24.0753,
+              0.67069
+            ]
+          },
+          "delta_psnr": {
+            "A": -0.0707,
+            "B25": -0.11,
+            "B50": -0.1184,
+            "C": -0.4015
+          },
+          "delta_ssim": {
+            "A": 0.02218,
+            "B25": 0.01317,
+            "B50": 0.00898,
+            "C": -0.00336
+          },
+          "frame_monotonic_before": {
+            "psnr": 0,
+            "ssim": 4,
+            "comparisons": 24
+          },
+          "frame_monotonic_after": {
+            "psnr": 0,
+            "ssim": 4,
+            "comparisons": 24
+          }
+        }
+      },
+      "timing_ms_per_frame": {
+        "before_K0": 76.464,
+        "after_K0": 82.031,
+        "before_K144": 84.589,
+        "after_K144": 79.402
+      },
+      "verdict": "负结果为主：A 档 Johnny +0.12dB、FourPeople -0.07dB；C 档 -0.18/-0.40dB；FourPeople SSIM 出现 4/24 逐帧违例，未达到 4/4 视频零违例。",
+      "weights": "tune1_nested_dropout.pt",
+      "summary": "tune1_summary.json"
+    },
+    {
+      "id": 2,
+      "name": "包级丢包 Mask（common 4 分片丢 1–2 片）联合微调",
+      "device": "CPU",
+      "steps": 30,
+      "elapsed_s": 351.3,
+      "trained": "同方向1 解码尾部；训练 K∈{0,36,144} 与 1–2 片 common 置零，individual 保留或截断，无 FEC/重传",
+      "holdout": {
+        "Johnny": {
+          "burst_mask_before": {
+            "psnr_K144": 22.1539,
+            "ssim_K144": 0.6821,
+            "psnr_K0": 16.487,
+            "ssim_K0": 0.51226
+          },
+          "burst_mask_after": {
+            "psnr_K144": 22.2191,
+            "ssim_K144": 0.68806,
+            "psnr_K0": 16.8886,
+            "ssim_K0": 0.54692
+          },
+          "clean_before": {
+            "A": [
+              19.1404,
+              0.5978
+            ],
+            "B25": [
+              20.6708,
+              0.62
+            ],
+            "B50": [
+              21.9582,
+              0.65997
+            ],
+            "C": [
+              24.4991,
+              0.71263
+            ]
+          },
+          "clean_after": {
+            "A": [
+              17.8742,
+              0.61106
+            ],
+            "B25": [
+              18.6398,
+              0.62434
+            ],
+            "B50": [
+              19.6402,
+              0.65841
+            ],
+            "C": [
+              21.4144,
+              0.70557
+            ]
+          }
+        },
+        "FourPeople": {
+          "burst_mask_before": {
+            "psnr_K144": 23.454,
+            "ssim_K144": 0.65327,
+            "psnr_K0": 18.8498,
+            "ssim_K0": 0.49955
+          },
+          "burst_mask_after": {
+            "psnr_K144": 21.7359,
+            "ssim_K144": 0.63868,
+            "psnr_K0": 17.4419,
+            "ssim_K0": 0.5121
+          },
+          "clean_before": {
+            "A": [
+              20.5743,
+              0.5806
+            ],
+            "B25": [
+              21.604,
+              0.59443
+            ],
+            "B50": [
+              22.6754,
+              0.62433
+            ],
+            "C": [
+              24.4768,
+              0.67405
+            ]
+          },
+          "clean_after": {
+            "A": [
+              19.3993,
+              0.5843
+            ],
+            "B25": [
+              20.2845,
+              0.58788
+            ],
+            "B50": [
+              20.9811,
+              0.61588
+            ],
+            "C": [
+              22.6978,
+              0.66032
+            ]
+          }
+        }
+      },
+      "timing_ms_per_frame": {
+        "before_K0": 76.464,
+        "after_K0": 78.166,
+        "before_K144": 84.589,
+        "after_K144": 68.585
+      },
+      "black_screen_check": "K144 丢 1–2 片基线已有 20.6–24.1dB 可辨识画面；K0+丢片 15.9–19.9dB；未观察到纯黑屏，故不得写'画质提升'",
+      "verdict": "负结果：Johnny K144 22.15→22.22dB 微增，FourPeople 23.45→21.74dB 退化；干净 A 档 19.14→17.87/20.57→19.40dB，明显回归。",
+      "weights": "tune2_packet_mask.pt",
+      "summary": "tune2_summary.json"
+    },
+    {
+      "id": 3,
+      "name": "轻量 spatial_decoder 蒸馏测速",
+      "device": "CPU",
+      "steps": 200,
+      "elapsed_s": 581.9,
+      "trained": "3×3/Swin 块→Depthwise Separable 残差卷积，PatchExpansion→1×1 Conv+PixelShuffle，通道 72→36→24→12；10,116 参数（教师 216,882）",
+      "loss": "L1+0.5*(1-SSIM)+0.5*MSE(学生图,教师图)+0.25*逐层特征MSE",
+      "holdout": {
+        "Johnny": {
+          "before": {
+            "A": [
+              13.828,
+              0.56424
+            ],
+            "B25": [
+              13.8297,
+              0.56261
+            ],
+            "B50": [
+              13.8318,
+              0.56158
+            ],
+            "C": [
+              13.8356,
+              0.55943
+            ]
+          },
+          "after": {
+            "A": [
+              16.7414,
+              0.60604
+            ],
+            "B25": [
+              17.354,
+              0.61121
+            ],
+            "B50": [
+              17.9496,
+              0.62982
+            ],
+            "C": [
+              18.6297,
+              0.64154
+            ]
+          },
+          "delta_psnr": {
+            "A": 2.9134,
+            "B25": 3.5243,
+            "B50": 4.1178,
+            "C": 4.7941
+          },
+          "teacher_reference_psnr": {
+            "A": 19.1404,
+            "C": 24.4991
+          }
+        },
+        "FourPeople": {
+          "before": {
+            "A": [
+              13.3238,
+              0.51811
+            ],
+            "B25": [
+              13.3264,
+              0.51652
+            ],
+            "B50": [
+              13.3279,
+              0.51588
+            ],
+            "C": [
+              13.3305,
+              0.51367
+            ]
+          },
+          "after": {
+            "A": [
+              17.7166,
+              0.55715
+            ],
+            "B25": [
+              18.6172,
+              0.55744
+            ],
+            "B50": [
+              19.3668,
+              0.57229
+            ],
+            "C": [
+              20.5468,
+              0.5934
+            ]
+          },
+          "delta_psnr": {
+            "A": 4.3928,
+            "B25": 5.2908,
+            "B50": 6.0389,
+            "C": 7.2163
+          },
+          "teacher_reference_psnr": {
+            "A": 20.5743,
+            "C": 24.4768
+          }
+        }
+      },
+      "speed_within_script": {
+        "teacher_spatial_ms_per_frame": 69.748,
+        "student_spatial_ms_per_frame": 3.317,
+        "teacher_full_ms_per_frame": 77.742,
+        "student_full_ms_per_frame": 20.529
+      },
+      "speed_unified_measure_ms_per_frame": {
+        "student_full_K0": 13.933,
+        "student_full_K144": 18.136
+      },
+      "verdict": "速度正收益、画质仅部分保住：学生 spatial_decoder 3.32ms/帧（教师 69.75ms），完整解码 20.53ms/帧 <41.67ms 实时线；但 A 档 Johnny 19.14→16.74dB、FourPeople 20.57→17.72dB，C 档 24.50/24.48→18.63/20.55dB，未达无损替代。",
+      "weights": "tune3_lite_spatial_decoder.pt",
+      "summary": "tune3_summary.json"
+    },
+    {
+      "id": 4,
+      "name": "Model B Common32 wide 6bit 瓶颈瘦身（1×1 降维+4bit STE+还原）",
+      "device": "CPU",
+      "steps": 25,
+      "elapsed_s": 189.8,
+      "trained": "冻结编码器；64→10 通道 1×1 Conv3d + 空间 stride2 + 4bit STE + ConvTranspose 还原；另试联合解码器微调（40 step）但更差",
+      "bottleneck_shapes": {
+        "modelB_common": "(1,1,64,32,32)",
+        "modelB_individual": "(1,3,64,32,32)",
+        "slim": "(1,10,4,16,16)"
+      },
+      "holdout": {
+        "modelB_unslim_holdout": {
+          "Johnny": {
+            "psnr": 40.0401,
+            "ssim": 0.97701
+          },
+          "FourPeople": {
+            "psnr": 41.0711,
+            "ssim": 0.98298
+          }
+        },
+        "modelB_slim_4bit_untrained_holdout": {
+          "Johnny": {
+            "psnr": 13.52,
+            "ssim": 0.20711
+          },
+          "FourPeople": {
+            "psnr": 12.9704,
+            "ssim": 0.18934
+          }
+        },
+        "modelB_slim_4bit_bottleneck_only_final": {
+          "Johnny": {
+            "psnr": 13.6526,
+            "ssim": 0.24486
+          },
+          "FourPeople": {
+            "psnr": 13.128,
+            "ssim": 0.22215
+          }
+        },
+        "modelB_slim_4bit_plus_decoder_final": {
+          "Johnny": {
+            "psnr": 12.0238,
+            "ssim": 0.54357
+          },
+          "FourPeople": {
+            "psnr": 9.7628,
+            "ssim": 0.4677
+          }
+        },
+        "nominal": {
+          "original_bytes_per_gop": 196608,
+          "slim_bytes_per_gop": 5120,
+          "original_mbps_24fps": 37.749,
+          "slim_mbps_24fps": 0.983,
+          "project_recorded_baseline_mbps": 10.111,
+          "project_recorded_baseline_psnr_db": 35.3,
+          "note": "名义码率按特征元素×bit 透明计算，与项目 10.111Mbps/35.3dB 口径不同；不混用"
+        },
+        "checkpoint_recorded_psnr_db": 32.4952
+      },
+      "timing_ms_per_frame": {
+        "modelB_unslim": 64.637,
+        "slim_bottleneck_only": 61.004,
+        "slim_with_decoder_tuning": 62.12
+      },
+      "verdict": "强负结果：未瘦身 40.04/41.07dB，未训练 4bit 瓶颈 13.52/12.97dB，25 step 仅回至 13.65/13.13dB；联合解码器 40 step 崩到 12.02/9.76dB。约 0.98Mbps 档位未守住画质，不可交付。",
+      "weights": [
+        "tune4_bottleneck_4bit.pt",
+        "tune4_bottleneck_4bit_dec.pt",
+        "tune4_modelb_dec_dec.pt"
+      ],
+      "summary": [
+        "tune4_summary.json",
+        "tune4_summary_dec.json"
+      ]
+    }
+  ],
+  "overall": {
+    "positive": [
+      "方向3 轻量学生解码器速度达标：spatial_decoder 3.32ms/帧、完整解码 20.53ms/帧，CPU 上低于 41.67ms 实时线；画质保留约 70–84% PSNR，可作为后续继续训练的候选。",
+      "方向2 在 Johnny 的 1–2 片突发丢包 K144 上有 +0.07dB 微弱收益，但不稳健。"
+    ],
+    "negative": [
+      "方向1 Nested Dropout 微调未实现 4/4 视频零违例，FourPeople 出现 4 个 SSIM 逐帧违例，C 档下降。",
+      "方向2 干净档明显回归，不能并入主线。",
+      "方向4 0.98Mbps 4bit 瓶颈严重掉画质，联合解码器微调失败；Model B 基线 35.3dB/10.111Mbps 不可在该压缩档守住。"
+    ],
+    "not_fully_run_due_to_cpu": [
+      "所有模型训练均冻结主干、小步数快速验证；未做大规模 epoch 级训练。",
+      "方向3 学生虽达实时线，但 200 step 后仍低于教师画质，未继续加长训练。",
+      "方向4 未尝试更宽学生/更低码率网格搜索与更多训练数据。"
+    ],
+    "timing_caveat": "单帧耗时在 Johnny 第 0 GOP、8 threads 下测量；同机其他 Agent 并发跑基准，数值有波动，仅作相对参考。"
+  },
+  "files": {
+    "scripts": [
+      "probe_env.py",
+      "tune_common.py",
+      "tune1_nested_dropout.py",
+      "tune2_packet_mask.py",
+      "tune3_lite_decoder.py",
+      "tune4_modelb_bottleneck.py",
+      "measure_timing.py",
+      "build_report.py"
+    ],
+    "weights": [
+      "tune1_nested_dropout.pt",
+      "tune2_packet_mask.pt",
+      "tune3_lite_spatial_decoder.pt",
+      "tune4_bottleneck_4bit.pt",
+      "tune4_bottleneck_4bit_dec.pt",
+      "tune4_modelb_dec_dec.pt"
+    ],
+    "logs": [
+      "tune1_full_rerun.log",
+      "tune2_full.log",
+      "tune3_full_rerun.log",
+      "tune4_full.log",
+      "tune4_full_dec.log",
+      "measure_timing.log",
+      "tune1_metrics.jsonl",
+      "tune2_metrics.jsonl",
+      "tune3_metrics.jsonl",
+      "tune4_metrics.jsonl"
+    ],
+    "reports": [
+      "report.json",
+      "timing_summary.json",
+      "tune1_summary.json",
+      "tune2_summary.json",
+      "tune3_summary.json",
+      "tune4_summary.json",
+      "tune4_summary_dec.json"
+    ]
+  }
+}

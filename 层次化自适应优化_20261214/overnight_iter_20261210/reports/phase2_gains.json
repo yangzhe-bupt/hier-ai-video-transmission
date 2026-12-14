@@ -1,0 +1,436 @@
+{
+  "gains": [
+    {
+      "video": "reference",
+      "trace": "ge_pi5_b2",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 21.2761,
+      "psnr_fixed": 21.2761,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "reference",
+      "trace": "ge_pi5_b4",
+      "decodability_gain": 0.3334,
+      "blfec_recovered_gops": 1,
+      "psnr_blfec": 21.2805,
+      "psnr_fixed": 21.2565,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "reference",
+      "trace": "ge_pi5_b8",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 21.2805,
+      "psnr_fixed": 21.2805,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "reference",
+      "trace": "ge_pi10_b2",
+      "decodability_gain": 0.3333,
+      "blfec_recovered_gops": 1,
+      "psnr_blfec": 21.2761,
+      "psnr_fixed": 21.2805,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "reference",
+      "trace": "ge_pi10_b4",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 21.2761,
+      "psnr_fixed": 21.2761,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "reference",
+      "trace": "ge_pi10_b8",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 21.2761,
+      "psnr_fixed": 21.2761,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "reference",
+      "trace": "ge_pi20_b2",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 21.2859,
+      "psnr_fixed": 21.2859,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "reference",
+      "trace": "ge_pi20_b4",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 21.2761,
+      "psnr_fixed": 21.2761,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "reference",
+      "trace": "ge_pi20_b8",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 21.2619,
+      "psnr_fixed": 21.2619,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "reference",
+      "trace": "bw_step_600_300_150_600",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 21.2761,
+      "psnr_fixed": 21.2761,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "reference",
+      "trace": "bw_step_1200_400_250_1200",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 21.2761,
+      "psnr_fixed": 21.2761,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "reference",
+      "trace": "bw_saw_250_1200",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 21.2761,
+      "psnr_fixed": 21.2761,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "sample",
+      "trace": "ge_pi5_b2",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 22.1401,
+      "psnr_fixed": 22.1401,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "sample",
+      "trace": "ge_pi5_b4",
+      "decodability_gain": 0.3334,
+      "blfec_recovered_gops": 1,
+      "psnr_blfec": 22.0631,
+      "psnr_fixed": 21.73,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "sample",
+      "trace": "ge_pi5_b8",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 22.0631,
+      "psnr_fixed": 22.0631,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "sample",
+      "trace": "ge_pi10_b2",
+      "decodability_gain": 0.3333,
+      "blfec_recovered_gops": 1,
+      "psnr_blfec": 22.1401,
+      "psnr_fixed": 22.0631,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "sample",
+      "trace": "ge_pi10_b4",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 22.1401,
+      "psnr_fixed": 22.1401,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "sample",
+      "trace": "ge_pi10_b8",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 22.1401,
+      "psnr_fixed": 22.1401,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "sample",
+      "trace": "ge_pi20_b2",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 22.3451,
+      "psnr_fixed": 22.3451,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "sample",
+      "trace": "ge_pi20_b4",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 22.1401,
+      "psnr_fixed": 22.1401,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "sample",
+      "trace": "ge_pi20_b8",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 22.012,
+      "psnr_fixed": 22.012,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "sample",
+      "trace": "bw_step_600_300_150_600",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 22.1401,
+      "psnr_fixed": 22.1401,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "sample",
+      "trace": "bw_step_1200_400_250_1200",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 22.1401,
+      "psnr_fixed": 22.1401,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "sample",
+      "trace": "bw_saw_250_1200",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 22.1401,
+      "psnr_fixed": 22.1401,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "Johnny",
+      "trace": "ge_pi5_b2",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 24.4991,
+      "psnr_fixed": 24.4991,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "Johnny",
+      "trace": "ge_pi5_b4",
+      "decodability_gain": 0.3334,
+      "blfec_recovered_gops": 1,
+      "psnr_blfec": 24.5367,
+      "psnr_fixed": 24.5466,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "Johnny",
+      "trace": "ge_pi5_b8",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 24.5367,
+      "psnr_fixed": 24.5367,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "Johnny",
+      "trace": "ge_pi10_b2",
+      "decodability_gain": 0.3333,
+      "blfec_recovered_gops": 1,
+      "psnr_blfec": 24.4991,
+      "psnr_fixed": 24.5367,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "Johnny",
+      "trace": "ge_pi10_b4",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 24.4991,
+      "psnr_fixed": 24.4991,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "Johnny",
+      "trace": "ge_pi10_b8",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 24.4991,
+      "psnr_fixed": 24.4991,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "Johnny",
+      "trace": "ge_pi20_b2",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 24.4753,
+      "psnr_fixed": 24.4753,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "Johnny",
+      "trace": "ge_pi20_b4",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 24.4991,
+      "psnr_fixed": 24.4991,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "Johnny",
+      "trace": "ge_pi20_b8",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 24.4852,
+      "psnr_fixed": 24.4852,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "Johnny",
+      "trace": "bw_step_600_300_150_600",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 24.4991,
+      "psnr_fixed": 24.4991,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "Johnny",
+      "trace": "bw_step_1200_400_250_1200",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 24.4991,
+      "psnr_fixed": 24.4991,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "Johnny",
+      "trace": "bw_saw_250_1200",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 24.4991,
+      "psnr_fixed": 24.4991,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "FourPeople",
+      "trace": "ge_pi5_b2",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 24.4768,
+      "psnr_fixed": 24.4768,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "FourPeople",
+      "trace": "ge_pi5_b4",
+      "decodability_gain": 0.3334,
+      "blfec_recovered_gops": 1,
+      "psnr_blfec": 24.4752,
+      "psnr_fixed": 24.4689,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "FourPeople",
+      "trace": "ge_pi5_b8",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 24.4752,
+      "psnr_fixed": 24.4752,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "FourPeople",
+      "trace": "ge_pi10_b2",
+      "decodability_gain": 0.3333,
+      "blfec_recovered_gops": 1,
+      "psnr_blfec": 24.4768,
+      "psnr_fixed": 24.4752,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "FourPeople",
+      "trace": "ge_pi10_b4",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 24.4768,
+      "psnr_fixed": 24.4768,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "FourPeople",
+      "trace": "ge_pi10_b8",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 24.4768,
+      "psnr_fixed": 24.4768,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "FourPeople",
+      "trace": "ge_pi20_b2",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 24.4808,
+      "psnr_fixed": 24.4808,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "FourPeople",
+      "trace": "ge_pi20_b4",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 24.4768,
+      "psnr_fixed": 24.4768,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "FourPeople",
+      "trace": "ge_pi20_b8",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 24.4745,
+      "psnr_fixed": 24.4745,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "FourPeople",
+      "trace": "bw_step_600_300_150_600",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 24.4768,
+      "psnr_fixed": 24.4768,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "FourPeople",
+      "trace": "bw_step_1200_400_250_1200",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 24.4768,
+      "psnr_fixed": 24.4768,
+      "note": "decodability restoration only, NOT quality improvement"
+    },
+    {
+      "video": "FourPeople",
+      "trace": "bw_saw_250_1200",
+      "decodability_gain": 0.0,
+      "blfec_recovered_gops": 0,
+      "psnr_blfec": 24.4768,
+      "psnr_fixed": 24.4768,
+      "note": "decodability restoration only, NOT quality improvement"
+    }
+  ]
+}

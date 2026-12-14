@@ -1,0 +1,183 @@
+{
+  "created_at": "2026-12-14",
+  "executed": true,
+  "reason": "",
+  "smoke": true,
+  "cuda_available": true,
+  "device": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "compute_capability": [
+    12,
+    0
+  ],
+  "fp32": {
+    "total_ms": 1693.48,
+    "ms_per_frame": 24.904
+  },
+  "fp16": {
+    "total_ms": 1820.86,
+    "ms_per_frame": 26.777
+  },
+  "cpu_vs_gpu_max_psnr_deviation_db": 53.813,
+  "cpu_gpu_note": "CPU 与 GPU 为同一确定性模型；数值为逐帧 PSNR(GPU重建,CPU重建) 的最小值的均值；inf 表示逐位相同记为 0.0dB 偏差；非 0 可能来自 FP32 内核实现差异",
+  "cpu_gpu_detail": [
+    {
+      "gop": "FourPeople",
+      "frame_psnr_db": [
+        56.5566,
+        56.3362,
+        55.8287,
+        56.5427
+      ],
+      "min_psnr_db": 55.8287,
+      "identical": false
+    },
+    {
+      "gop": "Johnny",
+      "frame_psnr_db": [
+        53.8679,
+        53.3621,
+        53.9496,
+        53.4361
+      ],
+      "min_psnr_db": 53.3621,
+      "identical": false
+    },
+    {
+      "gop": "Johnny",
+      "frame_psnr_db": [
+        52.4835,
+        54.3906,
+        53.0365,
+        51.8427
+      ],
+      "min_psnr_db": 51.8427,
+      "identical": false
+    },
+    {
+      "gop": "Johnny",
+      "frame_psnr_db": [
+        54.2183,
+        54.3807,
+        54.2625,
+        54.8521
+      ],
+      "min_psnr_db": 54.2183,
+      "identical": false
+    }
+  ],
+  "lpips_gpu_measured": [
+    {
+      "video": "reference",
+      "tier": "A",
+      "channels": 0,
+      "lpips_vgg": 0.71578,
+      "lpips_alex": 0.75129
+    },
+    {
+      "video": "reference",
+      "tier": "B25",
+      "channels": 36,
+      "lpips_vgg": 0.71642,
+      "lpips_alex": 0.75212
+    },
+    {
+      "video": "reference",
+      "tier": "B50",
+      "channels": 72,
+      "lpips_vgg": 0.71426,
+      "lpips_alex": 0.74479
+    },
+    {
+      "video": "reference",
+      "tier": "C",
+      "channels": 144,
+      "lpips_vgg": 0.7128,
+      "lpips_alex": 0.73645
+    },
+    {
+      "video": "sample",
+      "tier": "A",
+      "channels": 0,
+      "lpips_vgg": 0.70094,
+      "lpips_alex": 0.67544
+    },
+    {
+      "video": "sample",
+      "tier": "B25",
+      "channels": 36,
+      "lpips_vgg": 0.69542,
+      "lpips_alex": 0.67086
+    },
+    {
+      "video": "sample",
+      "tier": "B50",
+      "channels": 72,
+      "lpips_vgg": 0.69358,
+      "lpips_alex": 0.66746
+    },
+    {
+      "video": "sample",
+      "tier": "C",
+      "channels": 144,
+      "lpips_vgg": 0.68423,
+      "lpips_alex": 0.65843
+    },
+    {
+      "video": "Johnny",
+      "tier": "A",
+      "channels": 0,
+      "lpips_vgg": 0.69178,
+      "lpips_alex": 0.78937
+    },
+    {
+      "video": "Johnny",
+      "tier": "B25",
+      "channels": 36,
+      "lpips_vgg": 0.68785,
+      "lpips_alex": 0.78756
+    },
+    {
+      "video": "Johnny",
+      "tier": "B50",
+      "channels": 72,
+      "lpips_vgg": 0.68558,
+      "lpips_alex": 0.77883
+    },
+    {
+      "video": "Johnny",
+      "tier": "C",
+      "channels": 144,
+      "lpips_vgg": 0.68197,
+      "lpips_alex": 0.77081
+    },
+    {
+      "video": "FourPeople",
+      "tier": "A",
+      "channels": 0,
+      "lpips_vgg": 0.66473,
+      "lpips_alex": 0.66735
+    },
+    {
+      "video": "FourPeople",
+      "tier": "B25",
+      "channels": 36,
+      "lpips_vgg": 0.66333,
+      "lpips_alex": 0.66338
+    },
+    {
+      "video": "FourPeople",
+      "tier": "B50",
+      "channels": 72,
+      "lpips_vgg": 0.6616,
+      "lpips_alex": 0.65962
+    },
+    {
+      "video": "FourPeople",
+      "tier": "C",
+      "channels": 144,
+      "lpips_vgg": 0.65864,
+      "lpips_alex": 0.65446
+    }
+  ],
+  "lpips_note": "GPU 环境实测值（.venv-gpu 的 lpips）"
+}

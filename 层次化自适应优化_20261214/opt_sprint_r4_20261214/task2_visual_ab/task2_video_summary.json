@@ -1,0 +1,289 @@
+{
+  "created_at": "2026-12-14",
+  "smoke": false,
+  "budget": 8,
+  "fps": 24,
+  "n_frames": 300,
+  "duration_s": 12.5,
+  "layout": "左GT / 中Mode_B因果黑屏 / 右Mode_C双向回传冻帧",
+  "hud_terms": [
+    "0%丢包",
+    "20%突发丢包",
+    "丢包恢复",
+    "正常解码",
+    "RS救回",
+    "黑屏",
+    "冻帧兜底"
+  ],
+  "no_metaphor": true,
+  "out_mp4": "E:\\PING_6G_AI_Codec_20261209\\opt_sprint_r4_20261214\\task2_visual_ab\\videos\\05_三联同屏对比_左原画_中旧版黑屏_右新版双向回传冻帧.mp4",
+  "per_second": [
+    {
+      "second": 0,
+      "gop_range": [
+        0,
+        5
+      ],
+      "seg": "zero_loss",
+      "physical_loss_total": 0,
+      "black_b": 0,
+      "freeze_c": 0,
+      "decodable_b": 6,
+      "mean_psnr": 23.665
+    },
+    {
+      "second": 1,
+      "gop_range": [
+        6,
+        11
+      ],
+      "seg": "zero_loss",
+      "physical_loss_total": 0,
+      "black_b": 0,
+      "freeze_c": 0,
+      "decodable_b": 6,
+      "mean_psnr": 23.708
+    },
+    {
+      "second": 2,
+      "gop_range": [
+        12,
+        17
+      ],
+      "seg": "zero_loss",
+      "physical_loss_total": 0,
+      "black_b": 0,
+      "freeze_c": 0,
+      "decodable_b": 6,
+      "mean_psnr": 23.732
+    },
+    {
+      "second": 3,
+      "gop_range": [
+        18,
+        23
+      ],
+      "seg": "zero_loss",
+      "physical_loss_total": 0,
+      "black_b": 0,
+      "freeze_c": 0,
+      "decodable_b": 6,
+      "mean_psnr": 23.824
+    },
+    {
+      "second": 4,
+      "gop_range": [
+        24,
+        29
+      ],
+      "seg": "zero_loss",
+      "physical_loss_total": 12,
+      "black_b": 2,
+      "freeze_c": 0,
+      "decodable_b": 4,
+      "mean_psnr": 17.432
+    },
+    {
+      "second": 5,
+      "gop_range": [
+        30,
+        35
+      ],
+      "seg": "burst_loss_20pct",
+      "physical_loss_total": 5,
+      "black_b": 1,
+      "freeze_c": 0,
+      "decodable_b": 5,
+      "mean_psnr": 20.235
+    },
+    {
+      "second": 6,
+      "gop_range": [
+        36,
+        41
+      ],
+      "seg": "burst_loss_20pct",
+      "physical_loss_total": 3,
+      "black_b": 1,
+      "freeze_c": 0,
+      "decodable_b": 5,
+      "mean_psnr": 20.639
+    },
+    {
+      "second": 7,
+      "gop_range": [
+        42,
+        47
+      ],
+      "seg": "burst_loss_20pct",
+      "physical_loss_total": 12,
+      "black_b": 2,
+      "freeze_c": 0,
+      "decodable_b": 4,
+      "mean_psnr": 16.979
+    },
+    {
+      "second": 8,
+      "gop_range": [
+        48,
+        53
+      ],
+      "seg": "burst_loss_20pct",
+      "physical_loss_total": 6,
+      "black_b": 1,
+      "freeze_c": 0,
+      "decodable_b": 5,
+      "mean_psnr": 19.51
+    },
+    {
+      "second": 9,
+      "gop_range": [
+        54,
+        59
+      ],
+      "seg": "recovered_zero_loss",
+      "physical_loss_total": 0,
+      "black_b": 0,
+      "freeze_c": 0,
+      "decodable_b": 6,
+      "mean_psnr": 23.74
+    },
+    {
+      "second": 10,
+      "gop_range": [
+        60,
+        65
+      ],
+      "seg": "recovered_zero_loss",
+      "physical_loss_total": 0,
+      "black_b": 0,
+      "freeze_c": 0,
+      "decodable_b": 6,
+      "mean_psnr": 23.625
+    },
+    {
+      "second": 11,
+      "gop_range": [
+        66,
+        71
+      ],
+      "seg": "recovered_zero_loss",
+      "physical_loss_total": 0,
+      "black_b": 0,
+      "freeze_c": 0,
+      "decodable_b": 6,
+      "mean_psnr": 23.627
+    },
+    {
+      "second": 12,
+      "gop_range": [
+        72,
+        74
+      ],
+      "seg": "recovered_zero_loss",
+      "physical_loss_total": 0,
+      "black_b": 0,
+      "freeze_c": 0,
+      "decodable_b": 3,
+      "mean_psnr": 23.747
+    }
+  ],
+  "key_loss_nodes": [
+    {
+      "gop": 25,
+      "seg": "burst_loss_20pct",
+      "physical_loss": 3,
+      "status_b": "BLACK",
+      "status_c": "BLACK",
+      "m": 0
+    },
+    {
+      "gop": 26,
+      "seg": "burst_loss_20pct",
+      "physical_loss": 1,
+      "status_b": "DECODED",
+      "status_c": "DECODED",
+      "m": 3
+    },
+    {
+      "gop": 28,
+      "seg": "burst_loss_20pct",
+      "physical_loss": 8,
+      "status_b": "BLACK",
+      "status_c": "BLACK",
+      "m": 3
+    },
+    {
+      "gop": 31,
+      "seg": "burst_loss_20pct",
+      "physical_loss": 2,
+      "status_b": "DECODED",
+      "status_c": "DECODED",
+      "m": 3
+    },
+    {
+      "gop": 34,
+      "seg": "burst_loss_20pct",
+      "physical_loss": 3,
+      "status_b": "BLACK",
+      "status_c": "BLACK",
+      "m": 0
+    },
+    {
+      "gop": 36,
+      "seg": "burst_loss_20pct",
+      "physical_loss": 2,
+      "status_b": "BLACK",
+      "status_c": "BLACK",
+      "m": 1
+    },
+    {
+      "gop": 37,
+      "seg": "burst_loss_20pct",
+      "physical_loss": 1,
+      "status_b": "DECODED",
+      "status_c": "DECODED",
+      "m": 2
+    },
+    {
+      "gop": 42,
+      "seg": "burst_loss_20pct",
+      "physical_loss": 1,
+      "status_b": "DECODED",
+      "status_c": "DECODED",
+      "m": 0
+    },
+    {
+      "gop": 43,
+      "seg": "burst_loss_20pct",
+      "physical_loss": 3,
+      "status_b": "BLACK",
+      "status_c": "BLACK",
+      "m": 0
+    },
+    {
+      "gop": 46,
+      "seg": "burst_loss_20pct",
+      "physical_loss": 5,
+      "status_b": "BLACK",
+      "status_c": "BLACK",
+      "m": 0
+    },
+    {
+      "gop": 47,
+      "seg": "burst_loss_20pct",
+      "physical_loss": 3,
+      "status_b": "DECODED",
+      "status_c": "DECODED",
+      "m": 3
+    },
+    {
+      "gop": 48,
+      "seg": "burst_loss_20pct",
+      "physical_loss": 2,
+      "status_b": "DECODED",
+      "status_c": "DECODED",
+      "m": 3
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "evidence_kind": "redline_self_audit",
+  "rules": {
+    "R1": {
+      "pattern": "层次化(已)?全面证明|层次化(已经)?完全证明|全面证明层次化",
+      "exemption": "禁|不(可|能|得|应)|未|严禁|否定|反对|不可称"
+    },
+    "R2": {
+      "pattern": "(1\\s*Mbps|1Mbps|实时|720p)\\s*(已达成|已实现|已达到|已经达成)",
+      "exemption": "未|禁|不(可|能|得|应)|否|尚未|不能称|不可称|当前否决|far from|not.*achieved|未达"
+    },
+    "R3": {
+      "pattern": "画质提升|画质改善",
+      "exemption": "严禁|不可|不是|非|仅.*可解码|可解码性|黑屏|冻结|baseline|不等于|不称|禁称|NOT quality|恢复"
+    },
+    "R4": {
+      "pattern": "SEVC.*(Common32|Model\\s*A|模型A)|(Common32|Model\\s*A|模型A).*SEVC|10(\\.\\d+)?\\s*Mbps.*减.*1\\s*Mbps",
+      "exemption": "不可|禁|不(能|可|得)|勿|严|外推|混用|澄清|伪问题|NOT|不同模型"
+    },
+    "R5": {
+      "pattern": "[≥>=]\\s*5\\s*(个)?\\s*(推理)?seed|5\\s*seed|五个seed|五组seed",
+      "exemption": "禁|不(可|能|得|应)|未|伪造|反例|不可伪造|不是|non.?variation"
+    },
+    "R6": {
+      "pattern": "填\\s*-1|填.*量化码\\s*0|缺失通道.{0,6}-1",
+      "exemption": "错误|反例|错误口径|禁止|不可|严禁|METH-02|中性|不要|won|wrong|counterexample|negative|guard"
+    },
+    "R7": {
+      "pattern": "check\\.mp4.{0,30}(独立|第\\s*5|第五)|(独立|第\\s*5|第五).{0,30}check\\.mp4",
+      "exemption": "剔除|副本|同哈希|不可|禁|不是|不能|禁止|已剔除|不得"
+    }
+  },
+  "files_scanned": 19,
+  "violations": [],
+  "violation_count": 0,
+  "verdict": "PASS",
+  "structural": {
+    "best_layering_decision": "KEEP",
+    "best_layering_order": "static_ablation_gain",
+    "required_artifacts": {
+      "reports/guard_tests_report.json": true,
+      "reports/phase1_criteria_report.json": true,
+      "reports/phase1_rd_scan.json": true,
+      "reports/best_layering_config.json": true,
+      "reports/phase2_four_arm.json": true,
+      "reports/phase3_udp_bills.json": true,
+      "reports/phase3_decode_profile.json": true
+    }
+  },
+  "note": "context whitelist excludes negation/explicit counterexample lines; manual review advised for flagged items"
+}

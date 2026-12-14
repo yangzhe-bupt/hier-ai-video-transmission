@@ -1,0 +1,132 @@
+{
+  "agent": "main-r3-b1",
+  "created_at": "2026-12-12",
+  "evidence_kind": "b1_exclusive_encoder_speed_and_dual_end_breakdown",
+  "status": "MEASURED_exclusive_low_load",
+  "cpu_load_start": {
+    "unavailable": "FileNotFoundError: [WinError 2] 系统找不到指定的文件。"
+  },
+  "realtime_line_ms": 41.67,
+  "n_warm_gop": 3,
+  "n_run_gop": 50,
+  "n_real_gop_pool": 57,
+  "encoder_onnx": "E:\\PING_6G_AI_Codec_20261209\\opt_sprint_r3_20261212\\sub2_enc_and_longgop\\encoder.onnx",
+  "encoder_onnx_exists": true,
+  "limit": "CPU only; exclusive run after phase A; weights unchanged; LPIPS=NA",
+  "smoke": {
+    "ok": true,
+    "common_shape": [
+      1,
+      1,
+      120,
+      8,
+      8
+    ],
+    "ind_shape": [
+      1,
+      4,
+      144,
+      4,
+      4
+    ],
+    "max_abs_diff_common": 6.6e-07,
+    "max_abs_diff_ind": 3.1e-06
+  },
+  "pytorch_encode": {
+    "engine": "pytorch",
+    "threads": 8,
+    "mean_ms": 56.467,
+    "p50_ms": 56.36,
+    "p95_ms": 58.703,
+    "max_ms": 59.614,
+    "on_time_ratio": 0.0,
+    "n_frames": 50
+  },
+  "ort_encode": {
+    "intra6_inter2_SEQUENTIAL": {
+      "engine": "ort_fp32",
+      "intra": 6,
+      "inter": 2,
+      "mode": "SEQUENTIAL",
+      "mean_ms": 38.814,
+      "p50_ms": 38.67,
+      "p95_ms": 39.981,
+      "max_ms": 41.24,
+      "on_time_ratio": 1.0,
+      "n_frames": 50
+    },
+    "intra8_inter2_SEQUENTIAL": {
+      "engine": "ort_fp32",
+      "intra": 8,
+      "inter": 2,
+      "mode": "SEQUENTIAL",
+      "mean_ms": 33.511,
+      "p50_ms": 33.544,
+      "p95_ms": 34.351,
+      "max_ms": 34.673,
+      "on_time_ratio": 1.0,
+      "n_frames": 50
+    },
+    "intra12_inter2_SEQUENTIAL": {
+      "engine": "ort_fp32",
+      "intra": 12,
+      "inter": 2,
+      "mode": "SEQUENTIAL",
+      "mean_ms": 30.396,
+      "p50_ms": 30.314,
+      "p95_ms": 31.825,
+      "max_ms": 32.221,
+      "on_time_ratio": 1.0,
+      "n_frames": 50
+    },
+    "intra16_inter2_SEQUENTIAL": {
+      "engine": "ort_fp32",
+      "intra": 16,
+      "inter": 2,
+      "mode": "SEQUENTIAL",
+      "mean_ms": 29.014,
+      "p50_ms": 29.151,
+      "p95_ms": 30.338,
+      "max_ms": 30.874,
+      "on_time_ratio": 1.0,
+      "n_frames": 50
+    }
+  },
+  "best_ort_encode_by_mean": {
+    "key": "intra16_inter2_SEQUENTIAL",
+    "engine": "ort_fp32",
+    "intra": 16,
+    "inter": 2,
+    "mode": "SEQUENTIAL",
+    "mean_ms": 29.014,
+    "p50_ms": 29.151,
+    "p95_ms": 30.338,
+    "max_ms": 30.874,
+    "on_time_ratio": 1.0,
+    "n_frames": 50
+  },
+  "stage_breakdown": {
+    "note": "GOP 粒度测得后 /4 为单帧；encode/decode 为 ORT，compress=Zstd，RS(4,4+2)",
+    "sender": {
+      "encode_ms_per_frame": 33.205,
+      "compress_ms_per_frame": 0.131,
+      "rs_encode_ms_per_frame": 0.135,
+      "total_ms_per_frame": 33.471,
+      "within_41_67ms": true
+    },
+    "receiver": {
+      "rs_recover_ms_per_frame": 0.003,
+      "decompress_ms_per_frame": 0.017,
+      "tensor_build_ms_per_frame": 0.047,
+      "decode_ms_per_frame": 33.276,
+      "total_ms_per_frame": 33.344,
+      "within_41_67ms": true
+    },
+    "bottleneck": "解码网络仍是主要耗时项",
+    "lpips": "NA"
+  },
+  "cpu_load_end": {
+    "unavailable": "FileNotFoundError: [WinError 2] 系统找不到指定的文件。"
+  },
+  "elapsed_s": 70.1
+}

@@ -1,0 +1,89 @@
+{
+  "checkpoint_sha": "b77d15cafdc65bf1b2dbfa1b073ab0422643a5416284591caeae384fd9cc4224",
+  "videos": {
+    "reference": {
+      "common_bytes": 2880,
+      "common_zlib": 1993,
+      "common_zlib_ratio": 0.692,
+      "ind_raw": 3456,
+      "ind_zlib": 3295,
+      "ind_zlib_ratio": 0.9534,
+      "rs4_shards_z": 2237,
+      "rs6_with_m2_z": 3699,
+      "rs_recover_ok": true,
+      "ort_ms": 42.411,
+      "ort_p95": 51.15,
+      "frames": 4,
+      "psnr_vs_torch_min": 144.69318371379876,
+      "psnr_vs_torch_all": [
+        144.7142413,
+        144.7701562,
+        144.704201,
+        144.6931837
+      ]
+    },
+    "sample": {
+      "common_bytes": 2880,
+      "common_zlib": 2173,
+      "common_zlib_ratio": 0.7545,
+      "ind_raw": 3456,
+      "ind_zlib": 3459,
+      "ind_zlib_ratio": 1.0009,
+      "rs4_shards_z": 2438,
+      "rs6_with_m2_z": 3900,
+      "rs_recover_ok": true,
+      "ort_ms": 42.23,
+      "ort_p95": 51.03,
+      "frames": 4,
+      "psnr_vs_torch_min": 143.96815072661758,
+      "psnr_vs_torch_all": [
+        144.0183426,
+        144.0718712,
+        143.9681507,
+        144.165293
+      ]
+    },
+    "Johnny": {
+      "common_bytes": 2880,
+      "common_zlib": 2585,
+      "common_zlib_ratio": 0.8976,
+      "ind_raw": 3456,
+      "ind_zlib": 2015,
+      "ind_zlib_ratio": 0.583,
+      "rs4_shards_z": 2799,
+      "rs6_with_m2_z": 4261,
+      "rs_recover_ok": true,
+      "ort_ms": 42.1,
+      "ort_p95": 51.931,
+      "frames": 4,
+      "psnr_vs_torch_min": 144.3454552804969,
+      "psnr_vs_torch_all": [
+        144.4328542,
+        144.5187557,
+        144.416527,
+        144.3454553
+      ]
+    },
+    "FourPeople": {
+      "common_bytes": 2880,
+      "common_zlib": 2283,
+      "common_zlib_ratio": 0.7927,
+      "ind_raw": 3456,
+      "ind_zlib": 1474,
+      "ind_zlib_ratio": 0.4265,
+      "rs4_shards_z": 2520,
+      "rs6_with_m2_z": 3982,
+      "rs_recover_ok": true,
+      "ort_ms": 45.56,
+      "ort_p95": 54.878,
+      "frames": 4,
+      "psnr_vs_torch_min": 145.0817991052458,
+      "psnr_vs_torch_all": [
+        145.1749429,
+        145.2262253,
+        145.0962396,
+        145.0817991
+      ]
+    }
+  }
+}

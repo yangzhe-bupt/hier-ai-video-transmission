@@ -1,0 +1,54 @@
+{
+  "created_at": "2026-12-14",
+  "agent": "main-r4-redline",
+  "verdict": "PASS",
+  "violations": [],
+  "n_rules": 9,
+  "results": [
+    {
+      "id": "R1_desktop_readonly",
+      "verdict": "PASS",
+      "detail": "静态扫描 r4 脚本写桌面路径命中 0 处；桌面目录只读未写入"
+    },
+    {
+      "id": "R2_venv_pinglan_untouched",
+      "verdict": "PASS",
+      "detail": "静态扫描写 .venv-ping-lan 命中 0 处"
+    },
+    {
+      "id": "R3_bidir_causal_no_pi_burst_leak",
+      "verdict": "PASS",
+      "detail": "非因果 choose_m(pi,burst) 仅在 if not CAUSAL 分支=True; 因果分支用真实反馈位图 ctrl.update(fb_info[loss_bits])=True; 双向 UDP sendto/recvfrom 存在=True"
+    },
+    {
+      "id": "R4_freeze_not_in_true_decodable",
+      "verdict": "PASS",
+      "detail": "FREEZE_CONCEAL 帧共 16 个，误计入 decodable 的 0 个（须为0）"
+    },
+    {
+      "id": "R5_multibit_lossless",
+      "verdict": "PASS",
+      "detail": "bit_exact_all=True by_bits=['3', '4', '5', '6']"
+    },
+    {
+      "id": "R6_no_check_mp4",
+      "verdict": "PASS",
+      "detail": "测试脚本中 check.mp4 非否定语境命中 0 处 []（须为空）；视频列表来自 common.VIDEOS 四独立视频"
+    },
+    {
+      "id": "R7_neutral_zero_channels",
+      "verdict": "PASS",
+      "detail": "中性反量化封装 cq_from_bytes/branch_from 存在=True；错误口径 build_branch_wrong( 调用命中 []"
+    },
+    {
+      "id": "R8_modelA_only",
+      "verdict": "PASS",
+      "detail": "Model B/6bit wide 非否定语境命中 []（须为空）"
+    },
+    {
+      "id": "R9_no_metaphor",
+      "verdict": "PASS",
+      "detail": "战报比喻词命中 []（须为空）；使用工程直白分段名"
+    }
+  ]
+}

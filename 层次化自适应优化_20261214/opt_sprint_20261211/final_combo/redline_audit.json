@@ -1,0 +1,19 @@
+{
+  "agent": "main-combo-redline",
+  "created_at": "2026-12-11",
+  "files_scanned": [
+    "00_大白话优化战报.md",
+    "sub1_quant\\report.json",
+    "sub2_speed\\report.json",
+    "sub3_fec_adapt\\report.json",
+    "sub4_model_tune\\report.json",
+    "final_combo\\combo_probe.json",
+    "final_combo\\combo_report.json",
+    "final_combo\\redline_audit.json"
+  ],
+  "rules": 6,
+  "violations": 0,
+  "items": [],
+  "verdict": "PASS",
+  "note": "否定语境（禁/不/未/严禁/不得/否/没）命中不计违例；数值前后对比与限定条件保留"
+}

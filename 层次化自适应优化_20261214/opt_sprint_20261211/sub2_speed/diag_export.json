@@ -1,0 +1,38 @@
+{
+  "legacy_o17_cf": {
+    "status": "ok",
+    "mae": 0.006759751588106155,
+    "max_abs": 0.07491752505302429,
+    "psnr_vs_torch": 40.5399,
+    "bytes": 18229151,
+    "sec": 12.5
+  },
+  "legacy_o18_cf": {
+    "status": "ok",
+    "mae": 0.006759751588106155,
+    "max_abs": 0.07491752505302429,
+    "psnr_vs_torch": 40.5399,
+    "bytes": 18229151,
+    "sec": 11.0
+  },
+  "legacy_o17_nocf": {
+    "status": "ok",
+    "mae": 0.006759751588106155,
+    "max_abs": 0.07491752505302429,
+    "psnr_vs_torch": 40.5399,
+    "bytes": 19703017,
+    "sec": 11.6
+  },
+  "legacy_o18_nocf": {
+    "status": "ok",
+    "mae": 0.006759751588106155,
+    "max_abs": 0.07491752505302429,
+    "psnr_vs_torch": 40.5399,
+    "bytes": 19703017,
+    "sec": 12.2
+  },
+  "dynamo_o18": {
+    "status": "failed",
+    "error": "No module named 'onnxscript'"
+  }
+}

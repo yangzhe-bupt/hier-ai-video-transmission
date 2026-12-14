@@ -1,0 +1,332 @@
+{
+  "agent": "main-combo-r2",
+  "created_at": "2026-12-11",
+  "evidence_kind": "b2_final_combo_v2_local_udp_loopback",
+  "status": "MEASURED_local_loopback_not_internet",
+  "composition": {
+    "entropy": "TemporalDelta_U8_Zstd (零画质损失, 逐位还原)",
+    "adaptive": "Arm4_Expected_Utility + 免费保护",
+    "decoder": "ORT FP32 (见 b1_speed_clean/report.json 最优配置)",
+    "weights": "原 Model A 权重, 无新权重并入"
+  },
+  "natural_rate_bill": {
+    "scheme": "TemporalDelta_U8_Zstd",
+    "note": "自然码率账单：整 GOP 无损压缩真实字节，不填 pad；口径与 sub2 report 一致（feature_cache 重新量化）；线字节不含 E 封装的自描述元数据",
+    "per_gop": [
+      {
+        "video": "reference",
+        "gop": 0,
+        "tiers": {
+          "A": {
+            "bytes": 1902,
+            "kbps": 91.3
+          },
+          "B25": {
+            "bytes": 2634,
+            "kbps": 126.43
+          },
+          "B50": {
+            "bytes": 3313,
+            "kbps": 159.02
+          },
+          "C": {
+            "bytes": 4645,
+            "kbps": 222.96
+          }
+        }
+      },
+      {
+        "video": "reference",
+        "gop": 1,
+        "tiers": {
+          "A": {
+            "bytes": 1939,
+            "kbps": 93.07
+          },
+          "B25": {
+            "bytes": 2673,
+            "kbps": 128.3
+          },
+          "B50": {
+            "bytes": 3365,
+            "kbps": 161.52
+          },
+          "C": {
+            "bytes": 4706,
+            "kbps": 225.89
+          }
+        }
+      },
+      {
+        "video": "reference",
+        "gop": 2,
+        "tiers": {
+          "A": {
+            "bytes": 1956,
+            "kbps": 93.89
+          },
+          "B25": {
+            "bytes": 2664,
+            "kbps": 127.87
+          },
+          "B50": {
+            "bytes": 3329,
+            "kbps": 159.79
+          },
+          "C": {
+            "bytes": 4638,
+            "kbps": 222.62
+          }
+        }
+      },
+      {
+        "video": "sample",
+        "gop": 0,
+        "tiers": {
+          "A": {
+            "bytes": 2034,
+            "kbps": 97.63
+          },
+          "B25": {
+            "bytes": 2954,
+            "kbps": 141.79
+          },
+          "B50": {
+            "bytes": 3834,
+            "kbps": 184.03
+          },
+          "C": {
+            "bytes": 5580,
+            "kbps": 267.84
+          }
+        }
+      },
+      {
+        "video": "sample",
+        "gop": 1,
+        "tiers": {
+          "A": {
+            "bytes": 2063,
+            "kbps": 99.02
+          },
+          "B25": {
+            "bytes": 2923,
+            "kbps": 140.3
+          },
+          "B50": {
+            "bytes": 3747,
+            "kbps": 179.86
+          },
+          "C": {
+            "bytes": 5390,
+            "kbps": 258.72
+          }
+        }
+      },
+      {
+        "video": "sample",
+        "gop": 2,
+        "tiers": {
+          "A": {
+            "bytes": 2034,
+            "kbps": 97.63
+          },
+          "B25": {
+            "bytes": 2982,
+            "kbps": 143.14
+          },
+          "B50": {
+            "bytes": 3917,
+            "kbps": 188.02
+          },
+          "C": {
+            "bytes": 5784,
+            "kbps": 277.63
+          }
+        }
+      },
+      {
+        "video": "Johnny",
+        "gop": 0,
+        "tiers": {
+          "A": {
+            "bytes": 2518,
+            "kbps": 120.86
+          },
+          "B25": {
+            "bytes": 2977,
+            "kbps": 142.9
+          },
+          "B50": {
+            "bytes": 3392,
+            "kbps": 162.82
+          },
+          "C": {
+            "bytes": 4183,
+            "kbps": 200.78
+          }
+        }
+      },
+      {
+        "video": "Johnny",
+        "gop": 1,
+        "tiers": {
+          "A": {
+            "bytes": 2525,
+            "kbps": 121.2
+          },
+          "B25": {
+            "bytes": 3062,
+            "kbps": 146.98
+          },
+          "B50": {
+            "bytes": 3571,
+            "kbps": 171.41
+          },
+          "C": {
+            "bytes": 4539,
+            "kbps": 217.87
+          }
+        }
+      },
+      {
+        "video": "Johnny",
+        "gop": 2,
+        "tiers": {
+          "A": {
+            "bytes": 2544,
+            "kbps": 122.11
+          },
+          "B25": {
+            "bytes": 3095,
+            "kbps": 148.56
+          },
+          "B50": {
+            "bytes": 3606,
+            "kbps": 173.09
+          },
+          "C": {
+            "bytes": 4606,
+            "kbps": 221.09
+          }
+        }
+      },
+      {
+        "video": "FourPeople",
+        "gop": 0,
+        "tiers": {
+          "A": {
+            "bytes": 2212,
+            "kbps": 106.18
+          },
+          "B25": {
+            "bytes": 2592,
+            "kbps": 124.42
+          },
+          "B50": {
+            "bytes": 2931,
+            "kbps": 140.69
+          },
+          "C": {
+            "bytes": 3568,
+            "kbps": 171.26
+          }
+        }
+      },
+      {
+        "video": "FourPeople",
+        "gop": 1,
+        "tiers": {
+          "A": {
+            "bytes": 2210,
+            "kbps": 106.08
+          },
+          "B25": {
+            "bytes": 2656,
+            "kbps": 127.49
+          },
+          "B50": {
+            "bytes": 3034,
+            "kbps": 145.63
+          },
+          "C": {
+            "bytes": 3740,
+            "kbps": 179.52
+          }
+        }
+      },
+      {
+        "video": "FourPeople",
+        "gop": 2,
+        "tiers": {
+          "A": {
+            "bytes": 2213,
+            "kbps": 106.22
+          },
+          "B25": {
+            "bytes": 2671,
+            "kbps": 128.21
+          },
+          "B50": {
+            "bytes": 3025,
+            "kbps": 145.2
+          },
+          "C": {
+            "bytes": 3736,
+            "kbps": 179.33
+          }
+        }
+      }
+    ],
+    "video_C_kbps_mean": 220.46,
+    "audio_billing": {
+      "32": {
+        "kbps": 32,
+        "combined_total_kbps": 252.46
+      },
+      "64": {
+        "kbps": 64,
+        "combined_total_kbps": 284.46
+      }
+    },
+    "target_200_350_kbps": true,
+    "lpips": "NA"
+  },
+  "fair_duel": {
+    "budget_packets": 12,
+    "packet_wire": 788,
+    "wire_bytes_per_gop": 9456,
+    "traces": {
+      "sunny_storm_sunny": 36,
+      "slow_ramp": 36,
+      "pulse_spike": 36,
+      "sustained_mid": 36
+    },
+    "seeds": 3,
+    "summary": {
+      "baseline": {
+        "decodable_rate": 0.8912,
+        "psnr_mean": 23.0452,
+        "ssim_mean": 0.65755,
+        "m_mean": 1.0,
+        "m_zero_ratio": 0.0
+      },
+      "new": {
+        "decodable_rate": 0.9583,
+        "psnr_mean": 22.8335,
+        "ssim_mean": 0.65202,
+        "m_mean": 1.303,
+        "m_zero_ratio": 0.6088
+      }
+    },
+    "note": "两臂共用同一 GE 丢包轨迹；等 wire spread=0；可解码性恢复非画质提升"
+  },
+  "limits": [
+    "local UDP loopback only, not internet",
+    "LPIPS=NA",
+    "seed仅用于GE轨迹两臂共用",
+    "缺失通道填中性0.0",
+    "no new model weights"
+  ],
+  "elapsed_s": 312.1
+}

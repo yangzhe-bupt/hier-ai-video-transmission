@@ -1,0 +1,96 @@
+{
+  "created_at": "2026-12-11",
+  "items": [
+    {
+      "path": "env_check.json",
+      "bytes": 6983,
+      "sha256_16": "b0d1d8d05b45cfa3",
+      "status": "OK"
+    },
+    {
+      "path": "00_大白话优化战报.md",
+      "bytes": 9639,
+      "sha256_16": "3d541ebaa3df7242",
+      "status": "OK"
+    },
+    {
+      "path": "sub1_quant/report.json",
+      "bytes": 295836,
+      "sha256_16": "ae80d25338a6c2a9",
+      "status": "OK"
+    },
+    {
+      "path": "sub1_quant/best_quant.json",
+      "bytes": 2625,
+      "sha256_16": "5fb244939700e74f",
+      "status": "OK"
+    },
+    {
+      "path": "sub2_speed/report.json",
+      "bytes": 6543,
+      "sha256_16": "fe567f7f66ef8fdd",
+      "status": "OK"
+    },
+    {
+      "path": "sub2_speed/fast_decoder.py",
+      "bytes": 4466,
+      "sha256_16": "388808a0d90e23e3",
+      "status": "OK"
+    },
+    {
+      "path": "sub2_speed/decoder.onnx",
+      "bytes": 20857879,
+      "sha256_16": "12bb09d84e30324e",
+      "status": "OK"
+    },
+    {
+      "path": "sub3_fec_adapt/report.json",
+      "bytes": 236035,
+      "sha256_16": "77249e80dddacabd",
+      "status": "OK"
+    },
+    {
+      "path": "sub3_fec_adapt/rs_unit_test.json",
+      "bytes": 1995,
+      "sha256_16": "297c3279f6bda5c1",
+      "status": "OK"
+    },
+    {
+      "path": "sub4_model_tune/report.json",
+      "bytes": 16440,
+      "sha256_16": "4719dafc6b9b38f2",
+      "status": "OK"
+    },
+    {
+      "path": "final_combo/combo_report.json",
+      "bytes": 5869,
+      "sha256_16": "46b3134a45823464",
+      "status": "OK"
+    },
+    {
+      "path": "final_combo/combo_detail.jsonl",
+      "bytes": 7703,
+      "sha256_16": "2f04f20abf552aa8",
+      "status": "OK"
+    },
+    {
+      "path": "final_combo/combo_probe.json",
+      "bytes": 2244,
+      "sha256_16": "fabd31c93b884de8",
+      "status": "OK"
+    },
+    {
+      "path": "final_combo/redline_audit.json",
+      "bytes": 586,
+      "sha256_16": "ca795defcecd439a",
+      "status": "OK"
+    },
+    {
+      "path": "final_combo/combo_test.py",
+      "bytes": 17517,
+      "sha256_16": "471645766920c961",
+      "status": "OK"
+    }
+  ],
+  "all_present": true
+}

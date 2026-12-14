@@ -1,0 +1,186 @@
+{
+  "evidence_kind": "saliency_vs_index_channel_tier",
+  "status": "OFFLINE_ONLY",
+  "videos": [
+    {
+      "video": "reference",
+      "summary": {
+        "index": {
+          "0": {
+            "psnr": 19.2115,
+            "ssim": 0.58556
+          },
+          "36": {
+            "psnr": 19.6338,
+            "ssim": 0.56292
+          },
+          "72": {
+            "psnr": 20.2348,
+            "ssim": 0.59232
+          },
+          "144": {
+            "psnr": 21.2761,
+            "ssim": 0.62587
+          }
+        },
+        "saliency": {
+          "0": {
+            "psnr": 19.2115,
+            "ssim": 0.58556
+          },
+          "36": {
+            "psnr": 19.6993,
+            "ssim": 0.60705
+          },
+          "72": {
+            "psnr": 20.3816,
+            "ssim": 0.60953
+          },
+          "144": {
+            "psnr": 21.2761,
+            "ssim": 0.62587
+          }
+        }
+      },
+      "psnr_mono_index": true,
+      "psnr_mono_saliency": true,
+      "ssim_mono_index": false,
+      "ssim_mono_saliency": true
+    },
+    {
+      "video": "sample",
+      "summary": {
+        "index": {
+          "0": {
+            "psnr": 17.4331,
+            "ssim": 0.50569
+          },
+          "36": {
+            "psnr": 19.2276,
+            "ssim": 0.54028
+          },
+          "72": {
+            "psnr": 20.2606,
+            "ssim": 0.57332
+          },
+          "144": {
+            "psnr": 22.1401,
+            "ssim": 0.62166
+          }
+        },
+        "saliency": {
+          "0": {
+            "psnr": 17.4331,
+            "ssim": 0.50569
+          },
+          "36": {
+            "psnr": 18.9,
+            "ssim": 0.54158
+          },
+          "72": {
+            "psnr": 20.0412,
+            "ssim": 0.56982
+          },
+          "144": {
+            "psnr": 22.1401,
+            "ssim": 0.62166
+          }
+        }
+      },
+      "psnr_mono_index": true,
+      "psnr_mono_saliency": true,
+      "ssim_mono_index": true,
+      "ssim_mono_saliency": true
+    },
+    {
+      "video": "Johnny",
+      "summary": {
+        "index": {
+          "0": {
+            "psnr": 19.1404,
+            "ssim": 0.5978
+          },
+          "36": {
+            "psnr": 20.6708,
+            "ssim": 0.62
+          },
+          "72": {
+            "psnr": 21.9582,
+            "ssim": 0.65997
+          },
+          "144": {
+            "psnr": 24.4991,
+            "ssim": 0.71263
+          }
+        },
+        "saliency": {
+          "0": {
+            "psnr": 19.1404,
+            "ssim": 0.5978
+          },
+          "36": {
+            "psnr": 20.106,
+            "ssim": 0.63993
+          },
+          "72": {
+            "psnr": 22.4824,
+            "ssim": 0.6689
+          },
+          "144": {
+            "psnr": 24.4991,
+            "ssim": 0.71263
+          }
+        }
+      },
+      "psnr_mono_index": true,
+      "psnr_mono_saliency": true,
+      "ssim_mono_index": true,
+      "ssim_mono_saliency": true
+    },
+    {
+      "video": "FourPeople",
+      "summary": {
+        "index": {
+          "0": {
+            "psnr": 20.5743,
+            "ssim": 0.5806
+          },
+          "36": {
+            "psnr": 21.604,
+            "ssim": 0.59443
+          },
+          "72": {
+            "psnr": 22.6754,
+            "ssim": 0.62433
+          },
+          "144": {
+            "psnr": 24.4768,
+            "ssim": 0.67405
+          }
+        },
+        "saliency": {
+          "0": {
+            "psnr": 20.5743,
+            "ssim": 0.5806
+          },
+          "36": {
+            "psnr": 21.3406,
+            "ssim": 0.61179
+          },
+          "72": {
+            "psnr": 22.8991,
+            "ssim": 0.63643
+          },
+          "144": {
+            "psnr": 24.4768,
+            "ssim": 0.67405
+          }
+        }
+      },
+      "psnr_mono_index": true,
+      "psnr_mono_saliency": true,
+      "ssim_mono_index": true,
+      "ssim_mono_saliency": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "tag": "baseline_slim_4bit_untrained",
+  "device": "CPU",
+  "results": {
+    "Johnny": {
+      "psnr": 13.52,
+      "ssim": 0.20711
+    },
+    "FourPeople": {
+      "psnr": 12.9704,
+      "ssim": 0.18934
+    }
+  }
+}

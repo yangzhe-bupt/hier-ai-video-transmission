@@ -1,0 +1,25 @@
+{
+  "seed": 910101,
+  "summary": {
+    "b8": {
+      "file": "E:\\PING_6G_AI_Codec_20261209\\opt_sprint_r4_20261214\\loss_trace_b8.json",
+      "total_pkt": 38,
+      "storm_pkt": 38,
+      "storm_loss_rate": 0.19,
+      "sunny_pkt": 0,
+      "recovery_pkt": 0,
+      "feedback_drop_total": 10,
+      "feedback_drop_storm": 10
+    },
+    "b9": {
+      "file": "E:\\PING_6G_AI_Codec_20261209\\opt_sprint_r4_20261214\\loss_trace_b9.json",
+      "total_pkt": 66,
+      "storm_pkt": 66,
+      "storm_loss_rate": 0.2933,
+      "sunny_pkt": 0,
+      "recovery_pkt": 0,
+      "feedback_drop_total": 7,
+      "feedback_drop_storm": 7
+    }
+  }
+}

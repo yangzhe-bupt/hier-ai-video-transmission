@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-12-11T01:15:00+08:00",
+  "round": "r2 深化优化冲刺",
+  "runtime": {
+    "python": "E:/PING_6G_AI_Codec_20261209/_桌面主副本_PING班课程/.venv-ping-lan/Scripts/python.exe",
+    "torch": "2.15.0+cpu",
+    "device": "CPU only",
+    "cpu_cores": 24,
+    "loadavg_initial": "4.91 4.91 4.91",
+    "note": "阶段A不测绝对时延可并发；阶段B必须等A全部结束后独占CPU串行"
+  },
+  "reusable_artifacts": {
+    "rs_fec": "opt_sprint_20261211/sub3_fec_adapt/rs_fec.py (zfec RS(4,4+m), 126组合100%恢复)",
+    "fec_pipeline": "opt_sprint_20261211/sub3_fec_adapt/fec_pipeline.py (交织+滑窗自适应)",
+    "decoder_onnx": "opt_sprint_20261211/sub2_speed/decoder.onnx (opset17, 静态尺寸)",
+    "decoder_ir": "opt_sprint_20261211/sub2_speed/decoder_ir/decoder.xml + decoder.bin",
+    "fast_decoder": "opt_sprint_20261211/sub2_speed/fast_decoder.py (ORT t8 41.38ms低负载)",
+    "feature_cache_sprint1": "opt_sprint_20261211/sub1_quant/feature_cache.pt (38.6MB, 4视频特征)",
+    "feature_cache_overnight": "overnight_iter_20261210/data/cache/*_g{0,1,2}.pt (3 GOP/视频)",
+    "prev_reports": [
+      "opt_sprint_20261211/sub1_quant/report.json",
+      "opt_sprint_20261211/sub2_speed/report.json",
+      "opt_sprint_20261211/sub3_fec_adapt/report.json",
+      "opt_sprint_20261211/sub4_model_tune/report.json",
+      "opt_sprint_20261211/final_combo/combo_report.json"
+    ]
+  },
+  "libraries": {
+    "onnxruntime": "1.19.2 (import OK)",
+    "openvino": "2026.5.1 (import OK)",
+    "zfec": "1.6.0.0",
+    "reedsolo": "1.7.0",
+    "zstandard": "installed",
+    "lzma": "stdlib",
+    "zlib": "stdlib",
+    "lpips": "NA (不得伪造)"
+  },
+  "videos": {
+    "train_tune": ["reference_original.mp4", "sample.mp4"],
+    "holdout": ["Johnny_raw_prefix_1s_20261016.y4m", "FourPeople_raw_prefix_5s.y4m"],
+    "forbidden": "check.mp4 (与 reference_original.mp4 同 SHA256)"
+  },
+  "baseline_anchors": {
+    "modelA_3bit": {"A": 19.21, "B25": 19.72, "B50": 20.40, "C": 21.28, "unit": "dB"},
+    "decode_ort_fp32_idle": "41.378 ms/帧 (p95 43.18ms)",
+    "decode_pytorch": "54.11 ms/帧",
+    "zlib_C_tier": "6354 -> 5344 B/GOP (-15.9%, 305->257 kbps)",
+    "zlib_A_tier_saved": "~845 B/GOP (-29%)",
+    "rs_vs_xor": "多救 20 GOP (44 vs 24 / 144)",
+    "prev_combo_end_to_end": "83.4 ms (combo) vs 113.5 ms (baseline)",
+    "prev_fourpeople_issue": "自适应误判买 m=4 冗余但无丢包, PSNR -0.8 dB"
+  },
+  "directories": [
+    "sub1_adapt_v2/", "sub2_entropy_v2/", "b1_speed_clean/",
+    "b2_final_combo_v2/", "data/", "scripts/"
+  ],
+  "iron_rules": [
+    "桌面原始目录绝对只读",
+    "4个独立视频, 禁用check.mp4",
+    "缺失通道填中性0.0, 不填量化码0",
+    "Model A/B不混用",
+    "可解码性恢复≠画质提升",
+    "LPIPS=NA不伪造",
+    "每脚本先10秒烟雾测试再全量",
+    "单子任务超45分钟保存中间结果并切换"
+  ]
+}

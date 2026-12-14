@@ -1,0 +1,801 @@
+{
+  "device": "CPU",
+  "direction": "nested_dropout_finetune",
+  "max_steps": 30,
+  "max_seconds": 1200,
+  "k_list": [
+    0,
+    18,
+    36,
+    54,
+    72,
+    108,
+    144
+  ],
+  "loss": "L1+0.5*(1-SSIM)",
+  "train_videos": [
+    "reference",
+    "sample"
+  ],
+  "holdout": [
+    "Johnny",
+    "FourPeople"
+  ],
+  "baseline": {
+    "Johnny": {
+      "K0": {
+        "psnr": 19.1404,
+        "ssim": 0.5978
+      },
+      "K18": {
+        "psnr": 20.122,
+        "ssim": 0.60841
+      },
+      "K36": {
+        "psnr": 20.6708,
+        "ssim": 0.62
+      },
+      "K54": {
+        "psnr": 21.309,
+        "ssim": 0.64132
+      },
+      "K72": {
+        "psnr": 21.9582,
+        "ssim": 0.65997
+      },
+      "K108": {
+        "psnr": 23.292,
+        "ssim": 0.68354
+      },
+      "K144": {
+        "psnr": 24.4991,
+        "ssim": 0.71263
+      },
+      "A": {
+        "psnr": 19.1404,
+        "ssim": 0.5978
+      },
+      "B25": {
+        "psnr": 20.6708,
+        "ssim": 0.62
+      },
+      "B50": {
+        "psnr": 21.9582,
+        "ssim": 0.65997
+      },
+      "C": {
+        "psnr": 24.4991,
+        "ssim": 0.71263
+      },
+      "frame_monotonic": {
+        "psnr": 0,
+        "ssim": 0,
+        "comparisons": 24
+      },
+      "tier_names": {
+        "A": "K0",
+        "B25": "K36",
+        "B50": "K72",
+        "C": "K144"
+      }
+    },
+    "FourPeople": {
+      "K0": {
+        "psnr": 20.5743,
+        "ssim": 0.5806
+      },
+      "K18": {
+        "psnr": 21.1258,
+        "ssim": 0.56994
+      },
+      "K36": {
+        "psnr": 21.604,
+        "ssim": 0.59443
+      },
+      "K54": {
+        "psnr": 22.2128,
+        "ssim": 0.61043
+      },
+      "K72": {
+        "psnr": 22.6754,
+        "ssim": 0.62433
+      },
+      "K108": {
+        "psnr": 23.4652,
+        "ssim": 0.65007
+      },
+      "K144": {
+        "psnr": 24.4768,
+        "ssim": 0.67405
+      },
+      "A": {
+        "psnr": 20.5743,
+        "ssim": 0.5806
+      },
+      "B25": {
+        "psnr": 21.604,
+        "ssim": 0.59443
+      },
+      "B50": {
+        "psnr": 22.6754,
+        "ssim": 0.62433
+      },
+      "C": {
+        "psnr": 24.4768,
+        "ssim": 0.67405
+      },
+      "frame_monotonic": {
+        "psnr": 0,
+        "ssim": 4,
+        "comparisons": 24
+      },
+      "tier_names": {
+        "A": "K0",
+        "B25": "K36",
+        "B50": "K72",
+        "C": "K144"
+      }
+    }
+  },
+  "steps": [
+    {
+      "step": 1,
+      "k": 36,
+      "train": "reference_g0",
+      "loss": 0.295923,
+      "l1": 0.076404,
+      "ssim": 0.560962
+    },
+    {
+      "step": 2,
+      "k": 18,
+      "train": "sample_g2",
+      "loss": 0.32952,
+      "l1": 0.089671,
+      "ssim": 0.520303
+    },
+    {
+      "step": 3,
+      "k": 144,
+      "train": "sample_g2",
+      "loss": 0.23922,
+      "l1": 0.049812,
+      "ssim": 0.621183
+    },
+    {
+      "step": 4,
+      "k": 144,
+      "train": "sample_g2",
+      "loss": 0.238261,
+      "l1": 0.049331,
+      "ssim": 0.62214
+    },
+    {
+      "step": 5,
+      "k": 0,
+      "train": "reference_g1",
+      "loss": 0.275725,
+      "l1": 0.078283,
+      "ssim": 0.605116,
+      "holdout": {
+        "Johnny": {
+          "A": {
+            "psnr": 19.2507,
+            "ssim": 0.61221
+          },
+          "B25": {
+            "psnr": 20.6533,
+            "ssim": 0.6229
+          },
+          "B50": {
+            "psnr": 21.9218,
+            "ssim": 0.6607
+          },
+          "C": {
+            "psnr": 24.4172,
+            "ssim": 0.70927
+          }
+        },
+        "FourPeople": {
+          "A": {
+            "psnr": 20.5742,
+            "ssim": 0.59308
+          },
+          "B25": {
+            "psnr": 21.5918,
+            "ssim": 0.59426
+          },
+          "B50": {
+            "psnr": 22.6227,
+            "ssim": 0.62449
+          },
+          "C": {
+            "psnr": 24.4397,
+            "ssim": 0.6683
+          }
+        }
+      },
+      "monotonic_violations": {
+        "Johnny": {
+          "psnr": 0,
+          "ssim": 0,
+          "comparisons": 24
+        },
+        "FourPeople": {
+          "psnr": 0,
+          "ssim": 4,
+          "comparisons": 24
+        }
+      }
+    },
+    {
+      "step": 6,
+      "k": 54,
+      "train": "reference_g0",
+      "loss": 0.280954,
+      "l1": 0.073382,
+      "ssim": 0.584855
+    },
+    {
+      "step": 7,
+      "k": 0,
+      "train": "reference_g1",
+      "loss": 0.274095,
+      "l1": 0.078338,
+      "ssim": 0.608485
+    },
+    {
+      "step": 8,
+      "k": 0,
+      "train": "sample_g2",
+      "loss": 0.341219,
+      "l1": 0.097607,
+      "ssim": 0.512775
+    },
+    {
+      "step": 9,
+      "k": 144,
+      "train": "reference_g2",
+      "loss": 0.251948,
+      "l1": 0.062836,
+      "ssim": 0.621776
+    },
+    {
+      "step": 10,
+      "k": 144,
+      "train": "reference_g0",
+      "loss": 0.251425,
+      "l1": 0.062862,
+      "ssim": 0.622874,
+      "holdout": {
+        "Johnny": {
+          "A": {
+            "psnr": 19.2865,
+            "ssim": 0.61423
+          },
+          "B25": {
+            "psnr": 20.7106,
+            "ssim": 0.62455
+          },
+          "B50": {
+            "psnr": 21.9616,
+            "ssim": 0.66186
+          },
+          "C": {
+            "psnr": 24.4314,
+            "ssim": 0.7099
+          }
+        },
+        "FourPeople": {
+          "A": {
+            "psnr": 20.6275,
+            "ssim": 0.59665
+          },
+          "B25": {
+            "psnr": 21.6357,
+            "ssim": 0.59716
+          },
+          "B50": {
+            "psnr": 22.6792,
+            "ssim": 0.62659
+          },
+          "C": {
+            "psnr": 24.4355,
+            "ssim": 0.66877
+          }
+        }
+      },
+      "monotonic_violations": {
+        "Johnny": {
+          "psnr": 0,
+          "ssim": 0,
+          "comparisons": 24
+        },
+        "FourPeople": {
+          "psnr": 0,
+          "ssim": 4,
+          "comparisons": 24
+        }
+      }
+    },
+    {
+      "step": 11,
+      "k": 0,
+      "train": "sample_g0",
+      "loss": 0.336933,
+      "l1": 0.092798,
+      "ssim": 0.511731
+    },
+    {
+      "step": 12,
+      "k": 72,
+      "train": "sample_g1",
+      "loss": 0.267367,
+      "l1": 0.062137,
+      "ssim": 0.589541
+    },
+    {
+      "step": 13,
+      "k": 36,
+      "train": "reference_g1",
+      "loss": 0.287352,
+      "l1": 0.075909,
+      "ssim": 0.577114
+    },
+    {
+      "step": 14,
+      "k": 144,
+      "train": "sample_g0",
+      "loss": 0.247378,
+      "l1": 0.055532,
+      "ssim": 0.616309
+    },
+    {
+      "step": 15,
+      "k": 36,
+      "train": "reference_g1",
+      "loss": 0.285605,
+      "l1": 0.075337,
+      "ssim": 0.579465,
+      "holdout": {
+        "Johnny": {
+          "A": {
+            "psnr": 19.3469,
+            "ssim": 0.61279
+          },
+          "B25": {
+            "psnr": 20.7764,
+            "ssim": 0.62698
+          },
+          "B50": {
+            "psnr": 22.0087,
+            "ssim": 0.66378
+          },
+          "C": {
+            "psnr": 24.423,
+            "ssim": 0.71255
+          }
+        },
+        "FourPeople": {
+          "A": {
+            "psnr": 20.6459,
+            "ssim": 0.5971
+          },
+          "B25": {
+            "psnr": 21.6476,
+            "ssim": 0.60214
+          },
+          "B50": {
+            "psnr": 22.6967,
+            "ssim": 0.62945
+          },
+          "C": {
+            "psnr": 24.3861,
+            "ssim": 0.67261
+          }
+        }
+      },
+      "monotonic_violations": {
+        "Johnny": {
+          "psnr": 0,
+          "ssim": 0,
+          "comparisons": 24
+        },
+        "FourPeople": {
+          "psnr": 0,
+          "ssim": 4,
+          "comparisons": 24
+        }
+      }
+    },
+    {
+      "step": 16,
+      "k": 108,
+      "train": "sample_g2",
+      "loss": 0.255105,
+      "l1": 0.058657,
+      "ssim": 0.607104
+    },
+    {
+      "step": 17,
+      "k": 108,
+      "train": "reference_g2",
+      "loss": 0.260338,
+      "l1": 0.06706,
+      "ssim": 0.613445
+    },
+    {
+      "step": 18,
+      "k": 72,
+      "train": "sample_g2",
+      "loss": 0.276817,
+      "l1": 0.064967,
+      "ssim": 0.576301
+    },
+    {
+      "step": 19,
+      "k": 54,
+      "train": "reference_g2",
+      "loss": 0.275743,
+      "l1": 0.072536,
+      "ssim": 0.593587
+    },
+    {
+      "step": 20,
+      "k": 108,
+      "train": "reference_g0",
+      "loss": 0.262098,
+      "l1": 0.067673,
+      "ssim": 0.61115,
+      "holdout": {
+        "Johnny": {
+          "A": {
+            "psnr": 19.264,
+            "ssim": 0.61261
+          },
+          "B25": {
+            "psnr": 20.8114,
+            "ssim": 0.62814
+          },
+          "B50": {
+            "psnr": 21.9914,
+            "ssim": 0.66423
+          },
+          "C": {
+            "psnr": 24.3671,
+            "ssim": 0.71228
+          }
+        },
+        "FourPeople": {
+          "A": {
+            "psnr": 20.5544,
+            "ssim": 0.5985
+          },
+          "B25": {
+            "psnr": 21.5434,
+            "ssim": 0.60521
+          },
+          "B50": {
+            "psnr": 22.6063,
+            "ssim": 0.6311
+          },
+          "C": {
+            "psnr": 24.1533,
+            "ssim": 0.67258
+          }
+        }
+      },
+      "monotonic_violations": {
+        "Johnny": {
+          "psnr": 0,
+          "ssim": 0,
+          "comparisons": 24
+        },
+        "FourPeople": {
+          "psnr": 0,
+          "ssim": 4,
+          "comparisons": 24
+        }
+      }
+    },
+    {
+      "step": 21,
+      "k": 18,
+      "train": "reference_g1",
+      "loss": 0.294195,
+      "l1": 0.076854,
+      "ssim": 0.565318
+    },
+    {
+      "step": 22,
+      "k": 36,
+      "train": "reference_g1",
+      "loss": 0.280307,
+      "l1": 0.07378,
+      "ssim": 0.586946
+    },
+    {
+      "step": 23,
+      "k": 0,
+      "train": "sample_g1",
+      "loss": 0.325039,
+      "l1": 0.089606,
+      "ssim": 0.529132
+    },
+    {
+      "step": 24,
+      "k": 18,
+      "train": "sample_g1",
+      "loss": 0.30556,
+      "l1": 0.077271,
+      "ssim": 0.54342
+    },
+    {
+      "step": 25,
+      "k": 54,
+      "train": "sample_g1",
+      "loss": 0.280091,
+      "l1": 0.066917,
+      "ssim": 0.573652,
+      "holdout": {
+        "Johnny": {
+          "A": {
+            "psnr": 19.2434,
+            "ssim": 0.61709
+          },
+          "B25": {
+            "psnr": 20.7893,
+            "ssim": 0.62929
+          },
+          "B50": {
+            "psnr": 21.9433,
+            "ssim": 0.66483
+          },
+          "C": {
+            "psnr": 24.3198,
+            "ssim": 0.71107
+          }
+        },
+        "FourPeople": {
+          "A": {
+            "psnr": 20.5174,
+            "ssim": 0.60192
+          },
+          "B25": {
+            "psnr": 21.503,
+            "ssim": 0.60585
+          },
+          "B50": {
+            "psnr": 22.5666,
+            "ssim": 0.63211
+          },
+          "C": {
+            "psnr": 24.0881,
+            "ssim": 0.67044
+          }
+        }
+      },
+      "monotonic_violations": {
+        "Johnny": {
+          "psnr": 0,
+          "ssim": 0,
+          "comparisons": 24
+        },
+        "FourPeople": {
+          "psnr": 0,
+          "ssim": 4,
+          "comparisons": 24
+        }
+      }
+    },
+    {
+      "step": 26,
+      "k": 108,
+      "train": "sample_g2",
+      "loss": 0.25376,
+      "l1": 0.057399,
+      "ssim": 0.607277
+    },
+    {
+      "step": 27,
+      "k": 72,
+      "train": "reference_g1",
+      "loss": 0.26506,
+      "l1": 0.069529,
+      "ssim": 0.60894
+    },
+    {
+      "step": 28,
+      "k": 36,
+      "train": "reference_g1",
+      "loss": 0.278344,
+      "l1": 0.073402,
+      "ssim": 0.590115
+    },
+    {
+      "step": 29,
+      "k": 144,
+      "train": "sample_g2",
+      "loss": 0.237845,
+      "l1": 0.050982,
+      "ssim": 0.626273
+    },
+    {
+      "step": 30,
+      "k": 108,
+      "train": "sample_g2",
+      "loss": 0.253988,
+      "l1": 0.057935,
+      "ssim": 0.607895,
+      "holdout": {
+        "Johnny": {
+          "A": {
+            "psnr": 19.2612,
+            "ssim": 0.61801
+          },
+          "B25": {
+            "psnr": 20.778,
+            "ssim": 0.63086
+          },
+          "B50": {
+            "psnr": 21.9233,
+            "ssim": 0.66581
+          },
+          "C": {
+            "psnr": 24.3206,
+            "ssim": 0.71139
+          }
+        },
+        "FourPeople": {
+          "A": {
+            "psnr": 20.5036,
+            "ssim": 0.60278
+          },
+          "B25": {
+            "psnr": 21.494,
+            "ssim": 0.6076
+          },
+          "B50": {
+            "psnr": 22.557,
+            "ssim": 0.63331
+          },
+          "C": {
+            "psnr": 24.0753,
+            "ssim": 0.67069
+          }
+        }
+      },
+      "monotonic_violations": {
+        "Johnny": {
+          "psnr": 0,
+          "ssim": 0,
+          "comparisons": 24
+        },
+        "FourPeople": {
+          "psnr": 0,
+          "ssim": 4,
+          "comparisons": 24
+        }
+      }
+    }
+  ],
+  "every": 5,
+  "elapsed_s": 172.8,
+  "final": {
+    "Johnny": {
+      "K0": {
+        "psnr": 19.2612,
+        "ssim": 0.61801
+      },
+      "K18": {
+        "psnr": 20.2532,
+        "ssim": 0.62044
+      },
+      "K36": {
+        "psnr": 20.778,
+        "ssim": 0.63086
+      },
+      "K54": {
+        "psnr": 21.3479,
+        "ssim": 0.65043
+      },
+      "K72": {
+        "psnr": 21.9233,
+        "ssim": 0.66581
+      },
+      "K108": {
+        "psnr": 23.1741,
+        "ssim": 0.68674
+      },
+      "K144": {
+        "psnr": 24.3206,
+        "ssim": 0.71139
+      },
+      "A": {
+        "psnr": 19.2612,
+        "ssim": 0.61801
+      },
+      "B25": {
+        "psnr": 20.778,
+        "ssim": 0.63086
+      },
+      "B50": {
+        "psnr": 21.9233,
+        "ssim": 0.66581
+      },
+      "C": {
+        "psnr": 24.3206,
+        "ssim": 0.71139
+      },
+      "frame_monotonic": {
+        "psnr": 0,
+        "ssim": 0,
+        "comparisons": 24
+      },
+      "tier_names": {
+        "A": "K0",
+        "B25": "K36",
+        "B50": "K72",
+        "C": "K144"
+      }
+    },
+    "FourPeople": {
+      "K0": {
+        "psnr": 20.5036,
+        "ssim": 0.60278
+      },
+      "K18": {
+        "psnr": 20.9833,
+        "ssim": 0.5876
+      },
+      "K36": {
+        "psnr": 21.494,
+        "ssim": 0.6076
+      },
+      "K54": {
+        "psnr": 22.0807,
+        "ssim": 0.62289
+      },
+      "K72": {
+        "psnr": 22.557,
+        "ssim": 0.63331
+      },
+      "K108": {
+        "psnr": 23.1725,
+        "ssim": 0.65183
+      },
+      "K144": {
+        "psnr": 24.0753,
+        "ssim": 0.67069
+      },
+      "A": {
+        "psnr": 20.5036,
+        "ssim": 0.60278
+      },
+      "B25": {
+        "psnr": 21.494,
+        "ssim": 0.6076
+      },
+      "B50": {
+        "psnr": 22.557,
+        "ssim": 0.63331
+      },
+      "C": {
+        "psnr": 24.0753,
+        "ssim": 0.67069
+      },
+      "frame_monotonic": {
+        "psnr": 0,
+        "ssim": 4,
+        "comparisons": 24
+      },
+      "tier_names": {
+        "A": "K0",
+        "B25": "K36",
+        "B50": "K72",
+        "C": "K144"
+      }
+    }
+  },
+  "weights": "tune1_nested_dropout.pt"
+}

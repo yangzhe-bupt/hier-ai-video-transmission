@@ -1,0 +1,3492 @@
+{
+  "evidence_kind": "phase2_equal_wire_four_arm",
+  "status": "OFFLINE_SIMULATED_NETWORK_not_real_udp",
+  "bits": 3,
+  "gops": 3,
+  "fps": 24,
+  "arms": [
+    "fixed_full",
+    "layered_nofec",
+    "bl_fec",
+    "adaptive_joint"
+  ],
+  "arm_definitions": {
+    "fixed_full": "预算内最大档 individual, 无FEC (equal-budget fixed-full)",
+    "layered_nofec": "按预算选最大k档, 无FEC",
+    "bl_fec": "common+2:1 XOR parity保护, 余量补individual",
+    "adaptive_joint": "同BL+FEC但预算提前收紧15%, deadline临近放弃增强"
+  },
+  "event_columns": [
+    "app_drop",
+    "not_observed",
+    "ctrl_unsent",
+    "physical_loss"
+  ],
+  "equal_wire_note": "每GOP四臂共用统一预算; FEC parity字节由减少individual补偿; pad为不改画质的零填充",
+  "redundancy": "BL+FEC uses 2-data-block XOR parity over common layer; single-block loss recovered iff parity received",
+  "limits": [
+    "simulated packet loss, not real UDP",
+    "FEC recovery = decodability restoration, NOT quality improvement",
+    "LPIPS=NA",
+    "seed only for network traces; four arms share identical trace seed"
+  ],
+  "results": [
+    {
+      "video": "reference",
+      "trace": "ge_pi5_b2",
+      "trace_desc": "Gilbert-Elliott loss pi=0.05 burst=2",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 20.2961,
+          "ssim_mean": 0.57422,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "reference",
+      "trace": "ge_pi5_b4",
+      "trace_desc": "Gilbert-Elliott loss pi=0.05 burst=4",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 4,
+          "total_frames": 12,
+          "decodable_rate": 0.3333,
+          "psnr_mean": 21.2565,
+          "ssim_mean": 0.62489,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 4,
+          "total_frames": 12,
+          "decodable_rate": 0.3333,
+          "psnr_mean": 21.2565,
+          "ssim_mean": 0.62489,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 21.2805,
+          "ssim_mean": 0.62575,
+          "tier_switches": 0,
+          "recovered_gops": 1,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 20.2981,
+          "ssim_mean": 0.57253,
+          "tier_switches": 0,
+          "recovered_gops": 1,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "reference",
+      "trace": "ge_pi5_b8",
+      "trace_desc": "Gilbert-Elliott loss pi=0.05 burst=8",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 21.2805,
+          "ssim_mean": 0.62575,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 21.2805,
+          "ssim_mean": 0.62575,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 21.2805,
+          "ssim_mean": 0.62575,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 20.2981,
+          "ssim_mean": 0.57253,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "reference",
+      "trace": "ge_pi10_b2",
+      "trace_desc": "Gilbert-Elliott loss pi=0.1 burst=2",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 21.2805,
+          "ssim_mean": 0.62575,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 1
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 21.2805,
+          "ssim_mean": 0.62575,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 1
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "tier_switches": 0,
+          "recovered_gops": 1,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 1
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 20.2961,
+          "ssim_mean": 0.57422,
+          "tier_switches": 0,
+          "recovered_gops": 1,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 1
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "reference",
+      "trace": "ge_pi10_b4",
+      "trace_desc": "Gilbert-Elliott loss pi=0.1 burst=4",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 20.2961,
+          "ssim_mean": 0.57422,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "reference",
+      "trace": "ge_pi10_b8",
+      "trace_desc": "Gilbert-Elliott loss pi=0.1 burst=8",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 20.2961,
+          "ssim_mean": 0.57422,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "reference",
+      "trace": "ge_pi20_b2",
+      "trace_desc": "Gilbert-Elliott loss pi=0.2 burst=2",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 21.2859,
+          "ssim_mean": 0.62636,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 21.2859,
+          "ssim_mean": 0.62636,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 21.2859,
+          "ssim_mean": 0.62636,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 20.3298,
+          "ssim_mean": 0.57723,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "reference",
+      "trace": "ge_pi20_b4",
+      "trace_desc": "Gilbert-Elliott loss pi=0.2 burst=4",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 20.2961,
+          "ssim_mean": 0.57422,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "reference",
+      "trace": "ge_pi20_b8",
+      "trace_desc": "Gilbert-Elliott loss pi=0.2 burst=8",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 21.2619,
+          "ssim_mean": 0.6255,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 21.2619,
+          "ssim_mean": 0.6255,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 21.2619,
+          "ssim_mean": 0.6255,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 20.2605,
+          "ssim_mean": 0.57289,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "reference",
+      "trace": "bw_step_600_300_150_600",
+      "trace_desc": "600->300->150->600 kbps steps",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 37500,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 37500,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 37500,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 37500,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 20.2961,
+          "ssim_mean": 0.57422,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "reference",
+      "trace": "bw_step_1200_400_250_1200",
+      "trace_desc": "1.2->0.4->0.25->1.2 Mbps steps",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 20.2961,
+          "ssim_mean": 0.57422,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "reference",
+      "trace": "bw_saw_250_1200",
+      "trace_desc": "0.25<->1.2 Mbps sawtooth",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 21.2761,
+          "ssim_mean": 0.62587,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 20.2961,
+          "ssim_mean": 0.57422,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "sample",
+      "trace": "ge_pi5_b2",
+      "trace_desc": "Gilbert-Elliott loss pi=0.05 burst=2",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1401,
+          "ssim_mean": 0.62166,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1401,
+          "ssim_mean": 0.62166,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1401,
+          "ssim_mean": 0.62166,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 20.2944,
+          "ssim_mean": 0.57525,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "sample",
+      "trace": "ge_pi5_b4",
+      "trace_desc": "Gilbert-Elliott loss pi=0.05 burst=4",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 4,
+          "total_frames": 12,
+          "decodable_rate": 0.3333,
+          "psnr_mean": 21.73,
+          "ssim_mean": 0.6121,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 4,
+          "total_frames": 12,
+          "decodable_rate": 0.3333,
+          "psnr_mean": 21.73,
+          "ssim_mean": 0.6121,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 22.0631,
+          "ssim_mean": 0.62113,
+          "tier_switches": 0,
+          "recovered_gops": 1,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 20.3059,
+          "ssim_mean": 0.57506,
+          "tier_switches": 0,
+          "recovered_gops": 1,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "sample",
+      "trace": "ge_pi5_b8",
+      "trace_desc": "Gilbert-Elliott loss pi=0.05 burst=8",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 22.0631,
+          "ssim_mean": 0.62113,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 22.0631,
+          "ssim_mean": 0.62113,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 22.0631,
+          "ssim_mean": 0.62113,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 20.3059,
+          "ssim_mean": 0.57506,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "sample",
+      "trace": "ge_pi10_b2",
+      "trace_desc": "Gilbert-Elliott loss pi=0.1 burst=2",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 22.0631,
+          "ssim_mean": 0.62113,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 1
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 22.0631,
+          "ssim_mean": 0.62113,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 1
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1401,
+          "ssim_mean": 0.62166,
+          "tier_switches": 0,
+          "recovered_gops": 1,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 1
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 20.2944,
+          "ssim_mean": 0.57525,
+          "tier_switches": 0,
+          "recovered_gops": 1,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 1
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "sample",
+      "trace": "ge_pi10_b4",
+      "trace_desc": "Gilbert-Elliott loss pi=0.1 burst=4",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1401,
+          "ssim_mean": 0.62166,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1401,
+          "ssim_mean": 0.62166,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1401,
+          "ssim_mean": 0.62166,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 20.2944,
+          "ssim_mean": 0.57525,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "sample",
+      "trace": "ge_pi10_b8",
+      "trace_desc": "Gilbert-Elliott loss pi=0.1 burst=8",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1401,
+          "ssim_mean": 0.62166,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1401,
+          "ssim_mean": 0.62166,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1401,
+          "ssim_mean": 0.62166,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 20.2944,
+          "ssim_mean": 0.57525,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "sample",
+      "trace": "ge_pi20_b2",
+      "trace_desc": "Gilbert-Elliott loss pi=0.2 burst=2",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 22.3451,
+          "ssim_mean": 0.62644,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 22.3451,
+          "ssim_mean": 0.62644,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 22.3451,
+          "ssim_mean": 0.62644,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 20.4375,
+          "ssim_mean": 0.57961,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "sample",
+      "trace": "ge_pi20_b4",
+      "trace_desc": "Gilbert-Elliott loss pi=0.2 burst=4",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1401,
+          "ssim_mean": 0.62166,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1401,
+          "ssim_mean": 0.62166,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1401,
+          "ssim_mean": 0.62166,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 20.2944,
+          "ssim_mean": 0.57525,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "sample",
+      "trace": "ge_pi20_b8",
+      "trace_desc": "Gilbert-Elliott loss pi=0.2 burst=8",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 22.012,
+          "ssim_mean": 0.61741,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 22.012,
+          "ssim_mean": 0.61741,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 22.012,
+          "ssim_mean": 0.61741,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 20.1397,
+          "ssim_mean": 0.57107,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "sample",
+      "trace": "bw_step_600_300_150_600",
+      "trace_desc": "600->300->150->600 kbps steps",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 37500,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1401,
+          "ssim_mean": 0.62166,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 37500,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1401,
+          "ssim_mean": 0.62166,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 37500,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1401,
+          "ssim_mean": 0.62166,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 37500,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 20.2944,
+          "ssim_mean": 0.57525,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "sample",
+      "trace": "bw_step_1200_400_250_1200",
+      "trace_desc": "1.2->0.4->0.25->1.2 Mbps steps",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1401,
+          "ssim_mean": 0.62166,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1401,
+          "ssim_mean": 0.62166,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1401,
+          "ssim_mean": 0.62166,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 20.2944,
+          "ssim_mean": 0.57525,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "sample",
+      "trace": "bw_saw_250_1200",
+      "trace_desc": "0.25<->1.2 Mbps sawtooth",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1401,
+          "ssim_mean": 0.62166,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1401,
+          "ssim_mean": 0.62166,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1401,
+          "ssim_mean": 0.62166,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 20.2944,
+          "ssim_mean": 0.57525,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "Johnny",
+      "trace": "ge_pi5_b2",
+      "trace_desc": "Gilbert-Elliott loss pi=0.05 burst=2",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4991,
+          "ssim_mean": 0.71263,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4991,
+          "ssim_mean": 0.71263,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4991,
+          "ssim_mean": 0.71263,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1824,
+          "ssim_mean": 0.6453,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "Johnny",
+      "trace": "ge_pi5_b4",
+      "trace_desc": "Gilbert-Elliott loss pi=0.05 burst=4",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 4,
+          "total_frames": 12,
+          "decodable_rate": 0.3333,
+          "psnr_mean": 24.5466,
+          "ssim_mean": 0.71543,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 4,
+          "total_frames": 12,
+          "decodable_rate": 0.3333,
+          "psnr_mean": 24.5466,
+          "ssim_mean": 0.71543,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.5367,
+          "ssim_mean": 0.71434,
+          "tier_switches": 0,
+          "recovered_gops": 1,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 22.2226,
+          "ssim_mean": 0.64861,
+          "tier_switches": 0,
+          "recovered_gops": 1,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "Johnny",
+      "trace": "ge_pi5_b8",
+      "trace_desc": "Gilbert-Elliott loss pi=0.05 burst=8",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.5367,
+          "ssim_mean": 0.71434,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.5367,
+          "ssim_mean": 0.71434,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.5367,
+          "ssim_mean": 0.71434,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 22.2226,
+          "ssim_mean": 0.64861,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "Johnny",
+      "trace": "ge_pi10_b2",
+      "trace_desc": "Gilbert-Elliott loss pi=0.1 burst=2",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.5367,
+          "ssim_mean": 0.71434,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 1
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.5367,
+          "ssim_mean": 0.71434,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 1
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4991,
+          "ssim_mean": 0.71263,
+          "tier_switches": 0,
+          "recovered_gops": 1,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 1
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1824,
+          "ssim_mean": 0.6453,
+          "tier_switches": 0,
+          "recovered_gops": 1,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 1
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "Johnny",
+      "trace": "ge_pi10_b4",
+      "trace_desc": "Gilbert-Elliott loss pi=0.1 burst=4",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4991,
+          "ssim_mean": 0.71263,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4991,
+          "ssim_mean": 0.71263,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4991,
+          "ssim_mean": 0.71263,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1824,
+          "ssim_mean": 0.6453,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "Johnny",
+      "trace": "ge_pi10_b8",
+      "trace_desc": "Gilbert-Elliott loss pi=0.1 burst=8",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4991,
+          "ssim_mean": 0.71263,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4991,
+          "ssim_mean": 0.71263,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4991,
+          "ssim_mean": 0.71263,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1824,
+          "ssim_mean": 0.6453,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "Johnny",
+      "trace": "ge_pi20_b2",
+      "trace_desc": "Gilbert-Elliott loss pi=0.2 burst=2",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.4753,
+          "ssim_mean": 0.71122,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.4753,
+          "ssim_mean": 0.71122,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.4753,
+          "ssim_mean": 0.71122,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 22.1492,
+          "ssim_mean": 0.64197,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "Johnny",
+      "trace": "ge_pi20_b4",
+      "trace_desc": "Gilbert-Elliott loss pi=0.2 burst=4",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4991,
+          "ssim_mean": 0.71263,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4991,
+          "ssim_mean": 0.71263,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4991,
+          "ssim_mean": 0.71263,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1824,
+          "ssim_mean": 0.6453,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "Johnny",
+      "trace": "ge_pi20_b8",
+      "trace_desc": "Gilbert-Elliott loss pi=0.2 burst=8",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.4852,
+          "ssim_mean": 0.71232,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.4852,
+          "ssim_mean": 0.71232,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.4852,
+          "ssim_mean": 0.71232,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 22.1755,
+          "ssim_mean": 0.6453,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "Johnny",
+      "trace": "bw_step_600_300_150_600",
+      "trace_desc": "600->300->150->600 kbps steps",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 37500,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4991,
+          "ssim_mean": 0.71263,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 37500,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4991,
+          "ssim_mean": 0.71263,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 37500,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4991,
+          "ssim_mean": 0.71263,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 37500,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1824,
+          "ssim_mean": 0.6453,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "Johnny",
+      "trace": "bw_step_1200_400_250_1200",
+      "trace_desc": "1.2->0.4->0.25->1.2 Mbps steps",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4991,
+          "ssim_mean": 0.71263,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4991,
+          "ssim_mean": 0.71263,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4991,
+          "ssim_mean": 0.71263,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1824,
+          "ssim_mean": 0.6453,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "Johnny",
+      "trace": "bw_saw_250_1200",
+      "trace_desc": "0.25<->1.2 Mbps sawtooth",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4991,
+          "ssim_mean": 0.71263,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4991,
+          "ssim_mean": 0.71263,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4991,
+          "ssim_mean": 0.71263,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.1824,
+          "ssim_mean": 0.6453,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "FourPeople",
+      "trace": "ge_pi5_b2",
+      "trace_desc": "Gilbert-Elliott loss pi=0.05 burst=2",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.6456,
+          "ssim_mean": 0.62638,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "FourPeople",
+      "trace": "ge_pi5_b4",
+      "trace_desc": "Gilbert-Elliott loss pi=0.05 burst=4",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 4,
+          "total_frames": 12,
+          "decodable_rate": 0.3333,
+          "psnr_mean": 24.4689,
+          "ssim_mean": 0.6727,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 4,
+          "total_frames": 12,
+          "decodable_rate": 0.3333,
+          "psnr_mean": 24.4689,
+          "ssim_mean": 0.6727,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.4752,
+          "ssim_mean": 0.67344,
+          "tier_switches": 0,
+          "recovered_gops": 1,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 22.6372,
+          "ssim_mean": 0.62583,
+          "tier_switches": 0,
+          "recovered_gops": 1,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "FourPeople",
+      "trace": "ge_pi5_b8",
+      "trace_desc": "Gilbert-Elliott loss pi=0.05 burst=8",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.4752,
+          "ssim_mean": 0.67344,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.4752,
+          "ssim_mean": 0.67344,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.4752,
+          "ssim_mean": 0.67344,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 22.6372,
+          "ssim_mean": 0.62583,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "FourPeople",
+      "trace": "ge_pi10_b2",
+      "trace_desc": "Gilbert-Elliott loss pi=0.1 burst=2",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.4752,
+          "ssim_mean": 0.67344,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 1
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.4752,
+          "ssim_mean": 0.67344,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 1
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "tier_switches": 0,
+          "recovered_gops": 1,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 1
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.6456,
+          "ssim_mean": 0.62638,
+          "tier_switches": 0,
+          "recovered_gops": 1,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 1
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "FourPeople",
+      "trace": "ge_pi10_b4",
+      "trace_desc": "Gilbert-Elliott loss pi=0.1 burst=4",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.6456,
+          "ssim_mean": 0.62638,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "FourPeople",
+      "trace": "ge_pi10_b8",
+      "trace_desc": "Gilbert-Elliott loss pi=0.1 burst=8",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.6456,
+          "ssim_mean": 0.62638,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "FourPeople",
+      "trace": "ge_pi20_b2",
+      "trace_desc": "Gilbert-Elliott loss pi=0.2 burst=2",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.4808,
+          "ssim_mean": 0.67473,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.4808,
+          "ssim_mean": 0.67473,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.4808,
+          "ssim_mean": 0.67473,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 22.6583,
+          "ssim_mean": 0.62687,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "FourPeople",
+      "trace": "ge_pi20_b4",
+      "trace_desc": "Gilbert-Elliott loss pi=0.2 burst=4",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.6456,
+          "ssim_mean": 0.62638,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "FourPeople",
+      "trace": "ge_pi20_b8",
+      "trace_desc": "Gilbert-Elliott loss pi=0.2 burst=8",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.4745,
+          "ssim_mean": 0.67399,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.4745,
+          "ssim_mean": 0.67399,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 24.4745,
+          "ssim_mean": 0.67399,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 30000,
+          "decodable_frames": 8,
+          "total_frames": 12,
+          "decodable_rate": 0.6667,
+          "psnr_mean": 22.6413,
+          "ssim_mean": 0.62646,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 2
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "FourPeople",
+      "trace": "bw_step_600_300_150_600",
+      "trace_desc": "600->300->150->600 kbps steps",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 37500,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 37500,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 37500,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 37500,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.6456,
+          "ssim_mean": 0.62638,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "FourPeople",
+      "trace": "bw_step_1200_400_250_1200",
+      "trace_desc": "1.2->0.4->0.25->1.2 Mbps steps",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.6456,
+          "ssim_mean": 0.62638,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    },
+    {
+      "video": "FourPeople",
+      "trace": "bw_saw_250_1200",
+      "trace_desc": "0.25<->1.2 Mbps sawtooth",
+      "arms": {
+        "fixed_full": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "layered_nofec": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "bl_fec": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 24.4768,
+          "ssim_mean": 0.67405,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        },
+        "adaptive_joint": {
+          "sent_bytes": 60000,
+          "decodable_frames": 12,
+          "total_frames": 12,
+          "decodable_rate": 1.0,
+          "psnr_mean": 22.6456,
+          "ssim_mean": 0.62638,
+          "tier_switches": 0,
+          "recovered_gops": 0,
+          "events": {
+            "app_drop": 0,
+            "not_observed": 0,
+            "ctrl_unsent": 0,
+            "physical_loss": 0
+          }
+        }
+      },
+      "equal_wire_spread": 0.0
+    }
+  ],
+  "elapsed_s": 303.7
+}

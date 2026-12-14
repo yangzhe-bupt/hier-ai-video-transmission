@@ -1,0 +1,1761 @@
+{
+  "agent": "r3-sub2-enc",
+  "task": "编码器ONNX无损导出 + 真实不重复长GOP复验 + 压缩口径统一",
+  "status": "ok",
+  "generated_at": "2026-12-12 01:43:17",
+  "environment": {
+    "python": "3.11.15 (归档 venv .venv-ping-lan)",
+    "torch": "2.15.0+cpu",
+    "cv2": "5.1.0",
+    "onnxruntime": "1.19.2",
+    "threads": 8
+  },
+  "redlines": {
+    "videos_4_independent": [
+      "reference",
+      "sample",
+      "Johnny",
+      "FourPeople"
+    ],
+    "check_mp4_forbidden": true,
+    "missing_channel_neutral_zero": true,
+    "model_A_3bit_only": true,
+    "lpips": "NA（环境无库，未伪造）",
+    "desktop_readonly": true
+  },
+  "encoder_export": {
+    "meta": {
+      "opset": 17,
+      "status": "ok",
+      "input_shape": [
+        1,
+        4,
+        3,
+        256,
+        256
+      ],
+      "output_common_shape": [
+        1,
+        1,
+        120,
+        8,
+        8
+      ],
+      "output_individual_shape": [
+        1,
+        4,
+        144,
+        4,
+        4
+      ],
+      "patch": {
+        "patched": true,
+        "cls": "RelativePositionBias",
+        "method": "F.embedding -> ONNX Gather"
+      },
+      "tracing_input": "real cache reference_g0 gop",
+      "dynamo": false,
+      "do_constant_folding": true,
+      "export_seconds": 10.87,
+      "onnx_bytes": 24017931
+    },
+    "precision": {
+      "summary": {
+        "all_pass": true,
+        "worst_common_max_abs_diff": 8.940696716308594e-07,
+        "worst_individual_max_abs_diff": 3.2186508178710938e-06,
+        "worst_psnr_dev_db": 2.037189581471921e-07,
+        "tol_psnr_db": 0.0001,
+        "tol_feature": 1e-05
+      },
+      "per_video": {
+        "reference": {
+          "n_gop_checked": 3,
+          "common_max_abs_diff": 8.940696716308594e-07,
+          "individual_max_abs_diff": 2.86102294921875e-06,
+          "psnr_pytorch_mean": 21.276091065710762,
+          "psnr_ort_mean": 21.276090999145765,
+          "psnr_dev_db": 2.037189581471921e-07,
+          "pass_feature": true,
+          "pass_psnr": true
+        },
+        "sample": {
+          "n_gop_checked": 3,
+          "common_max_abs_diff": 8.344650268554688e-07,
+          "individual_max_abs_diff": 3.2186508178710938e-06,
+          "psnr_pytorch_mean": 22.14005792348027,
+          "psnr_ort_mean": 22.140057867703817,
+          "psnr_dev_db": 1.7218463810309004e-07,
+          "pass_feature": true,
+          "pass_psnr": true
+        },
+        "Johnny": {
+          "n_gop_checked": 3,
+          "common_max_abs_diff": 6.556510925292969e-07,
+          "individual_max_abs_diff": 2.682209014892578e-06,
+          "psnr_pytorch_mean": 24.49908806732203,
+          "psnr_ort_mean": 24.499088090102166,
+          "psnr_dev_db": 7.283024672233296e-08,
+          "pass_feature": true,
+          "pass_psnr": true
+        },
+        "FourPeople": {
+          "n_gop_checked": 3,
+          "common_max_abs_diff": 6.854534149169922e-07,
+          "individual_max_abs_diff": 3.2186508178710938e-06,
+          "psnr_pytorch_mean": 24.476825362236962,
+          "psnr_ort_mean": 24.4768253856022,
+          "psnr_dev_db": 1.4141145854296155e-07,
+          "pass_feature": true,
+          "pass_psnr": true
+        }
+      }
+    },
+    "fast_encoder_api": {
+      "file": "fast_encoder.py",
+      "class_api": "FastEncoder(threads=8).encode(gop) -> (common_np, individual_np)",
+      "module": "encode(gop)",
+      "input_shape": [
+        1,
+        4,
+        3,
+        256,
+        256
+      ],
+      "output_common_shape": [
+        1,
+        1,
+        120,
+        8,
+        8
+      ],
+      "output_individual_shape": [
+        1,
+        4,
+        144,
+        4,
+        4
+      ]
+    },
+    "verdict": "达标：opset17 静态shape 导出成功；4 视频 ORT vs PyTorch 编码特征 max_abs_diff common<=9e-7/individual<=3.3e-6；接 decoder.onnx 重建 PSNR 偏差 <=2.1e-7 dB (<1e-4 dB 严格无损)。"
+  },
+  "longgop_verification": {
+    "smoke_test": {
+      "record": {
+        "mode": "smoke",
+        "max_gop_per_video": 2,
+        "total_gop": 8,
+        "total_real_frames": 32,
+        "all_nonrepeat": true,
+        "all_bit_exact": true,
+        "total_psnr_violations_strict": 0,
+        "total_ssim_violations_strict": 3,
+        "total_psnr_violations_phase1": 0,
+        "total_ssim_violations_phase1": 0,
+        "elapsed_s": 14.66
+      },
+      "note": "每视频前 2 GOP 烟雾测试，确认无异常后再跑全量。"
+    },
+    "full": {
+      "summary": {
+        "mode": "full",
+        "max_gop_per_video": 100000,
+        "total_gop": 129,
+        "total_real_frames": 511,
+        "all_nonrepeat": true,
+        "all_bit_exact": true,
+        "total_psnr_violations_strict": 0,
+        "total_ssim_violations_strict": 7,
+        "total_psnr_violations_phase1": 0,
+        "total_ssim_violations_phase1": 0,
+        "elapsed_s": 194.86
+      },
+      "per_video": {
+        "reference": {
+          "n_gop": 4,
+          "real_frames": 16,
+          "duplicate_adjacent_gop_pairs": 0,
+          "nonrepeat_declaration": "顺序读取真实帧，无循环拼接；相邻 GOP 首帧重复对数=0",
+          "monotonic": {
+            "psnr": {
+              "strict": {
+                "violations": 0,
+                "comparisons": 48,
+                "max_delta": 0.0,
+                "details": []
+              },
+              "phase1_mean_first": {
+                "violations": 0,
+                "comparisons": 12,
+                "max_delta": 0.0,
+                "details": []
+              }
+            },
+            "ssim": {
+              "strict": {
+                "violations": 7,
+                "comparisons": 48,
+                "max_delta": 0.002644181252,
+                "details": [
+                  {
+                    "tier_pair": "B25>B50",
+                    "delta": 0.000207185745
+                  },
+                  {
+                    "tier_pair": "B25>B50",
+                    "delta": 0.000693261623
+                  },
+                  {
+                    "tier_pair": "B25>B50",
+                    "delta": 0.000754833221
+                  },
+                  {
+                    "tier_pair": "B25>B50",
+                    "delta": 0.00122821331
+                  },
+                  {
+                    "tier_pair": "B25>B50",
+                    "delta": 0.001250565052
+                  },
+                  {
+                    "tier_pair": "B25>B50",
+                    "delta": 0.002644181252
+                  },
+                  {
+                    "tier_pair": "B25>B50",
+                    "delta": 0.000859558582
+                  }
+                ]
+              },
+              "phase1_mean_first": {
+                "violations": 0,
+                "comparisons": 12,
+                "max_delta": 0.0,
+                "details": []
+              }
+            }
+          },
+          "tier_means": {
+            "A": {
+              "psnr": 19.20894366223437,
+              "ssim": 0.5858864821493626
+            },
+            "B25": {
+              "psnr": 19.719433204790004,
+              "ssim": 0.6078016385436058
+            },
+            "B50": {
+              "psnr": 20.399107088439266,
+              "ssim": 0.6092876940965652
+            },
+            "C": {
+              "psnr": 21.279975738171736,
+              "ssim": 0.6259669438004494
+            }
+          },
+          "compression": {
+            "scheme": "TemporalDelta_U8_Zstd",
+            "bit_exact_all": true,
+            "raw_uncompressed": {
+              "total_bytes": 25416,
+              "mean_bytes": 6354.0,
+              "kbps": 304.99
+            },
+            "zlib6": {
+              "total_bytes": 21405,
+              "mean_bytes": 5351.25,
+              "kbps": 256.86
+            },
+            "td_zstd": {
+              "total_bytes": 18664,
+              "mean_bytes": 4666.0,
+              "kbps": 223.97
+            },
+            "header_included": true
+          },
+          "per_gop_byte_detail": [
+            {
+              "gop": 0,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5296,
+              "td_zstd": 4645,
+              "bit_exact": true
+            },
+            {
+              "gop": 1,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5362,
+              "td_zstd": 4706,
+              "bit_exact": true
+            },
+            {
+              "gop": 2,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5374,
+              "td_zstd": 4638,
+              "bit_exact": true
+            },
+            {
+              "gop": 3,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5373,
+              "td_zstd": 4675,
+              "bit_exact": true
+            }
+          ],
+          "elapsed_s": 5.89
+        },
+        "sample": {
+          "n_gop": 33,
+          "real_frames": 131,
+          "duplicate_adjacent_gop_pairs": 0,
+          "nonrepeat_declaration": "顺序读取真实帧，无循环拼接；相邻 GOP 首帧重复对数=0",
+          "monotonic": {
+            "psnr": {
+              "strict": {
+                "violations": 0,
+                "comparisons": 393,
+                "max_delta": 0.0,
+                "details": []
+              },
+              "phase1_mean_first": {
+                "violations": 0,
+                "comparisons": 12,
+                "max_delta": 0.0,
+                "details": []
+              }
+            },
+            "ssim": {
+              "strict": {
+                "violations": 0,
+                "comparisons": 393,
+                "max_delta": 0.0,
+                "details": []
+              },
+              "phase1_mean_first": {
+                "violations": 0,
+                "comparisons": 12,
+                "max_delta": 0.0,
+                "details": []
+              }
+            }
+          },
+          "tier_means": {
+            "A": {
+              "psnr": 17.7815217120822,
+              "ssim": 0.5513963267093397
+            },
+            "B25": {
+              "psnr": 19.37325785172009,
+              "ssim": 0.6000764756712295
+            },
+            "B50": {
+              "psnr": 21.031771944888817,
+              "ssim": 0.6357535792671087
+            },
+            "C": {
+              "psnr": 23.675804717069703,
+              "ssim": 0.6921170672387568
+            }
+          },
+          "compression": {
+            "scheme": "TemporalDelta_U8_Zstd",
+            "bit_exact_all": true,
+            "raw_uncompressed": {
+              "total_bytes": 209682,
+              "mean_bytes": 6354.0,
+              "kbps": 304.99
+            },
+            "zlib6": {
+              "total_bytes": 185158,
+              "mean_bytes": 5610.85,
+              "kbps": 269.32
+            },
+            "td_zstd": {
+              "total_bytes": 186013,
+              "mean_bytes": 5636.76,
+              "kbps": 270.56
+            },
+            "header_included": true
+          },
+          "per_gop_byte_detail": [
+            {
+              "gop": 0,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5651,
+              "td_zstd": 5580,
+              "bit_exact": true
+            },
+            {
+              "gop": 1,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5631,
+              "td_zstd": 5390,
+              "bit_exact": true
+            },
+            {
+              "gop": 2,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5619,
+              "td_zstd": 5784,
+              "bit_exact": true
+            },
+            {
+              "gop": 3,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5769,
+              "td_zstd": 5502,
+              "bit_exact": true
+            },
+            {
+              "gop": 4,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5769,
+              "td_zstd": 5702,
+              "bit_exact": true
+            },
+            {
+              "gop": 5,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5849,
+              "td_zstd": 5743,
+              "bit_exact": true
+            },
+            {
+              "gop": 6,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5710,
+              "td_zstd": 5707,
+              "bit_exact": true
+            },
+            {
+              "gop": 7,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5657,
+              "td_zstd": 5665,
+              "bit_exact": true
+            },
+            {
+              "gop": 8,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5709,
+              "td_zstd": 5537,
+              "bit_exact": true
+            },
+            {
+              "gop": 9,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5692,
+              "td_zstd": 5509,
+              "bit_exact": true
+            },
+            {
+              "gop": 10,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5596,
+              "td_zstd": 5508,
+              "bit_exact": true
+            },
+            {
+              "gop": 11,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5543,
+              "td_zstd": 5497,
+              "bit_exact": true
+            },
+            {
+              "gop": 12,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5482,
+              "td_zstd": 5732,
+              "bit_exact": true
+            },
+            {
+              "gop": 13,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5634,
+              "td_zstd": 5657,
+              "bit_exact": true
+            },
+            {
+              "gop": 14,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5543,
+              "td_zstd": 5665,
+              "bit_exact": true
+            },
+            {
+              "gop": 15,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5575,
+              "td_zstd": 5722,
+              "bit_exact": true
+            },
+            {
+              "gop": 16,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5631,
+              "td_zstd": 5611,
+              "bit_exact": true
+            },
+            {
+              "gop": 17,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5719,
+              "td_zstd": 5787,
+              "bit_exact": true
+            },
+            {
+              "gop": 18,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5779,
+              "td_zstd": 5766,
+              "bit_exact": true
+            },
+            {
+              "gop": 19,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5818,
+              "td_zstd": 5304,
+              "bit_exact": true
+            },
+            {
+              "gop": 20,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5667,
+              "td_zstd": 5739,
+              "bit_exact": true
+            },
+            {
+              "gop": 21,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5350,
+              "td_zstd": 5685,
+              "bit_exact": true
+            },
+            {
+              "gop": 22,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5567,
+              "td_zstd": 5858,
+              "bit_exact": true
+            },
+            {
+              "gop": 23,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5694,
+              "td_zstd": 5852,
+              "bit_exact": true
+            },
+            {
+              "gop": 24,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5724,
+              "td_zstd": 5824,
+              "bit_exact": true
+            },
+            {
+              "gop": 25,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5727,
+              "td_zstd": 5682,
+              "bit_exact": true
+            },
+            {
+              "gop": 26,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5769,
+              "td_zstd": 5571,
+              "bit_exact": true
+            },
+            {
+              "gop": 27,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5620,
+              "td_zstd": 5826,
+              "bit_exact": true
+            },
+            {
+              "gop": 28,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5671,
+              "td_zstd": 5785,
+              "bit_exact": true
+            },
+            {
+              "gop": 29,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5704,
+              "td_zstd": 5671,
+              "bit_exact": true
+            },
+            {
+              "gop": 30,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5393,
+              "td_zstd": 5728,
+              "bit_exact": true
+            },
+            {
+              "gop": 31,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5288,
+              "td_zstd": 5596,
+              "bit_exact": true
+            },
+            {
+              "gop": 32,
+              "actual": 3,
+              "raw": 6354,
+              "zlib6": 4608,
+              "td_zstd": 4828,
+              "bit_exact": true
+            }
+          ],
+          "elapsed_s": 47.82
+        },
+        "Johnny": {
+          "n_gop": 16,
+          "real_frames": 61,
+          "duplicate_adjacent_gop_pairs": 0,
+          "nonrepeat_declaration": "顺序读取真实帧，无循环拼接；相邻 GOP 首帧重复对数=0",
+          "monotonic": {
+            "psnr": {
+              "strict": {
+                "violations": 0,
+                "comparisons": 183,
+                "max_delta": 0.0,
+                "details": []
+              },
+              "phase1_mean_first": {
+                "violations": 0,
+                "comparisons": 12,
+                "max_delta": 0.0,
+                "details": []
+              }
+            },
+            "ssim": {
+              "strict": {
+                "violations": 0,
+                "comparisons": 183,
+                "max_delta": 0.0,
+                "details": []
+              },
+              "phase1_mean_first": {
+                "violations": 0,
+                "comparisons": 12,
+                "max_delta": 0.0,
+                "details": []
+              }
+            }
+          },
+          "tier_means": {
+            "A": {
+              "psnr": 19.19668145321015,
+              "ssim": 0.6062366532497718
+            },
+            "B25": {
+              "psnr": 20.213760459378822,
+              "ssim": 0.6423460606668816
+            },
+            "B50": {
+              "psnr": 22.26895931025885,
+              "ssim": 0.6688951244119739
+            },
+            "C": {
+              "psnr": 24.421967655019564,
+              "ssim": 0.7137410679801566
+            }
+          },
+          "compression": {
+            "scheme": "TemporalDelta_U8_Zstd",
+            "bit_exact_all": true,
+            "raw_uncompressed": {
+              "total_bytes": 101664,
+              "mean_bytes": 6354.0,
+              "kbps": 304.99
+            },
+            "zlib6": {
+              "total_bytes": 79155,
+              "mean_bytes": 4947.19,
+              "kbps": 237.47
+            },
+            "td_zstd": {
+              "total_bytes": 71050,
+              "mean_bytes": 4440.62,
+              "kbps": 213.15
+            },
+            "header_included": true
+          },
+          "per_gop_byte_detail": [
+            {
+              "gop": 0,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4609,
+              "td_zstd": 4183,
+              "bit_exact": true
+            },
+            {
+              "gop": 1,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5146,
+              "td_zstd": 4539,
+              "bit_exact": true
+            },
+            {
+              "gop": 2,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5234,
+              "td_zstd": 4606,
+              "bit_exact": true
+            },
+            {
+              "gop": 3,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5259,
+              "td_zstd": 4621,
+              "bit_exact": true
+            },
+            {
+              "gop": 4,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5228,
+              "td_zstd": 4620,
+              "bit_exact": true
+            },
+            {
+              "gop": 5,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4894,
+              "td_zstd": 4427,
+              "bit_exact": true
+            },
+            {
+              "gop": 6,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4570,
+              "td_zstd": 4257,
+              "bit_exact": true
+            },
+            {
+              "gop": 7,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4389,
+              "td_zstd": 4162,
+              "bit_exact": true
+            },
+            {
+              "gop": 8,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4377,
+              "td_zstd": 4172,
+              "bit_exact": true
+            },
+            {
+              "gop": 9,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4900,
+              "td_zstd": 4390,
+              "bit_exact": true
+            },
+            {
+              "gop": 10,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5100,
+              "td_zstd": 4510,
+              "bit_exact": true
+            },
+            {
+              "gop": 11,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5285,
+              "td_zstd": 4649,
+              "bit_exact": true
+            },
+            {
+              "gop": 12,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5458,
+              "td_zstd": 4688,
+              "bit_exact": true
+            },
+            {
+              "gop": 13,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5615,
+              "td_zstd": 4834,
+              "bit_exact": true
+            },
+            {
+              "gop": 14,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5490,
+              "td_zstd": 4791,
+              "bit_exact": true
+            },
+            {
+              "gop": 15,
+              "actual": 1,
+              "raw": 6354,
+              "zlib6": 3601,
+              "td_zstd": 3601,
+              "bit_exact": true
+            }
+          ],
+          "elapsed_s": 23.03
+        },
+        "FourPeople": {
+          "n_gop": 76,
+          "real_frames": 303,
+          "duplicate_adjacent_gop_pairs": 0,
+          "nonrepeat_declaration": "顺序读取真实帧，无循环拼接；相邻 GOP 首帧重复对数=0",
+          "monotonic": {
+            "psnr": {
+              "strict": {
+                "violations": 0,
+                "comparisons": 909,
+                "max_delta": 0.0,
+                "details": []
+              },
+              "phase1_mean_first": {
+                "violations": 0,
+                "comparisons": 12,
+                "max_delta": 0.0,
+                "details": []
+              }
+            },
+            "ssim": {
+              "strict": {
+                "violations": 0,
+                "comparisons": 909,
+                "max_delta": 0.0,
+                "details": []
+              },
+              "phase1_mean_first": {
+                "violations": 0,
+                "comparisons": 12,
+                "max_delta": 0.0,
+                "details": []
+              }
+            }
+          },
+          "tier_means": {
+            "A": {
+              "psnr": 20.855602897151968,
+              "ssim": 0.5862898088917874
+            },
+            "B25": {
+              "psnr": 21.59289289633577,
+              "ssim": 0.6196143676345498
+            },
+            "B50": {
+              "psnr": 23.02844369087107,
+              "ssim": 0.6436487446130306
+            },
+            "C": {
+              "psnr": 24.648241859042745,
+              "ssim": 0.6806060056088388
+            }
+          },
+          "compression": {
+            "scheme": "TemporalDelta_U8_Zstd",
+            "bit_exact_all": true,
+            "raw_uncompressed": {
+              "total_bytes": 482904,
+              "mean_bytes": 6354.0,
+              "kbps": 304.99
+            },
+            "zlib6": {
+              "total_bytes": 342265,
+              "mean_bytes": 4503.49,
+              "kbps": 216.17
+            },
+            "td_zstd": {
+              "total_bytes": 303038,
+              "mean_bytes": 3987.34,
+              "kbps": 191.39
+            },
+            "header_included": true
+          },
+          "per_gop_byte_detail": [
+            {
+              "gop": 0,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 3770,
+              "td_zstd": 3568,
+              "bit_exact": true
+            },
+            {
+              "gop": 1,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 3920,
+              "td_zstd": 3740,
+              "bit_exact": true
+            },
+            {
+              "gop": 2,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 3920,
+              "td_zstd": 3736,
+              "bit_exact": true
+            },
+            {
+              "gop": 3,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 3828,
+              "td_zstd": 3666,
+              "bit_exact": true
+            },
+            {
+              "gop": 4,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 3856,
+              "td_zstd": 3707,
+              "bit_exact": true
+            },
+            {
+              "gop": 5,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 3864,
+              "td_zstd": 3682,
+              "bit_exact": true
+            },
+            {
+              "gop": 6,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 3850,
+              "td_zstd": 3696,
+              "bit_exact": true
+            },
+            {
+              "gop": 7,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 3978,
+              "td_zstd": 3684,
+              "bit_exact": true
+            },
+            {
+              "gop": 8,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4047,
+              "td_zstd": 3773,
+              "bit_exact": true
+            },
+            {
+              "gop": 9,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4060,
+              "td_zstd": 3788,
+              "bit_exact": true
+            },
+            {
+              "gop": 10,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4000,
+              "td_zstd": 3746,
+              "bit_exact": true
+            },
+            {
+              "gop": 11,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 3935,
+              "td_zstd": 3757,
+              "bit_exact": true
+            },
+            {
+              "gop": 12,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 3923,
+              "td_zstd": 3761,
+              "bit_exact": true
+            },
+            {
+              "gop": 13,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 3919,
+              "td_zstd": 3731,
+              "bit_exact": true
+            },
+            {
+              "gop": 14,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4077,
+              "td_zstd": 3791,
+              "bit_exact": true
+            },
+            {
+              "gop": 15,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4163,
+              "td_zstd": 3829,
+              "bit_exact": true
+            },
+            {
+              "gop": 16,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4131,
+              "td_zstd": 3802,
+              "bit_exact": true
+            },
+            {
+              "gop": 17,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4167,
+              "td_zstd": 3796,
+              "bit_exact": true
+            },
+            {
+              "gop": 18,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4143,
+              "td_zstd": 3829,
+              "bit_exact": true
+            },
+            {
+              "gop": 19,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4345,
+              "td_zstd": 3920,
+              "bit_exact": true
+            },
+            {
+              "gop": 20,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4301,
+              "td_zstd": 3877,
+              "bit_exact": true
+            },
+            {
+              "gop": 21,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4410,
+              "td_zstd": 3915,
+              "bit_exact": true
+            },
+            {
+              "gop": 22,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4465,
+              "td_zstd": 3937,
+              "bit_exact": true
+            },
+            {
+              "gop": 23,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4595,
+              "td_zstd": 3977,
+              "bit_exact": true
+            },
+            {
+              "gop": 24,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4735,
+              "td_zstd": 4082,
+              "bit_exact": true
+            },
+            {
+              "gop": 25,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4743,
+              "td_zstd": 4072,
+              "bit_exact": true
+            },
+            {
+              "gop": 26,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4688,
+              "td_zstd": 4002,
+              "bit_exact": true
+            },
+            {
+              "gop": 27,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4727,
+              "td_zstd": 4021,
+              "bit_exact": true
+            },
+            {
+              "gop": 28,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4684,
+              "td_zstd": 3944,
+              "bit_exact": true
+            },
+            {
+              "gop": 29,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4762,
+              "td_zstd": 4013,
+              "bit_exact": true
+            },
+            {
+              "gop": 30,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4611,
+              "td_zstd": 3902,
+              "bit_exact": true
+            },
+            {
+              "gop": 31,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4634,
+              "td_zstd": 3912,
+              "bit_exact": true
+            },
+            {
+              "gop": 32,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4276,
+              "td_zstd": 3750,
+              "bit_exact": true
+            },
+            {
+              "gop": 33,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4020,
+              "td_zstd": 3607,
+              "bit_exact": true
+            },
+            {
+              "gop": 34,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4092,
+              "td_zstd": 3664,
+              "bit_exact": true
+            },
+            {
+              "gop": 35,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 3862,
+              "td_zstd": 3526,
+              "bit_exact": true
+            },
+            {
+              "gop": 36,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4195,
+              "td_zstd": 3712,
+              "bit_exact": true
+            },
+            {
+              "gop": 37,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4411,
+              "td_zstd": 3853,
+              "bit_exact": true
+            },
+            {
+              "gop": 38,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4586,
+              "td_zstd": 3954,
+              "bit_exact": true
+            },
+            {
+              "gop": 39,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4896,
+              "td_zstd": 4164,
+              "bit_exact": true
+            },
+            {
+              "gop": 40,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5386,
+              "td_zstd": 4624,
+              "bit_exact": true
+            },
+            {
+              "gop": 41,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5427,
+              "td_zstd": 4849,
+              "bit_exact": true
+            },
+            {
+              "gop": 42,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5467,
+              "td_zstd": 4769,
+              "bit_exact": true
+            },
+            {
+              "gop": 43,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5302,
+              "td_zstd": 4459,
+              "bit_exact": true
+            },
+            {
+              "gop": 44,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5214,
+              "td_zstd": 4346,
+              "bit_exact": true
+            },
+            {
+              "gop": 45,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4916,
+              "td_zstd": 4250,
+              "bit_exact": true
+            },
+            {
+              "gop": 46,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4825,
+              "td_zstd": 4174,
+              "bit_exact": true
+            },
+            {
+              "gop": 47,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4584,
+              "td_zstd": 4074,
+              "bit_exact": true
+            },
+            {
+              "gop": 48,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4369,
+              "td_zstd": 3905,
+              "bit_exact": true
+            },
+            {
+              "gop": 49,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4499,
+              "td_zstd": 3998,
+              "bit_exact": true
+            },
+            {
+              "gop": 50,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4729,
+              "td_zstd": 4104,
+              "bit_exact": true
+            },
+            {
+              "gop": 51,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4799,
+              "td_zstd": 4146,
+              "bit_exact": true
+            },
+            {
+              "gop": 52,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4601,
+              "td_zstd": 4097,
+              "bit_exact": true
+            },
+            {
+              "gop": 53,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4606,
+              "td_zstd": 4085,
+              "bit_exact": true
+            },
+            {
+              "gop": 54,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4457,
+              "td_zstd": 3983,
+              "bit_exact": true
+            },
+            {
+              "gop": 55,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4734,
+              "td_zstd": 4124,
+              "bit_exact": true
+            },
+            {
+              "gop": 56,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5141,
+              "td_zstd": 4417,
+              "bit_exact": true
+            },
+            {
+              "gop": 57,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5293,
+              "td_zstd": 4694,
+              "bit_exact": true
+            },
+            {
+              "gop": 58,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5383,
+              "td_zstd": 4784,
+              "bit_exact": true
+            },
+            {
+              "gop": 59,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5276,
+              "td_zstd": 4666,
+              "bit_exact": true
+            },
+            {
+              "gop": 60,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 5126,
+              "td_zstd": 4353,
+              "bit_exact": true
+            },
+            {
+              "gop": 61,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4685,
+              "td_zstd": 4010,
+              "bit_exact": true
+            },
+            {
+              "gop": 62,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4579,
+              "td_zstd": 3948,
+              "bit_exact": true
+            },
+            {
+              "gop": 63,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4459,
+              "td_zstd": 3887,
+              "bit_exact": true
+            },
+            {
+              "gop": 64,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4155,
+              "td_zstd": 3690,
+              "bit_exact": true
+            },
+            {
+              "gop": 65,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4354,
+              "td_zstd": 3820,
+              "bit_exact": true
+            },
+            {
+              "gop": 66,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4558,
+              "td_zstd": 3926,
+              "bit_exact": true
+            },
+            {
+              "gop": 67,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4531,
+              "td_zstd": 3922,
+              "bit_exact": true
+            },
+            {
+              "gop": 68,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4403,
+              "td_zstd": 3865,
+              "bit_exact": true
+            },
+            {
+              "gop": 69,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4448,
+              "td_zstd": 3909,
+              "bit_exact": true
+            },
+            {
+              "gop": 70,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4544,
+              "td_zstd": 3931,
+              "bit_exact": true
+            },
+            {
+              "gop": 71,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4799,
+              "td_zstd": 4040,
+              "bit_exact": true
+            },
+            {
+              "gop": 72,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4903,
+              "td_zstd": 4137,
+              "bit_exact": true
+            },
+            {
+              "gop": 73,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4929,
+              "td_zstd": 4218,
+              "bit_exact": true
+            },
+            {
+              "gop": 74,
+              "actual": 4,
+              "raw": 6354,
+              "zlib6": 4912,
+              "td_zstd": 4156,
+              "bit_exact": true
+            },
+            {
+              "gop": 75,
+              "actual": 3,
+              "raw": 6354,
+              "zlib6": 4283,
+              "td_zstd": 3792,
+              "bit_exact": true
+            }
+          ],
+          "elapsed_s": 116.46
+        }
+      }
+    },
+    "verdict": {
+      "real_gop_count": {
+        "mode": "full",
+        "max_gop_per_video": 100000,
+        "total_gop": 129,
+        "total_real_frames": 511,
+        "all_nonrepeat": true,
+        "all_bit_exact": true,
+        "total_psnr_violations_strict": 0,
+        "total_ssim_violations_strict": 7,
+        "total_psnr_violations_phase1": 0,
+        "total_ssim_violations_phase1": 0,
+        "elapsed_s": 194.86
+      },
+      "nonrepeat": true,
+      "monotonic_psnr_strict_violations": 0,
+      "monotonic_ssim_strict_violations": 7,
+      "monotonic_psnr_phase1_violations": 0,
+      "monotonic_ssim_phase1_violations": 0,
+      "bit_exact": true,
+      "bitrate_verdict": {
+        "per_video_kbps": {
+          "reference": 223.97,
+          "sample": 270.56,
+          "Johnny": 213.15,
+          "FourPeople": 191.39
+        },
+        "mean_of_4video_kbps": 224.77,
+        "gop_weighted_kbps": 215.35,
+        "about_220kbps": "4 视频算术均值 ≈225kbps、GOP 加权 ≈215kbps，整体落在 ~220kbps 量级；但逐视频随内容复杂度波动（FourPeople 191 / Johnny 213 / reference 224 / sample 271），并非每个视频都严格等于 220kbps。如实报告，不伪造。"
+      },
+      "note": "phase1 口径（先跨 GOP 按帧求均值再比较）为历史'0违例'来源，实测 0 违例；strict 口径逐(GOP,帧)更严格，reference 有 7 处 SSIM 微幅下降(max_delta=0.00264，均为 B25>B50，PSNR 全程 0 违例)，如实记录不掩盖；其余 3 视频两口径均 0 违例。码率为 C 档 TemporalDelta_U8_Zstd 真实线字节(含18B头)等效 kbps。"
+    }
+  },
+  "accounting_reconciliation": {
+    "root_cause": "第一轮 5344B(≈257kbps) 是单视频 reference 的 C 档 zlib 线字节；第二轮 4961B(≈238kbps) 是 4 视频算术平均。两轮逐视频字节完全相同(reference 5344/sample 5634/Johnny 4996/FourPeople 3870)，4961=(5344+5634+4996+3870)/4。差异根因=汇总口径不同，非算法/18B头/A档k=0/pack3/缓存/视频段差异。",
+    "root_cause_detail": {
+      "r1_headline_reference_C_bytes": 5344,
+      "r1_headline_reference_C_kbps": 256.51,
+      "r2_headline_4video_mean_C_bytes": 4961.0,
+      "r2_headline_4video_mean_C_kbps": 238.13,
+      "r1_per_video_C": {
+        "reference": 5344,
+        "sample": 5634,
+        "Johnny": 4996,
+        "FourPeople": 3870
+      },
+      "r2_per_video_C": {
+        "reference": 5344,
+        "sample": 5634,
+        "Johnny": 4996,
+        "FourPeople": 3870
+      },
+      "per_video_identical_across_rounds": true,
+      "mean_formula": "(5344+5634+4996+3870)/4=4961",
+      "same_gops": "两轮均 gops=3（共享缓存 reference/sample/Johnny/FourPeople 各 g0..g2）",
+      "header_both_rounds": "两轮 Baseline 均 18B per_gop_energy 带外计入线字节（header_in_common=False）",
+      "A_tier_both": "两轮 A 档 k=0 个体通道 0 字节、common 全量计字节，口径一致",
+      "transform_both": "两轮 Baseline 均 pack3(3bit) + zlib level6，口径一致"
+    },
+    "reproduction_from_3gop_cache": {
+      "reference": {
+        "zlib6_C_mean": 5344.0,
+        "raw_C_mean": 6354.0,
+        "per_gop": [
+          {
+            "raw": 6354,
+            "zlib6": 5296,
+            "wire_zlib6": 5296
+          },
+          {
+            "raw": 6354,
+            "zlib6": 5362,
+            "wire_zlib6": 5362
+          },
+          {
+            "raw": 6354,
+            "zlib6": 5374,
+            "wire_zlib6": 5374
+          }
+        ]
+      },
+      "sample": {
+        "zlib6_C_mean": 5633.67,
+        "raw_C_mean": 6354.0,
+        "per_gop": [
+          {
+            "raw": 6354,
+            "zlib6": 5651,
+            "wire_zlib6": 5651
+          },
+          {
+            "raw": 6354,
+            "zlib6": 5631,
+            "wire_zlib6": 5631
+          },
+          {
+            "raw": 6354,
+            "zlib6": 5619,
+            "wire_zlib6": 5619
+          }
+        ]
+      },
+      "Johnny": {
+        "zlib6_C_mean": 4996.33,
+        "raw_C_mean": 6354.0,
+        "per_gop": [
+          {
+            "raw": 6354,
+            "zlib6": 4609,
+            "wire_zlib6": 4609
+          },
+          {
+            "raw": 6354,
+            "zlib6": 5146,
+            "wire_zlib6": 5146
+          },
+          {
+            "raw": 6354,
+            "zlib6": 5234,
+            "wire_zlib6": 5234
+          }
+        ]
+      },
+      "FourPeople": {
+        "zlib6_C_mean": 3870.0,
+        "raw_C_mean": 6354.0,
+        "per_gop": [
+          {
+            "raw": 6354,
+            "zlib6": 3770,
+            "wire_zlib6": 3770
+          },
+          {
+            "raw": 6354,
+            "zlib6": 3920,
+            "wire_zlib6": 3920
+          },
+          {
+            "raw": 6354,
+            "zlib6": 3920,
+            "wire_zlib6": 3920
+          }
+        ]
+      }
+    },
+    "authoritative_three_column_full_real_gops": {
+      "reference": {
+        "n_gop": 4,
+        "raw_uncompressed_B": 6354.0,
+        "raw_uncompressed_kbps": 304.99,
+        "zlib6_B": 5351.25,
+        "zlib6_kbps": 256.86,
+        "td_zstd_B": 4666.0,
+        "td_zstd_kbps": 223.97,
+        "header_included": true
+      },
+      "sample": {
+        "n_gop": 33,
+        "raw_uncompressed_B": 6354.0,
+        "raw_uncompressed_kbps": 304.99,
+        "zlib6_B": 5610.85,
+        "zlib6_kbps": 269.32,
+        "td_zstd_B": 5636.76,
+        "td_zstd_kbps": 270.56,
+        "header_included": true
+      },
+      "Johnny": {
+        "n_gop": 16,
+        "raw_uncompressed_B": 6354.0,
+        "raw_uncompressed_kbps": 304.99,
+        "zlib6_B": 4947.19,
+        "zlib6_kbps": 237.47,
+        "td_zstd_B": 4440.62,
+        "td_zstd_kbps": 213.15,
+        "header_included": true
+      },
+      "FourPeople": {
+        "n_gop": 76,
+        "raw_uncompressed_B": 6354.0,
+        "raw_uncompressed_kbps": 304.99,
+        "zlib6_B": 4503.49,
+        "zlib6_kbps": 216.17,
+        "td_zstd_B": 3987.34,
+        "td_zstd_kbps": 191.39,
+        "header_included": true
+      }
+    },
+    "three_column_definition": {
+      "raw_uncompressed": "pack3(3bit) common + pack3 individual(k 保留通道) + 18B 头，无熵编码",
+      "zlib6": "pack3 common/individual 分别 zlib level6 + 18B 头带外计入",
+      "td_zstd": "common byte + individual 时域差分 uint8 + zstd level6 + 18B 头（best scheme）",
+      "header_included": "三栏均把 18B per_gop_energy 头计入线字节（统一口径）",
+      "authoritative_source": "直接从 4 视频原始文件现编现量化的全部真实不重复 GOP"
+    }
+  },
+  "artifacts": {
+    "encoder_onnx": "E:\\PING_6G_AI_Codec_20261209\\opt_sprint_r3_20261212\\sub2_enc_and_longgop\\encoder.onnx",
+    "fast_encoder": "E:\\PING_6G_AI_Codec_20261209\\opt_sprint_r3_20261212\\sub2_enc_and_longgop\\fast_encoder.py",
+    "report_json": "E:\\PING_6G_AI_Codec_20261209\\opt_sprint_r3_20261212\\sub2_enc_and_longgop\\report.json",
+    "scripts": [
+      "ctx.py",
+      "export_encoder_onnx.py",
+      "fast_encoder.py",
+      "verify_longgop.py",
+      "reconcile_accounting.py",
+      "make_report.py"
+    ],
+    "intermediate": [
+      "encoder_export_meta.json",
+      "encoder_precision.json",
+      "longgop_smoke.json",
+      "longgop_full.json",
+      "reconciliation.json"
+    ]
+  }
+}

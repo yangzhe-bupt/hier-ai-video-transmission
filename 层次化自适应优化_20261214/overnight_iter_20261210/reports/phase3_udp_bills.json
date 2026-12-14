@@ -1,0 +1,96 @@
+{
+  "evidence_kind": "phase3_real_udp_loopback_system_bitrate",
+  "status": "MEASURED_local_loopback_not_internet",
+  "bits": 3,
+  "fps": 24,
+  "ip_udp_bytes": 28,
+  "scenarios": {
+    "reference_600000_no_loss": {
+      "video_payload_bytes": 19008,
+      "packet_header_bytes": 861,
+      "ip_udp_bytes": 588,
+      "control_bytes": 276,
+      "fec_bytes": 0,
+      "video_total_wire_bytes": 20457,
+      "send_span_s": 1.0719,
+      "elapsed_s": 1.5424,
+      "video_system_kbps_measured": 152.67,
+      "video_system_kbps_nominal": 327.31,
+      "configured_pacing_kbps": 600.0,
+      "note": "measured=wire_bytes/send_span; nominal=wire_bytes/(N_GOP*GOP_MS); audio billed separately"
+    },
+    "reference_600000_ge10": {
+      "video_payload_bytes": 19008,
+      "packet_header_bytes": 861,
+      "ip_udp_bytes": 588,
+      "control_bytes": 276,
+      "fec_bytes": 0,
+      "video_total_wire_bytes": 20457,
+      "send_span_s": 1.0588,
+      "elapsed_s": 1.5543,
+      "video_system_kbps_measured": 154.56,
+      "video_system_kbps_nominal": 327.31,
+      "configured_pacing_kbps": 600.0,
+      "note": "measured=wire_bytes/send_span; nominal=wire_bytes/(N_GOP*GOP_MS); audio billed separately"
+    },
+    "reference_300000_dynamic_bw": {
+      "video_payload_bytes": 19008,
+      "packet_header_bytes": 861,
+      "ip_udp_bytes": 588,
+      "control_bytes": 276,
+      "fec_bytes": 0,
+      "video_total_wire_bytes": 20457,
+      "send_span_s": 1.1518,
+      "elapsed_s": 1.6605,
+      "video_system_kbps_measured": 142.09,
+      "video_system_kbps_nominal": 327.31,
+      "configured_pacing_kbps": 300.0,
+      "note": "measured=wire_bytes/send_span; nominal=wire_bytes/(N_GOP*GOP_MS); audio billed separately"
+    },
+    "Johnny_600000_no_loss": {
+      "video_payload_bytes": 19008,
+      "packet_header_bytes": 861,
+      "ip_udp_bytes": 588,
+      "control_bytes": 276,
+      "fec_bytes": 0,
+      "video_total_wire_bytes": 20457,
+      "send_span_s": 1.1393,
+      "elapsed_s": 1.6623,
+      "video_system_kbps_measured": 143.64,
+      "video_system_kbps_nominal": 327.31,
+      "configured_pacing_kbps": 600.0,
+      "note": "measured=wire_bytes/send_span; nominal=wire_bytes/(N_GOP*GOP_MS); audio billed separately"
+    },
+    "FourPeople_300000_ge10": {
+      "video_payload_bytes": 19008,
+      "packet_header_bytes": 861,
+      "ip_udp_bytes": 588,
+      "control_bytes": 276,
+      "fec_bytes": 0,
+      "video_total_wire_bytes": 20457,
+      "send_span_s": 1.1955,
+      "elapsed_s": 1.7001,
+      "video_system_kbps_measured": 136.9,
+      "video_system_kbps_nominal": 327.31,
+      "configured_pacing_kbps": 300.0,
+      "note": "measured=wire_bytes/send_span; nominal=wire_bytes/(N_GOP*GOP_MS); audio billed separately"
+    }
+  },
+  "audio_billing": {
+    "32": {
+      "kbps": 32,
+      "note": "independent audio bypass, NOT video feature"
+    },
+    "64": {
+      "kbps": 64,
+      "note": "independent audio bypass, NOT video feature"
+    }
+  },
+  "limits": [
+    "local loopback only",
+    "no LPIPS",
+    "FEC not enabled in this UDP baseline",
+    "deadline includes measured decode time; pacing by token bucket"
+  ],
+  "elapsed_s": 10.1
+}

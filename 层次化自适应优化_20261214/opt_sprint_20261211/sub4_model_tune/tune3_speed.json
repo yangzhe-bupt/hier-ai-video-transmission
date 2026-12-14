@@ -1,0 +1,10 @@
+{
+  "device": "CPU",
+  "threads": 8,
+  "speed": {
+    "teacher_spatial_ms_per_frame": 122.05,
+    "student_spatial_ms_per_frame": 12.7,
+    "teacher_full_ms_per_frame": 128.139,
+    "student_full_ms_per_frame": 24.886
+  }
+}

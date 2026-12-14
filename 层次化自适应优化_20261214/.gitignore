@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 虚拟环境
+.venv*/
+venv/
+
+# 大体积二进制（权重 / 模型 / 视频 / 缓存）
+*.pt
+*.pth
+*.onnx
+*.npy
+*.npz
+*.mp4
+*.y4m
+*.avi
+*.mov
+*.zip
+*.tar.gz
+*.7z
+
+# 实验中间缓存与逐帧数据
+frames/
+_rawframes/
+videos/
+keyframes/
+cache/
+real_cache/
+*.jsonl
+*.log
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+*.swp

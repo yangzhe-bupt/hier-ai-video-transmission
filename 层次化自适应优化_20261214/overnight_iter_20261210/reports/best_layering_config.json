@@ -1,0 +1,1191 @@
+{
+  "evidence_kind": "best_layering_config",
+  "decision": "KEEP",
+  "model": "PING_LAN_TRAINED_20261201_moe_3bit",
+  "checkpoint_sha256": "b77d15cafdc65bf1b2dbfa1b073ab0422643a5416284591caeae384fd9cc4224",
+  "best_order": "static_ablation_gain",
+  "chosen": {
+    "order": "per_gop_energy",
+    "tier_set": "tiers4",
+    "k_list": [
+      0,
+      36,
+      72,
+      144
+    ],
+    "bits": 3
+  },
+  "tier_sets": {
+    "tiers4": [
+      0,
+      36,
+      72,
+      144
+    ],
+    "tiers5": [
+      0,
+      18,
+      36,
+      72,
+      144
+    ]
+  },
+  "bits_note": "bits=3 is the native trained precision; bits=2/4 are experimental/untrained and recorded only",
+  "selection_rule": "holdout Johnny+FourPeople 0 violations AND 4-video all-frame monotonic AND bytes strict; prefer bits=3, tiers4, larger BD area",
+  "tier_eval": {
+    "tiers4": {
+      "2": {
+        "holdout_violations": 0,
+        "bd_psnr_sum": 191613.67,
+        "detail": {
+          "reference": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 12
+            },
+            "fms": {
+              "violations": 4,
+              "comparisons": 12
+            },
+            "bytes_strict": true,
+            "psnr": [
+              19.0436,
+              19.4753,
+              19.8893,
+              20.9155
+            ],
+            "ssim": [
+              0.56265,
+              0.53669,
+              0.54581,
+              0.59618
+            ],
+            "bytes": [
+              1920,
+              2496,
+              3072,
+              4224
+            ]
+          },
+          "sample": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 12
+            },
+            "fms": {
+              "violations": 0,
+              "comparisons": 12
+            },
+            "bytes_strict": true,
+            "psnr": [
+              17.1003,
+              19.0372,
+              19.9303,
+              21.5484
+            ],
+            "ssim": [
+              0.49148,
+              0.52689,
+              0.55724,
+              0.60268
+            ],
+            "bytes": [
+              1920,
+              2496,
+              3072,
+              4224
+            ]
+          },
+          "Johnny": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 12
+            },
+            "fms": {
+              "violations": 0,
+              "comparisons": 12
+            },
+            "bytes_strict": true,
+            "psnr": [
+              18.8085,
+              20.5415,
+              21.2613,
+              23.4654
+            ],
+            "ssim": [
+              0.57888,
+              0.58856,
+              0.61495,
+              0.6804
+            ],
+            "bytes": [
+              1920,
+              2496,
+              3072,
+              4224
+            ]
+          },
+          "FourPeople": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 12
+            },
+            "fms": {
+              "violations": 0,
+              "comparisons": 12
+            },
+            "bytes_strict": true,
+            "psnr": [
+              20.3514,
+              21.3883,
+              22.1163,
+              23.8433
+            ],
+            "ssim": [
+              0.56226,
+              0.57594,
+              0.59805,
+              0.64729
+            ],
+            "bytes": [
+              1920,
+              2496,
+              3072,
+              4224
+            ]
+          }
+        }
+      },
+      "3": {
+        "holdout_violations": 0,
+        "bd_psnr_sum": 294336.12,
+        "detail": {
+          "reference": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 12
+            },
+            "fms": {
+              "violations": 4,
+              "comparisons": 12
+            },
+            "bytes_strict": true,
+            "psnr": [
+              19.2115,
+              19.8307,
+              20.2961,
+              21.2761
+            ],
+            "ssim": [
+              0.58556,
+              0.56295,
+              0.57422,
+              0.62587
+            ],
+            "bytes": [
+              2880,
+              3744,
+              4608,
+              6336
+            ]
+          },
+          "sample": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 12
+            },
+            "fms": {
+              "violations": 0,
+              "comparisons": 12
+            },
+            "bytes_strict": true,
+            "psnr": [
+              17.4331,
+              19.3054,
+              20.2944,
+              22.1401
+            ],
+            "ssim": [
+              0.50569,
+              0.54474,
+              0.57525,
+              0.62166
+            ],
+            "bytes": [
+              2880,
+              3744,
+              4608,
+              6336
+            ]
+          },
+          "Johnny": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 12
+            },
+            "fms": {
+              "violations": 0,
+              "comparisons": 12
+            },
+            "bytes_strict": true,
+            "psnr": [
+              19.1404,
+              21.1848,
+              22.1824,
+              24.4991
+            ],
+            "ssim": [
+              0.5978,
+              0.61753,
+              0.6453,
+              0.71263
+            ],
+            "bytes": [
+              2880,
+              3744,
+              4608,
+              6336
+            ]
+          },
+          "FourPeople": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 12
+            },
+            "fms": {
+              "violations": 0,
+              "comparisons": 12
+            },
+            "bytes_strict": true,
+            "psnr": [
+              20.5743,
+              21.6465,
+              22.6456,
+              24.4768
+            ],
+            "ssim": [
+              0.5806,
+              0.59968,
+              0.62638,
+              0.67405
+            ],
+            "bytes": [
+              2880,
+              3744,
+              4608,
+              6336
+            ]
+          }
+        }
+      },
+      "4": {
+        "holdout_violations": 0,
+        "bd_psnr_sum": 394300.8,
+        "detail": {
+          "reference": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 12
+            },
+            "fms": {
+              "violations": 4,
+              "comparisons": 12
+            },
+            "bytes_strict": true,
+            "psnr": [
+              19.2604,
+              19.9109,
+              20.4016,
+              21.34
+            ],
+            "ssim": [
+              0.59011,
+              0.56855,
+              0.58123,
+              0.63149
+            ],
+            "bytes": [
+              3840,
+              4992,
+              6144,
+              8448
+            ]
+          },
+          "sample": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 12
+            },
+            "fms": {
+              "violations": 0,
+              "comparisons": 12
+            },
+            "bytes_strict": true,
+            "psnr": [
+              17.4568,
+              19.3571,
+              20.3645,
+              22.2575
+            ],
+            "ssim": [
+              0.50842,
+              0.54735,
+              0.57758,
+              0.62517
+            ],
+            "bytes": [
+              3840,
+              4992,
+              6144,
+              8448
+            ]
+          },
+          "Johnny": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 12
+            },
+            "fms": {
+              "violations": 0,
+              "comparisons": 12
+            },
+            "bytes_strict": true,
+            "psnr": [
+              19.1998,
+              21.2769,
+              22.3378,
+              24.698
+            ],
+            "ssim": [
+              0.60167,
+              0.62266,
+              0.65239,
+              0.71818
+            ],
+            "bytes": [
+              3840,
+              4992,
+              6144,
+              8448
+            ]
+          },
+          "FourPeople": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 12
+            },
+            "fms": {
+              "violations": 0,
+              "comparisons": 12
+            },
+            "bytes_strict": true,
+            "psnr": [
+              20.5708,
+              21.7502,
+              22.7814,
+              24.6126
+            ],
+            "ssim": [
+              0.58158,
+              0.60615,
+              0.63399,
+              0.6789
+            ],
+            "bytes": [
+              3840,
+              4992,
+              6144,
+              8448
+            ]
+          }
+        }
+      }
+    },
+    "tiers5": {
+      "2": {
+        "holdout_violations": 4,
+        "bd_psnr_sum": 191871.56,
+        "detail": {
+          "reference": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 16
+            },
+            "fms": {
+              "violations": 4,
+              "comparisons": 16
+            },
+            "bytes_strict": true,
+            "psnr": [
+              19.0436,
+              19.2734,
+              19.4753,
+              19.8893,
+              20.9155
+            ],
+            "ssim": [
+              0.56265,
+              0.53557,
+              0.53669,
+              0.54581,
+              0.59618
+            ],
+            "bytes": [
+              1920,
+              2208,
+              2496,
+              3072,
+              4224
+            ]
+          },
+          "sample": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 16
+            },
+            "fms": {
+              "violations": 0,
+              "comparisons": 16
+            },
+            "bytes_strict": true,
+            "psnr": [
+              17.1003,
+              18.5765,
+              19.0372,
+              19.9303,
+              21.5484
+            ],
+            "ssim": [
+              0.49148,
+              0.50923,
+              0.52689,
+              0.55724,
+              0.60268
+            ],
+            "bytes": [
+              1920,
+              2208,
+              2496,
+              3072,
+              4224
+            ]
+          },
+          "Johnny": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 16
+            },
+            "fms": {
+              "violations": 4,
+              "comparisons": 16
+            },
+            "bytes_strict": true,
+            "psnr": [
+              18.8085,
+              19.8932,
+              20.5415,
+              21.2613,
+              23.4654
+            ],
+            "ssim": [
+              0.57888,
+              0.5754,
+              0.58856,
+              0.61495,
+              0.6804
+            ],
+            "bytes": [
+              1920,
+              2208,
+              2496,
+              3072,
+              4224
+            ]
+          },
+          "FourPeople": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 16
+            },
+            "fms": {
+              "violations": 0,
+              "comparisons": 16
+            },
+            "bytes_strict": true,
+            "psnr": [
+              20.3514,
+              21.0252,
+              21.3883,
+              22.1163,
+              23.8433
+            ],
+            "ssim": [
+              0.56226,
+              0.56266,
+              0.57594,
+              0.59805,
+              0.64729
+            ],
+            "bytes": [
+              1920,
+              2208,
+              2496,
+              3072,
+              4224
+            ]
+          }
+        }
+      },
+      "3": {
+        "holdout_violations": 0,
+        "bd_psnr_sum": 294664.01,
+        "detail": {
+          "reference": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 16
+            },
+            "fms": {
+              "violations": 4,
+              "comparisons": 16
+            },
+            "bytes_strict": true,
+            "psnr": [
+              19.2115,
+              19.5374,
+              19.8307,
+              20.2961,
+              21.2761
+            ],
+            "ssim": [
+              0.58556,
+              0.55811,
+              0.56295,
+              0.57422,
+              0.62587
+            ],
+            "bytes": [
+              2880,
+              3312,
+              3744,
+              4608,
+              6336
+            ]
+          },
+          "sample": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 16
+            },
+            "fms": {
+              "violations": 0,
+              "comparisons": 16
+            },
+            "bytes_strict": true,
+            "psnr": [
+              17.4331,
+              18.8005,
+              19.3054,
+              20.2944,
+              22.1401
+            ],
+            "ssim": [
+              0.50569,
+              0.52374,
+              0.54474,
+              0.57525,
+              0.62166
+            ],
+            "bytes": [
+              2880,
+              3312,
+              3744,
+              4608,
+              6336
+            ]
+          },
+          "Johnny": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 16
+            },
+            "fms": {
+              "violations": 0,
+              "comparisons": 16
+            },
+            "bytes_strict": true,
+            "psnr": [
+              19.1404,
+              20.3615,
+              21.1848,
+              22.1824,
+              24.4991
+            ],
+            "ssim": [
+              0.5978,
+              0.60204,
+              0.61753,
+              0.6453,
+              0.71263
+            ],
+            "bytes": [
+              2880,
+              3312,
+              3744,
+              4608,
+              6336
+            ]
+          },
+          "FourPeople": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 16
+            },
+            "fms": {
+              "violations": 0,
+              "comparisons": 16
+            },
+            "bytes_strict": true,
+            "psnr": [
+              20.5743,
+              21.2229,
+              21.6465,
+              22.6456,
+              24.4768
+            ],
+            "ssim": [
+              0.5806,
+              0.58339,
+              0.59968,
+              0.62638,
+              0.67405
+            ],
+            "bytes": [
+              2880,
+              3312,
+              3744,
+              4608,
+              6336
+            ]
+          }
+        }
+      },
+      "4": {
+        "holdout_violations": 0,
+        "bd_psnr_sum": 394774.77,
+        "detail": {
+          "reference": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 16
+            },
+            "fms": {
+              "violations": 4,
+              "comparisons": 16
+            },
+            "bytes_strict": true,
+            "psnr": [
+              19.2604,
+              19.6205,
+              19.9109,
+              20.4016,
+              21.34
+            ],
+            "ssim": [
+              0.59011,
+              0.564,
+              0.56855,
+              0.58123,
+              0.63149
+            ],
+            "bytes": [
+              3840,
+              4416,
+              4992,
+              6144,
+              8448
+            ]
+          },
+          "sample": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 16
+            },
+            "fms": {
+              "violations": 0,
+              "comparisons": 16
+            },
+            "bytes_strict": true,
+            "psnr": [
+              17.4568,
+              18.8372,
+              19.3571,
+              20.3645,
+              22.2575
+            ],
+            "ssim": [
+              0.50842,
+              0.52631,
+              0.54735,
+              0.57758,
+              0.62517
+            ],
+            "bytes": [
+              3840,
+              4416,
+              4992,
+              6144,
+              8448
+            ]
+          },
+          "Johnny": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 16
+            },
+            "fms": {
+              "violations": 0,
+              "comparisons": 16
+            },
+            "bytes_strict": true,
+            "psnr": [
+              19.1998,
+              20.4525,
+              21.2769,
+              22.3378,
+              24.698
+            ],
+            "ssim": [
+              0.60167,
+              0.60671,
+              0.62266,
+              0.65239,
+              0.71818
+            ],
+            "bytes": [
+              3840,
+              4416,
+              4992,
+              6144,
+              8448
+            ]
+          },
+          "FourPeople": {
+            "fmp": {
+              "violations": 0,
+              "comparisons": 16
+            },
+            "fms": {
+              "violations": 0,
+              "comparisons": 16
+            },
+            "bytes_strict": true,
+            "psnr": [
+              20.5708,
+              21.3041,
+              21.7502,
+              22.7814,
+              24.6126
+            ],
+            "ssim": [
+              0.58158,
+              0.58699,
+              0.60615,
+              0.63399,
+              0.6789
+            ],
+            "bytes": [
+              3840,
+              4416,
+              4992,
+              6144,
+              8448
+            ]
+          }
+        }
+      }
+    }
+  },
+  "criteria_selection": {
+    "scores": {
+      "index": {
+        "violations": 1,
+        "bd_psnr": 153939.87
+      },
+      "per_gop_energy": {
+        "violations": 0,
+        "bd_psnr": 153750.18
+      },
+      "static_global_energy": {
+        "violations": 2,
+        "bd_psnr": 152708.04
+      },
+      "static_ablation_gain": {
+        "violations": 0,
+        "bd_psnr": 154617.99
+      },
+      "hybrid_group_saliency": {
+        "violations": 2,
+        "bd_psnr": 152708.04
+      }
+    },
+    "best": "static_ablation_gain"
+  },
+  "limits": [
+    "offline_only",
+    "no LPIPS",
+    "no network",
+    "no deadline",
+    "MS-SSIM/GMSD are self-implemented approximations"
+  ],
+  "elapsed_s": 919.0,
+  "tier_patch": {
+    "reason": "主判据只锁 best_order=static_ablation_gain，其在 reference 有4个SSIM违例；补丁对多个候选准则评估tier集",
+    "candidates": [
+      "per_gop_energy",
+      "static_ablation_gain"
+    ],
+    "eval": {
+      "per_gop_energy|tiers4": {
+        "holdout_violations": 0,
+        "all_four_mono": true,
+        "bd_psnr_sum": 293175.99,
+        "detail": {
+          "reference": {
+            "fmp": 0,
+            "fms": 0,
+            "bstrict": true,
+            "mono": true,
+            "psnr": [
+              19.2115,
+              19.6993,
+              20.3816,
+              21.2761
+            ],
+            "bytes": [
+              2898,
+              3762,
+              4626,
+              6354
+            ]
+          },
+          "sample": {
+            "fmp": 0,
+            "fms": 0,
+            "bstrict": true,
+            "mono": true,
+            "psnr": [
+              17.4331,
+              18.9,
+              20.0412,
+              22.1401
+            ],
+            "bytes": [
+              2898,
+              3762,
+              4626,
+              6354
+            ]
+          },
+          "Johnny": {
+            "fmp": 0,
+            "fms": 0,
+            "bstrict": true,
+            "mono": true,
+            "psnr": [
+              19.1404,
+              20.106,
+              22.4824,
+              24.4991
+            ],
+            "bytes": [
+              2898,
+              3762,
+              4626,
+              6354
+            ]
+          },
+          "FourPeople": {
+            "fmp": 0,
+            "fms": 0,
+            "bstrict": true,
+            "mono": true,
+            "psnr": [
+              20.5743,
+              21.3406,
+              22.8991,
+              24.4768
+            ],
+            "bytes": [
+              2898,
+              3762,
+              4626,
+              6354
+            ]
+          }
+        }
+      },
+      "per_gop_energy|tiers5": {
+        "holdout_violations": 0,
+        "all_four_mono": false,
+        "bd_psnr_sum": 292948.93,
+        "detail": {
+          "reference": {
+            "fmp": 2,
+            "fms": 0,
+            "bstrict": true,
+            "mono": false,
+            "psnr": [
+              19.2115,
+              19.2452,
+              19.6993,
+              20.3816,
+              21.2761
+            ],
+            "bytes": [
+              2898,
+              3330,
+              3762,
+              4626,
+              6354
+            ]
+          },
+          "sample": {
+            "fmp": 0,
+            "fms": 0,
+            "bstrict": true,
+            "mono": true,
+            "psnr": [
+              17.4331,
+              18.3428,
+              18.9,
+              20.0412,
+              22.1401
+            ],
+            "bytes": [
+              2898,
+              3330,
+              3762,
+              4626,
+              6354
+            ]
+          },
+          "Johnny": {
+            "fmp": 0,
+            "fms": 0,
+            "bstrict": true,
+            "mono": true,
+            "psnr": [
+              19.1404,
+              19.3584,
+              20.106,
+              22.4824,
+              24.4991
+            ],
+            "bytes": [
+              2898,
+              3330,
+              3762,
+              4626,
+              6354
+            ]
+          },
+          "FourPeople": {
+            "fmp": 0,
+            "fms": 0,
+            "bstrict": true,
+            "mono": true,
+            "psnr": [
+              20.5743,
+              20.7305,
+              21.3406,
+              22.8991,
+              24.4768
+            ],
+            "bytes": [
+              2898,
+              3330,
+              3762,
+              4626,
+              6354
+            ]
+          }
+        }
+      },
+      "static_ablation_gain|tiers4": {
+        "holdout_violations": 0,
+        "all_four_mono": false,
+        "bd_psnr_sum": 294336.12,
+        "detail": {
+          "reference": {
+            "fmp": 0,
+            "fms": 4,
+            "bstrict": true,
+            "mono": false,
+            "psnr": [
+              19.2115,
+              19.8307,
+              20.2961,
+              21.2761
+            ],
+            "bytes": [
+              2880,
+              3744,
+              4608,
+              6336
+            ]
+          },
+          "sample": {
+            "fmp": 0,
+            "fms": 0,
+            "bstrict": true,
+            "mono": true,
+            "psnr": [
+              17.4331,
+              19.3054,
+              20.2944,
+              22.1401
+            ],
+            "bytes": [
+              2880,
+              3744,
+              4608,
+              6336
+            ]
+          },
+          "Johnny": {
+            "fmp": 0,
+            "fms": 0,
+            "bstrict": true,
+            "mono": true,
+            "psnr": [
+              19.1404,
+              21.1848,
+              22.1824,
+              24.4991
+            ],
+            "bytes": [
+              2880,
+              3744,
+              4608,
+              6336
+            ]
+          },
+          "FourPeople": {
+            "fmp": 0,
+            "fms": 0,
+            "bstrict": true,
+            "mono": true,
+            "psnr": [
+              20.5743,
+              21.6465,
+              22.6456,
+              24.4768
+            ],
+            "bytes": [
+              2880,
+              3744,
+              4608,
+              6336
+            ]
+          }
+        }
+      },
+      "static_ablation_gain|tiers5": {
+        "holdout_violations": 0,
+        "all_four_mono": false,
+        "bd_psnr_sum": 294664.01,
+        "detail": {
+          "reference": {
+            "fmp": 0,
+            "fms": 4,
+            "bstrict": true,
+            "mono": false,
+            "psnr": [
+              19.2115,
+              19.5374,
+              19.8307,
+              20.2961,
+              21.2761
+            ],
+            "bytes": [
+              2880,
+              3312,
+              3744,
+              4608,
+              6336
+            ]
+          },
+          "sample": {
+            "fmp": 0,
+            "fms": 0,
+            "bstrict": true,
+            "mono": true,
+            "psnr": [
+              17.4331,
+              18.8005,
+              19.3054,
+              20.2944,
+              22.1401
+            ],
+            "bytes": [
+              2880,
+              3312,
+              3744,
+              4608,
+              6336
+            ]
+          },
+          "Johnny": {
+            "fmp": 0,
+            "fms": 0,
+            "bstrict": true,
+            "mono": true,
+            "psnr": [
+              19.1404,
+              20.3615,
+              21.1848,
+              22.1824,
+              24.4991
+            ],
+            "bytes": [
+              2880,
+              3312,
+              3744,
+              4608,
+              6336
+            ]
+          },
+          "FourPeople": {
+            "fmp": 0,
+            "fms": 0,
+            "bstrict": true,
+            "mono": true,
+            "psnr": [
+              20.5743,
+              21.2229,
+              21.6465,
+              22.6456,
+              24.4768
+            ],
+            "bytes": [
+              2880,
+              3312,
+              3744,
+              4608,
+              6336
+            ]
+          }
+        }
+      }
+    },
+    "feasible": [
+      [
+        "per_gop_energy",
+        "tiers4",
+        293175.9872033218
+      ]
+    ],
+    "note": "Keep only if holdout 0 violations AND 4/4 all-frame monotonic AND bytes strict"
+  }
+}

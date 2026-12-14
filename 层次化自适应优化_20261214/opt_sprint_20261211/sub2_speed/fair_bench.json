@@ -1,0 +1,56 @@
+{
+  "n_warm": 5,
+  "n_run": 24,
+  "engines": {
+    "pytorch_t8": {
+      "mean": 148.862,
+      "p95": 214.944,
+      "min": 102.324,
+      "median": 147.235,
+      "speedup_vs_pt_same_run": 1.0,
+      "speedup_vs_54_11": 0.363
+    },
+    "ort_t2": {
+      "mean": 106.498,
+      "p95": 141.171,
+      "min": 82.956,
+      "median": 100.572,
+      "speedup_vs_pt_same_run": 1.398,
+      "speedup_vs_54_11": 0.508
+    },
+    "ort_t4": {
+      "mean": 57.151,
+      "p95": 62.677,
+      "min": 53.388,
+      "median": 56.516,
+      "speedup_vs_pt_same_run": 2.605,
+      "speedup_vs_54_11": 0.947
+    },
+    "ort_t8": {
+      "mean": 63.055,
+      "p95": 101.263,
+      "min": 45.603,
+      "median": 58.967,
+      "speedup_vs_pt_same_run": 2.361,
+      "speedup_vs_54_11": 0.858
+    },
+    "openvino_f32": {
+      "mean": 246.138,
+      "p95": 504.119,
+      "min": 60.034,
+      "median": 245.113,
+      "speedup_vs_pt_same_run": 0.605,
+      "speedup_vs_54_11": 0.22
+    },
+    "openvino_default": {
+      "mean": 140.535,
+      "p95": 256.124,
+      "min": 68.654,
+      "median": 141.741,
+      "speedup_vs_pt_same_run": 1.059,
+      "speedup_vs_54_11": 0.385
+    }
+  },
+  "pytorch_baseline_same_run_ms": 148.862,
+  "note": "same-process same-window; sub3_fec_adapt full experiment may load CPU"
+}

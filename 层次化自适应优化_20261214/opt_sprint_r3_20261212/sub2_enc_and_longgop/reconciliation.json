@@ -1,0 +1,162 @@
+{
+  "root_cause": "第一轮 5344B(≈257kbps) 是单视频 reference 的 C 档 zlib 线字节；第二轮 4961B(≈238kbps) 是 4 视频算术平均。两轮逐视频字节完全相同(reference 5344/sample 5634/Johnny 4996/FourPeople 3870)，4961=(5344+5634+4996+3870)/4。差异根因=汇总口径不同，非算法/18B头/A档k=0/pack3/缓存/视频段差异。",
+  "root_cause_detail": {
+    "r1_headline_reference_C_bytes": 5344,
+    "r1_headline_reference_C_kbps": 256.51,
+    "r2_headline_4video_mean_C_bytes": 4961.0,
+    "r2_headline_4video_mean_C_kbps": 238.13,
+    "r1_per_video_C": {
+      "reference": 5344,
+      "sample": 5634,
+      "Johnny": 4996,
+      "FourPeople": 3870
+    },
+    "r2_per_video_C": {
+      "reference": 5344,
+      "sample": 5634,
+      "Johnny": 4996,
+      "FourPeople": 3870
+    },
+    "per_video_identical_across_rounds": true,
+    "mean_formula": "(5344+5634+4996+3870)/4=4961",
+    "same_gops": "两轮均 gops=3（共享缓存 reference/sample/Johnny/FourPeople 各 g0..g2）",
+    "header_both_rounds": "两轮 Baseline 均 18B per_gop_energy 带外计入线字节（header_in_common=False）",
+    "A_tier_both": "两轮 A 档 k=0 个体通道 0 字节、common 全量计字节，口径一致",
+    "transform_both": "两轮 Baseline 均 pack3(3bit) + zlib level6，口径一致"
+  },
+  "reproduction_from_3gop_cache": {
+    "reference": {
+      "zlib6_C_mean": 5344.0,
+      "raw_C_mean": 6354.0,
+      "per_gop": [
+        {
+          "raw": 6354,
+          "zlib6": 5296,
+          "wire_zlib6": 5296
+        },
+        {
+          "raw": 6354,
+          "zlib6": 5362,
+          "wire_zlib6": 5362
+        },
+        {
+          "raw": 6354,
+          "zlib6": 5374,
+          "wire_zlib6": 5374
+        }
+      ]
+    },
+    "sample": {
+      "zlib6_C_mean": 5633.67,
+      "raw_C_mean": 6354.0,
+      "per_gop": [
+        {
+          "raw": 6354,
+          "zlib6": 5651,
+          "wire_zlib6": 5651
+        },
+        {
+          "raw": 6354,
+          "zlib6": 5631,
+          "wire_zlib6": 5631
+        },
+        {
+          "raw": 6354,
+          "zlib6": 5619,
+          "wire_zlib6": 5619
+        }
+      ]
+    },
+    "Johnny": {
+      "zlib6_C_mean": 4996.33,
+      "raw_C_mean": 6354.0,
+      "per_gop": [
+        {
+          "raw": 6354,
+          "zlib6": 4609,
+          "wire_zlib6": 4609
+        },
+        {
+          "raw": 6354,
+          "zlib6": 5146,
+          "wire_zlib6": 5146
+        },
+        {
+          "raw": 6354,
+          "zlib6": 5234,
+          "wire_zlib6": 5234
+        }
+      ]
+    },
+    "FourPeople": {
+      "zlib6_C_mean": 3870.0,
+      "raw_C_mean": 6354.0,
+      "per_gop": [
+        {
+          "raw": 6354,
+          "zlib6": 3770,
+          "wire_zlib6": 3770
+        },
+        {
+          "raw": 6354,
+          "zlib6": 3920,
+          "wire_zlib6": 3920
+        },
+        {
+          "raw": 6354,
+          "zlib6": 3920,
+          "wire_zlib6": 3920
+        }
+      ]
+    }
+  },
+  "authoritative_three_column_full_real_gops": {
+    "reference": {
+      "n_gop": 4,
+      "raw_uncompressed_B": 6354.0,
+      "raw_uncompressed_kbps": 304.99,
+      "zlib6_B": 5351.25,
+      "zlib6_kbps": 256.86,
+      "td_zstd_B": 4666.0,
+      "td_zstd_kbps": 223.97,
+      "header_included": true
+    },
+    "sample": {
+      "n_gop": 33,
+      "raw_uncompressed_B": 6354.0,
+      "raw_uncompressed_kbps": 304.99,
+      "zlib6_B": 5610.85,
+      "zlib6_kbps": 269.32,
+      "td_zstd_B": 5636.76,
+      "td_zstd_kbps": 270.56,
+      "header_included": true
+    },
+    "Johnny": {
+      "n_gop": 16,
+      "raw_uncompressed_B": 6354.0,
+      "raw_uncompressed_kbps": 304.99,
+      "zlib6_B": 4947.19,
+      "zlib6_kbps": 237.47,
+      "td_zstd_B": 4440.62,
+      "td_zstd_kbps": 213.15,
+      "header_included": true
+    },
+    "FourPeople": {
+      "n_gop": 76,
+      "raw_uncompressed_B": 6354.0,
+      "raw_uncompressed_kbps": 304.99,
+      "zlib6_B": 4503.49,
+      "zlib6_kbps": 216.17,
+      "td_zstd_B": 3987.34,
+      "td_zstd_kbps": 191.39,
+      "header_included": true
+    }
+  },
+  "three_column_definition": {
+    "raw_uncompressed": "pack3(3bit) common + pack3 individual(k 保留通道) + 18B 头，无熵编码",
+    "zlib6": "pack3 common/individual 分别 zlib level6 + 18B 头带外计入",
+    "td_zstd": "common byte + individual 时域差分 uint8 + zstd level6 + 18B 头（best scheme）",
+    "header_included": "三栏均把 18B per_gop_energy 头计入线字节（统一口径）",
+    "authoritative_source": "直接从 4 视频原始文件现编现量化的全部真实不重复 GOP"
+  }
+}

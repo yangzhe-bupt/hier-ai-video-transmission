@@ -1,0 +1,253 @@
+{
+  "created_at": "2026-12-14",
+  "smoke": false,
+  "scheme_new": "TemporalZigZag_U8_Zstd",
+  "scheme_old": "TemporalDelta_U8_Zstd",
+  "model": "Model A (mst_trained.pt, b77d15ca)",
+  "quant": "uniform step=2/(2^bits-1); 3bit equivalent to packets.quantize",
+  "videos": [
+    "reference",
+    "sample",
+    "Johnny",
+    "FourPeople"
+  ],
+  "gops_per_video": 10,
+  "bit_exact_all": true,
+  "by_bits": {
+    "3": {
+      "raw_bytes_mean": 143616.0,
+      "compressed_bytes_mean": 52692.2,
+      "savings_pct_mean": 62.65,
+      "equivalent_kbps_mean": 302.93,
+      "cd_ms_per_gop_mean": 3.127,
+      "all_bit_exact": true
+    },
+    "4": {
+      "raw_bytes_mean": 143616.0,
+      "compressed_bytes_mean": 73480.8,
+      "savings_pct_mean": 48.04,
+      "equivalent_kbps_mean": 421.42,
+      "cd_ms_per_gop_mean": 3.115,
+      "all_bit_exact": true
+    },
+    "5": {
+      "raw_bytes_mean": 143616.0,
+      "compressed_bytes_mean": 98020.8,
+      "savings_pct_mean": 31.1,
+      "equivalent_kbps_mean": 558.76,
+      "cd_ms_per_gop_mean": 3.405,
+      "all_bit_exact": true
+    },
+    "6": {
+      "raw_bytes_mean": 143616.0,
+      "compressed_bytes_mean": 124569.0,
+      "savings_pct_mean": 13.0,
+      "equivalent_kbps_mean": 705.6,
+      "cd_ms_per_gop_mean": 3.831,
+      "all_bit_exact": true
+    }
+  },
+  "per_video": {
+    "reference": {
+      "gops": 4,
+      "encode_s": 0.823
+    },
+    "sample": {
+      "gops": 10,
+      "encode_s": 1.993
+    },
+    "Johnny": {
+      "gops": 10,
+      "encode_s": 1.941
+    },
+    "FourPeople": {
+      "gops": 10,
+      "encode_s": 1.902
+    }
+  },
+  "rows": [
+    {
+      "video": "reference",
+      "bits": 3,
+      "gops": 4,
+      "raw_bytes": 67584,
+      "compressed_bytes": 27781,
+      "savings_pct": 58.89,
+      "equivalent_kbps": 333.37,
+      "compress_decompress_ms_per_gop": 3.521,
+      "bit_exact": true
+    },
+    {
+      "video": "reference",
+      "bits": 4,
+      "gops": 4,
+      "raw_bytes": 67584,
+      "compressed_bytes": 38175,
+      "savings_pct": 43.51,
+      "equivalent_kbps": 458.1,
+      "compress_decompress_ms_per_gop": 3.289,
+      "bit_exact": true
+    },
+    {
+      "video": "reference",
+      "bits": 5,
+      "gops": 4,
+      "raw_bytes": 67584,
+      "compressed_bytes": 49034,
+      "savings_pct": 27.45,
+      "equivalent_kbps": 588.41,
+      "compress_decompress_ms_per_gop": 3.43,
+      "bit_exact": true
+    },
+    {
+      "video": "reference",
+      "bits": 6,
+      "gops": 4,
+      "raw_bytes": 67584,
+      "compressed_bytes": 59815,
+      "savings_pct": 11.5,
+      "equivalent_kbps": 717.78,
+      "compress_decompress_ms_per_gop": 3.473,
+      "bit_exact": true
+    },
+    {
+      "video": "sample",
+      "bits": 3,
+      "gops": 10,
+      "raw_bytes": 168960,
+      "compressed_bytes": 73131,
+      "savings_pct": 56.72,
+      "equivalent_kbps": 351.03,
+      "compress_decompress_ms_per_gop": 3.012,
+      "bit_exact": true
+    },
+    {
+      "video": "sample",
+      "bits": 4,
+      "gops": 10,
+      "raw_bytes": 168960,
+      "compressed_bytes": 100278,
+      "savings_pct": 40.65,
+      "equivalent_kbps": 481.33,
+      "compress_decompress_ms_per_gop": 3.169,
+      "bit_exact": true
+    },
+    {
+      "video": "sample",
+      "bits": 5,
+      "gops": 10,
+      "raw_bytes": 168960,
+      "compressed_bytes": 127734,
+      "savings_pct": 24.4,
+      "equivalent_kbps": 613.12,
+      "compress_decompress_ms_per_gop": 3.475,
+      "bit_exact": true
+    },
+    {
+      "video": "sample",
+      "bits": 6,
+      "gops": 10,
+      "raw_bytes": 168960,
+      "compressed_bytes": 154469,
+      "savings_pct": 8.58,
+      "equivalent_kbps": 741.45,
+      "compress_decompress_ms_per_gop": 5.24,
+      "bit_exact": true
+    },
+    {
+      "video": "Johnny",
+      "bits": 3,
+      "gops": 10,
+      "raw_bytes": 168960,
+      "compressed_bytes": 63791,
+      "savings_pct": 62.24,
+      "equivalent_kbps": 306.2,
+      "compress_decompress_ms_per_gop": 3.349,
+      "bit_exact": true
+    },
+    {
+      "video": "Johnny",
+      "bits": 4,
+      "gops": 10,
+      "raw_bytes": 168960,
+      "compressed_bytes": 86734,
+      "savings_pct": 48.67,
+      "equivalent_kbps": 416.32,
+      "compress_decompress_ms_per_gop": 3.095,
+      "bit_exact": true
+    },
+    {
+      "video": "Johnny",
+      "bits": 5,
+      "gops": 10,
+      "raw_bytes": 168960,
+      "compressed_bytes": 119065,
+      "savings_pct": 29.53,
+      "equivalent_kbps": 571.51,
+      "compress_decompress_ms_per_gop": 3.554,
+      "bit_exact": true
+    },
+    {
+      "video": "Johnny",
+      "bits": 6,
+      "gops": 10,
+      "raw_bytes": 168960,
+      "compressed_bytes": 150940,
+      "savings_pct": 10.67,
+      "equivalent_kbps": 724.51,
+      "compress_decompress_ms_per_gop": 3.411,
+      "bit_exact": true
+    },
+    {
+      "video": "FourPeople",
+      "bits": 3,
+      "gops": 10,
+      "raw_bytes": 168960,
+      "compressed_bytes": 46066,
+      "savings_pct": 72.74,
+      "equivalent_kbps": 221.12,
+      "compress_decompress_ms_per_gop": 2.624,
+      "bit_exact": true
+    },
+    {
+      "video": "FourPeople",
+      "bits": 4,
+      "gops": 10,
+      "raw_bytes": 168960,
+      "compressed_bytes": 68736,
+      "savings_pct": 59.32,
+      "equivalent_kbps": 329.93,
+      "compress_decompress_ms_per_gop": 2.906,
+      "bit_exact": true
+    },
+    {
+      "video": "FourPeople",
+      "bits": 5,
+      "gops": 10,
+      "raw_bytes": 168960,
+      "compressed_bytes": 96250,
+      "savings_pct": 43.03,
+      "equivalent_kbps": 462.0,
+      "compress_decompress_ms_per_gop": 3.162,
+      "bit_exact": true
+    },
+    {
+      "video": "FourPeople",
+      "bits": 6,
+      "gops": 10,
+      "raw_bytes": 168960,
+      "compressed_bytes": 133052,
+      "savings_pct": 21.25,
+      "equivalent_kbps": 638.65,
+      "compress_decompress_ms_per_gop": 3.198,
+      "bit_exact": true
+    }
+  ],
+  "cmp_3bit": {
+    "new_zigzag_bytes_mean": 6199.1,
+    "old_mod8_bytes_mean": 4620.4,
+    "new_smaller": false,
+    "delta_bytes": 1578.6
+  },
+  "note": "4/5/6bit 为提前适配，Model A 未在这些位宽训练，不代表可交付画质；LPIPS=NA"
+}

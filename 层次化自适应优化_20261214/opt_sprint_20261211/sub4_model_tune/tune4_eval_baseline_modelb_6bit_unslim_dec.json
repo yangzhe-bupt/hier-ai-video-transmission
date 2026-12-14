@@ -1,0 +1,14 @@
+{
+  "tag": "baseline_modelb_6bit_unslim_dec",
+  "device": "CPU",
+  "results": {
+    "Johnny": {
+      "psnr": 40.0401,
+      "ssim": 0.97701
+    },
+    "FourPeople": {
+      "psnr": 41.0711,
+      "ssim": 0.98298
+    }
+  }
+}

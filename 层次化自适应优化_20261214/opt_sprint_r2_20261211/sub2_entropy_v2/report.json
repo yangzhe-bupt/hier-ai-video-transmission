@@ -1,0 +1,2262 @@
+{
+  "evidence_kind": "sub2_entropy_v2_lossless_entropy",
+  "status": "OFFLINE_ONLY",
+  "goal": "零画质损失的码率优化（非画质提升）",
+  "model": "PING_LAN_TRAINED_20261201_moe_3bit",
+  "checkpoint_sha256": "b77d15cafdc65bf1b2dbfa1b073ab0422643a5416284591caeae384fd9cc4224",
+  "feature_cache": "E:\\PING_6G_AI_Codec_20261209\\opt_sprint_20261211\\sub1_quant\\feature_cache.pt",
+  "videos": [
+    "reference",
+    "sample",
+    "Johnny",
+    "FourPeople"
+  ],
+  "video_roles": {
+    "reference": "train_tune",
+    "sample": "train_tune",
+    "Johnny": "holdout",
+    "FourPeople": "holdout"
+  },
+  "forbidden_video": "check.mp4 (与 reference_original.mp4 同 SHA256，已剔除)",
+  "gops": 3,
+  "bits": 3,
+  "tiers": {
+    "A": 0,
+    "B25": 36,
+    "B50": 72,
+    "C": 144
+  },
+  "kbps_formula": "bytes_per_gop * 8 * 24 / 4 / 1000 (4 帧/GOP, 24fps)",
+  "header": "18B per_gop_energy 位图头；方案1-4 带外直传，方案5 并入压缩流",
+  "gate": {
+    "bit_exact_required": true,
+    "compress_decompress_ms_lt": 3.0
+  },
+  "timing_note": "每 GOP 压缩+解压耗时为 reps 次均值：zlib=10/zstd=6/lzma=2；CPU 并发阶段，绝对值仅供相对比较",
+  "lpips": "NA (环境缺失，未伪造)",
+  "notes": [
+    "所有方案对 3bit 量化码做双射变换+无损压缩，解压逐位一致，0.0000 dB 画质损失",
+    "缺失通道按约定 order 截断，反量化填中性 0.0（非量化码 0）",
+    "bits=4/5 未在本模型训练，本实验不涉及，不可交付",
+    "TemporalDelta: delta[0]=c[0], delta[t]=(c[t]-c[t-1])%8；CF 布局(1,k,4,4,4) 通道优先转置",
+    "SpatialDelta: common 每行 8x8 内相邻像素 mod8 差分"
+  ],
+  "wrapper_api": {
+    "compress": "compress_gop(codes_common, codes_ind, header_bytes, order, scheme=DEFAULT_SCHEME) -> bytes",
+    "decompress": "decompress_gop(blob) -> (codes_common, codes_ind, header_bytes, order)",
+    "default_scheme": "TemporalDelta_U8_Zstd",
+    "recommended_scheme": "TemporalDelta_U8_Zstd",
+    "public_api_roundtrip_verified": "4 videos x 3 GOP x 4 tiers, codes_common/codes_ind/header_bytes/order all bit-exact=True",
+    "header_bytes_note": "18B bitmap carried in blob metadata; production can strip if scheme/order agreed out-of-band"
+  },
+  "schemes": {
+    "Baseline_Packed_Zlib": {
+      "A": {
+        "bytes": 2285,
+        "kbps": 109.68,
+        "compress_decompress_ms": 1.2058,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 2053,
+            "kbps": 98.54,
+            "ms": 1.1974,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 2184,
+            "kbps": 104.83,
+            "ms": 1.373,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 2606,
+            "kbps": 125.09,
+            "ms": 1.1422,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2297,
+            "kbps": 110.26,
+            "ms": 1.1104,
+            "bit_exact": true
+          }
+        }
+      },
+      "B25": {
+        "bytes": 2979,
+        "kbps": 142.99,
+        "compress_decompress_ms": 1.6446,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 2893,
+            "kbps": 138.86,
+            "ms": 1.61,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 3059,
+            "kbps": 146.83,
+            "ms": 1.8057,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3223,
+            "kbps": 154.7,
+            "ms": 1.5528,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2739,
+            "kbps": 131.47,
+            "ms": 1.61,
+            "bit_exact": true
+          }
+        }
+      },
+      "B50": {
+        "bytes": 3642,
+        "kbps": 174.82,
+        "compress_decompress_ms": 1.884,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 3706,
+            "kbps": 177.89,
+            "ms": 1.9323,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 3917,
+            "kbps": 188.02,
+            "ms": 1.8935,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3826,
+            "kbps": 183.65,
+            "ms": 1.9985,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3118,
+            "kbps": 149.66,
+            "ms": 1.7115,
+            "bit_exact": true
+          }
+        }
+      },
+      "C": {
+        "bytes": 4961,
+        "kbps": 238.13,
+        "compress_decompress_ms": 2.2977,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 5344,
+            "kbps": 256.51,
+            "ms": 2.2153,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 5634,
+            "kbps": 270.43,
+            "ms": 2.2067,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 4996,
+            "kbps": 239.81,
+            "ms": 2.418,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3870,
+            "kbps": 185.76,
+            "ms": 2.3507,
+            "bit_exact": true
+          }
+        }
+      },
+      "_summary": {
+        "bit_exact_all": true,
+        "max_ms_across_tiers": 2.2977,
+        "gate_pass": true,
+        "savings_vs_baseline_bytes": {
+          "A": 0,
+          "B25": 0,
+          "B50": 0,
+          "C": 0
+        },
+        "savings_vs_baseline_pct": {
+          "A": 0.0,
+          "B25": 0.0,
+          "B50": 0.0,
+          "C": 0.0
+        }
+      }
+    },
+    "ByteAligned_Zlib6": {
+      "A": {
+        "bytes": 2184,
+        "kbps": 104.83,
+        "compress_decompress_ms": 1.6392,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 1926,
+            "kbps": 92.45,
+            "ms": 1.6566,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 2034,
+            "kbps": 97.63,
+            "ms": 1.5381,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 2566,
+            "kbps": 123.17,
+            "ms": 1.6188,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2211,
+            "kbps": 106.13,
+            "ms": 1.7432,
+            "bit_exact": true
+          }
+        }
+      },
+      "B25": {
+        "bytes": 2926,
+        "kbps": 140.45,
+        "compress_decompress_ms": 1.8668,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 2806,
+            "kbps": 134.69,
+            "ms": 1.9874,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 3006,
+            "kbps": 144.29,
+            "ms": 1.7427,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3217,
+            "kbps": 154.42,
+            "ms": 1.7563,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2674,
+            "kbps": 128.35,
+            "ms": 1.9809,
+            "bit_exact": true
+          }
+        }
+      },
+      "B50": {
+        "bytes": 3662,
+        "kbps": 175.78,
+        "compress_decompress_ms": 2.037,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 3686,
+            "kbps": 176.93,
+            "ms": 2.2721,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 3980,
+            "kbps": 191.04,
+            "ms": 2.0397,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3892,
+            "kbps": 186.82,
+            "ms": 1.9004,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3089,
+            "kbps": 148.27,
+            "ms": 1.9357,
+            "bit_exact": true
+          }
+        }
+      },
+      "C": {
+        "bytes": 5125,
+        "kbps": 246.0,
+        "compress_decompress_ms": 2.5337,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 5468,
+            "kbps": 262.46,
+            "ms": 2.9693,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 5946,
+            "kbps": 285.41,
+            "ms": 2.5713,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 5189,
+            "kbps": 249.07,
+            "ms": 2.2894,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3898,
+            "kbps": 187.1,
+            "ms": 2.3048,
+            "bit_exact": true
+          }
+        }
+      },
+      "_summary": {
+        "bit_exact_all": true,
+        "max_ms_across_tiers": 2.5337,
+        "gate_pass": true,
+        "savings_vs_baseline_bytes": {
+          "A": 101,
+          "B25": 53,
+          "B50": -20,
+          "C": -164
+        },
+        "savings_vs_baseline_pct": {
+          "A": 4.42,
+          "B25": 1.78,
+          "B50": -0.55,
+          "C": -3.31
+        }
+      }
+    },
+    "ByteAligned_Zlib9": {
+      "A": {
+        "bytes": 2174,
+        "kbps": 104.35,
+        "compress_decompress_ms": 3.1804,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 1903,
+            "kbps": 91.34,
+            "ms": 4.2345,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 2021,
+            "kbps": 97.01,
+            "ms": 2.8932,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 2569,
+            "kbps": 123.31,
+            "ms": 2.1617,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2201,
+            "kbps": 105.65,
+            "ms": 3.4323,
+            "bit_exact": true
+          }
+        }
+      },
+      "B25": {
+        "bytes": 2915,
+        "kbps": 139.92,
+        "compress_decompress_ms": 3.3946,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 2783,
+            "kbps": 133.58,
+            "ms": 4.5642,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 2994,
+            "kbps": 143.71,
+            "ms": 3.1805,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3221,
+            "kbps": 154.61,
+            "ms": 2.3684,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2662,
+            "kbps": 127.78,
+            "ms": 3.4653,
+            "bit_exact": true
+          }
+        }
+      },
+      "B50": {
+        "bytes": 3650,
+        "kbps": 175.2,
+        "compress_decompress_ms": 3.6383,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 3663,
+            "kbps": 175.82,
+            "ms": 4.9582,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 3967,
+            "kbps": 190.42,
+            "ms": 3.4598,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3896,
+            "kbps": 187.01,
+            "ms": 2.4505,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3074,
+            "kbps": 147.55,
+            "ms": 3.6845,
+            "bit_exact": true
+          }
+        }
+      },
+      "C": {
+        "bytes": 5112,
+        "kbps": 245.38,
+        "compress_decompress_ms": 4.0954,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 5445,
+            "kbps": 261.36,
+            "ms": 5.5205,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 5934,
+            "kbps": 284.83,
+            "ms": 3.7546,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 5192,
+            "kbps": 249.22,
+            "ms": 3.0346,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3879,
+            "kbps": 186.19,
+            "ms": 4.0719,
+            "bit_exact": true
+          }
+        }
+      },
+      "_summary": {
+        "bit_exact_all": true,
+        "max_ms_across_tiers": 4.0954,
+        "gate_pass": false,
+        "savings_vs_baseline_bytes": {
+          "A": 111,
+          "B25": 64,
+          "B50": -8,
+          "C": -151
+        },
+        "savings_vs_baseline_pct": {
+          "A": 4.86,
+          "B25": 2.15,
+          "B50": -0.22,
+          "C": -3.04
+        }
+      }
+    },
+    "ByteAligned_Zstd6": {
+      "A": {
+        "bytes": 2179,
+        "kbps": 104.59,
+        "compress_decompress_ms": 0.3768,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 1932,
+            "kbps": 92.74,
+            "ms": 0.3705,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 2044,
+            "kbps": 98.11,
+            "ms": 0.3367,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 2529,
+            "kbps": 121.39,
+            "ms": 0.3331,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2212,
+            "kbps": 106.18,
+            "ms": 0.467,
+            "bit_exact": true
+          }
+        }
+      },
+      "B25": {
+        "bytes": 2867,
+        "kbps": 137.62,
+        "compress_decompress_ms": 0.4223,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 2779,
+            "kbps": 133.39,
+            "ms": 0.4211,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 2985,
+            "kbps": 143.28,
+            "ms": 0.3838,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3081,
+            "kbps": 147.89,
+            "ms": 0.4136,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2621,
+            "kbps": 125.81,
+            "ms": 0.4705,
+            "bit_exact": true
+          }
+        }
+      },
+      "B50": {
+        "bytes": 3535,
+        "kbps": 169.68,
+        "compress_decompress_ms": 0.507,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 3625,
+            "kbps": 174.0,
+            "ms": 0.6284,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 3920,
+            "kbps": 188.16,
+            "ms": 0.4718,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3631,
+            "kbps": 174.29,
+            "ms": 0.4277,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2963,
+            "kbps": 142.22,
+            "ms": 0.5002,
+            "bit_exact": true
+          }
+        }
+      },
+      "C": {
+        "bytes": 4866,
+        "kbps": 233.57,
+        "compress_decompress_ms": 0.7643,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 5326,
+            "kbps": 255.65,
+            "ms": 0.8897,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 5832,
+            "kbps": 279.94,
+            "ms": 0.7201,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 4672,
+            "kbps": 224.26,
+            "ms": 0.7433,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3635,
+            "kbps": 174.48,
+            "ms": 0.7042,
+            "bit_exact": true
+          }
+        }
+      },
+      "_summary": {
+        "bit_exact_all": true,
+        "max_ms_across_tiers": 0.7643,
+        "gate_pass": true,
+        "savings_vs_baseline_bytes": {
+          "A": 106,
+          "B25": 112,
+          "B50": 107,
+          "C": 95
+        },
+        "savings_vs_baseline_pct": {
+          "A": 4.64,
+          "B25": 3.76,
+          "B50": 2.94,
+          "C": 1.91
+        }
+      }
+    },
+    "ByteAligned_Zstd12": {
+      "A": {
+        "bytes": 2037,
+        "kbps": 97.78,
+        "compress_decompress_ms": 2.2361,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 1817,
+            "kbps": 87.22,
+            "ms": 2.4112,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 1921,
+            "kbps": 92.21,
+            "ms": 2.0534,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 2352,
+            "kbps": 112.9,
+            "ms": 1.9178,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2059,
+            "kbps": 98.83,
+            "ms": 2.5619,
+            "bit_exact": true
+          }
+        }
+      },
+      "B25": {
+        "bytes": 2605,
+        "kbps": 125.04,
+        "compress_decompress_ms": 2.4621,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 2526,
+            "kbps": 121.25,
+            "ms": 2.6683,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 2707,
+            "kbps": 129.94,
+            "ms": 2.1989,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 2806,
+            "kbps": 134.69,
+            "ms": 2.1599,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2383,
+            "kbps": 114.38,
+            "ms": 2.8213,
+            "bit_exact": true
+          }
+        }
+      },
+      "B50": {
+        "bytes": 3139,
+        "kbps": 150.67,
+        "compress_decompress_ms": 2.899,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 3146,
+            "kbps": 151.01,
+            "ms": 3.2139,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 3497,
+            "kbps": 167.86,
+            "ms": 2.5138,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3253,
+            "kbps": 156.14,
+            "ms": 2.6469,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2662,
+            "kbps": 127.78,
+            "ms": 3.2213,
+            "bit_exact": true
+          }
+        }
+      },
+      "C": {
+        "bytes": 4295,
+        "kbps": 206.16,
+        "compress_decompress_ms": 3.814,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 4541,
+            "kbps": 217.97,
+            "ms": 4.1852,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 5246,
+            "kbps": 251.81,
+            "ms": 3.6721,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 4125,
+            "kbps": 198.0,
+            "ms": 3.5316,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3268,
+            "kbps": 156.86,
+            "ms": 3.8673,
+            "bit_exact": true
+          }
+        }
+      },
+      "_summary": {
+        "bit_exact_all": true,
+        "max_ms_across_tiers": 3.814,
+        "gate_pass": false,
+        "savings_vs_baseline_bytes": {
+          "A": 248,
+          "B25": 374,
+          "B50": 503,
+          "C": 666
+        },
+        "savings_vs_baseline_pct": {
+          "A": 10.85,
+          "B25": 12.55,
+          "B50": 13.81,
+          "C": 13.42
+        }
+      }
+    },
+    "TemporalDelta_U8_Zlib": {
+      "A": {
+        "bytes": 2184,
+        "kbps": 104.83,
+        "compress_decompress_ms": 1.6733,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 1926,
+            "kbps": 92.45,
+            "ms": 1.7104,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 2034,
+            "kbps": 97.63,
+            "ms": 1.5256,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 2566,
+            "kbps": 123.17,
+            "ms": 1.6235,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2211,
+            "kbps": 106.13,
+            "ms": 1.8339,
+            "bit_exact": true
+          }
+        }
+      },
+      "B25": {
+        "bytes": 2825,
+        "kbps": 135.6,
+        "compress_decompress_ms": 1.9989,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 2648,
+            "kbps": 127.1,
+            "ms": 2.222,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 2973,
+            "kbps": 142.7,
+            "ms": 1.8616,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3064,
+            "kbps": 147.07,
+            "ms": 1.8711,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2616,
+            "kbps": 125.57,
+            "ms": 2.0407,
+            "bit_exact": true
+          }
+        }
+      },
+      "B50": {
+        "bytes": 3435,
+        "kbps": 164.88,
+        "compress_decompress_ms": 2.2617,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 3334,
+            "kbps": 160.03,
+            "ms": 2.7343,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 3887,
+            "kbps": 186.58,
+            "ms": 2.1439,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3545,
+            "kbps": 170.16,
+            "ms": 2.0382,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2974,
+            "kbps": 142.75,
+            "ms": 2.1303,
+            "bit_exact": true
+          }
+        }
+      },
+      "C": {
+        "bytes": 4624,
+        "kbps": 221.95,
+        "compress_decompress_ms": 2.8429,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 4679,
+            "kbps": 224.59,
+            "ms": 3.5887,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 5693,
+            "kbps": 273.26,
+            "ms": 3.0108,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 4459,
+            "kbps": 214.03,
+            "ms": 2.4532,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3664,
+            "kbps": 175.87,
+            "ms": 2.3191,
+            "bit_exact": true
+          }
+        }
+      },
+      "_summary": {
+        "bit_exact_all": true,
+        "max_ms_across_tiers": 2.8429,
+        "gate_pass": true,
+        "savings_vs_baseline_bytes": {
+          "A": 101,
+          "B25": 154,
+          "B50": 207,
+          "C": 337
+        },
+        "savings_vs_baseline_pct": {
+          "A": 4.42,
+          "B25": 5.17,
+          "B50": 5.68,
+          "C": 6.79
+        }
+      }
+    },
+    "TemporalDelta_CF_Zlib": {
+      "A": {
+        "bytes": 2184,
+        "kbps": 104.83,
+        "compress_decompress_ms": 1.6893,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 1926,
+            "kbps": 92.45,
+            "ms": 1.7242,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 2034,
+            "kbps": 97.63,
+            "ms": 1.5165,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 2566,
+            "kbps": 123.17,
+            "ms": 1.6279,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2211,
+            "kbps": 106.13,
+            "ms": 1.8886,
+            "bit_exact": true
+          }
+        }
+      },
+      "B25": {
+        "bytes": 2893,
+        "kbps": 138.86,
+        "compress_decompress_ms": 1.9931,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 2716,
+            "kbps": 130.37,
+            "ms": 2.2181,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 3023,
+            "kbps": 145.1,
+            "ms": 1.8451,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3143,
+            "kbps": 150.86,
+            "ms": 1.894,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2692,
+            "kbps": 129.22,
+            "ms": 2.0151,
+            "bit_exact": true
+          }
+        }
+      },
+      "B50": {
+        "bytes": 3576,
+        "kbps": 171.65,
+        "compress_decompress_ms": 2.2582,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 3470,
+            "kbps": 166.56,
+            "ms": 2.5354,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 3994,
+            "kbps": 191.71,
+            "ms": 2.1993,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3710,
+            "kbps": 178.08,
+            "ms": 2.1054,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3130,
+            "kbps": 150.24,
+            "ms": 2.1926,
+            "bit_exact": true
+          }
+        }
+      },
+      "C": {
+        "bytes": 4894,
+        "kbps": 234.91,
+        "compress_decompress_ms": 2.9029,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 4935,
+            "kbps": 236.88,
+            "ms": 3.6253,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 5899,
+            "kbps": 283.15,
+            "ms": 3.0111,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 4782,
+            "kbps": 229.54,
+            "ms": 2.6492,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3962,
+            "kbps": 190.18,
+            "ms": 2.3261,
+            "bit_exact": true
+          }
+        }
+      },
+      "_summary": {
+        "bit_exact_all": true,
+        "max_ms_across_tiers": 2.9029,
+        "gate_pass": true,
+        "savings_vs_baseline_bytes": {
+          "A": 101,
+          "B25": 86,
+          "B50": 66,
+          "C": 67
+        },
+        "savings_vs_baseline_pct": {
+          "A": 4.42,
+          "B25": 2.89,
+          "B50": 1.81,
+          "C": 1.35
+        }
+      }
+    },
+    "TemporalDelta_U8_Zstd": {
+      "A": {
+        "bytes": 2179,
+        "kbps": 104.59,
+        "compress_decompress_ms": 0.3559,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 1932,
+            "kbps": 92.74,
+            "ms": 0.3666,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 2044,
+            "kbps": 98.11,
+            "ms": 0.3923,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 2529,
+            "kbps": 121.39,
+            "ms": 0.3154,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2212,
+            "kbps": 106.18,
+            "ms": 0.3492,
+            "bit_exact": true
+          }
+        }
+      },
+      "B25": {
+        "bytes": 2824,
+        "kbps": 135.55,
+        "compress_decompress_ms": 0.4392,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 2657,
+            "kbps": 127.54,
+            "ms": 0.4845,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 2953,
+            "kbps": 141.74,
+            "ms": 0.3981,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3045,
+            "kbps": 146.16,
+            "ms": 0.4118,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2640,
+            "kbps": 126.72,
+            "ms": 0.4623,
+            "bit_exact": true
+          }
+        }
+      },
+      "B50": {
+        "bytes": 3422,
+        "kbps": 164.26,
+        "compress_decompress_ms": 0.5577,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 3336,
+            "kbps": 160.13,
+            "ms": 0.6485,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 3833,
+            "kbps": 183.98,
+            "ms": 0.6154,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3523,
+            "kbps": 169.1,
+            "ms": 0.4595,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2997,
+            "kbps": 143.86,
+            "ms": 0.5072,
+            "bit_exact": true
+          }
+        }
+      },
+      "C": {
+        "bytes": 4593,
+        "kbps": 220.46,
+        "compress_decompress_ms": 0.8672,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 4663,
+            "kbps": 223.82,
+            "ms": 1.0062,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 5585,
+            "kbps": 268.08,
+            "ms": 0.9421,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 4443,
+            "kbps": 213.26,
+            "ms": 0.8457,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3681,
+            "kbps": 176.69,
+            "ms": 0.6749,
+            "bit_exact": true
+          }
+        }
+      },
+      "_summary": {
+        "bit_exact_all": true,
+        "max_ms_across_tiers": 0.8672,
+        "gate_pass": true,
+        "savings_vs_baseline_bytes": {
+          "A": 106,
+          "B25": 155,
+          "B50": 220,
+          "C": 368
+        },
+        "savings_vs_baseline_pct": {
+          "A": 4.64,
+          "B25": 5.2,
+          "B50": 6.04,
+          "C": 7.42
+        }
+      }
+    },
+    "TemporalDelta_CF_Zstd": {
+      "A": {
+        "bytes": 2179,
+        "kbps": 104.59,
+        "compress_decompress_ms": 0.3753,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 1932,
+            "kbps": 92.74,
+            "ms": 0.3764,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 2044,
+            "kbps": 98.11,
+            "ms": 0.3681,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 2529,
+            "kbps": 121.39,
+            "ms": 0.3915,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2212,
+            "kbps": 106.18,
+            "ms": 0.365,
+            "bit_exact": true
+          }
+        }
+      },
+      "B25": {
+        "bytes": 2877,
+        "kbps": 138.1,
+        "compress_decompress_ms": 0.4739,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 2717,
+            "kbps": 130.42,
+            "ms": 0.5364,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 2988,
+            "kbps": 143.42,
+            "ms": 0.4003,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3108,
+            "kbps": 149.18,
+            "ms": 0.3767,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2695,
+            "kbps": 129.36,
+            "ms": 0.5823,
+            "bit_exact": true
+          }
+        }
+      },
+      "B50": {
+        "bytes": 3535,
+        "kbps": 169.68,
+        "compress_decompress_ms": 0.6706,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 3457,
+            "kbps": 165.94,
+            "ms": 0.805,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 3914,
+            "kbps": 187.87,
+            "ms": 0.6412,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3655,
+            "kbps": 175.44,
+            "ms": 0.5002,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3115,
+            "kbps": 149.52,
+            "ms": 0.7359,
+            "bit_exact": true
+          }
+        }
+      },
+      "C": {
+        "bytes": 4822,
+        "kbps": 231.46,
+        "compress_decompress_ms": 0.9319,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 4895,
+            "kbps": 234.96,
+            "ms": 1.0745,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 5749,
+            "kbps": 275.95,
+            "ms": 1.0866,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 4721,
+            "kbps": 226.61,
+            "ms": 0.7141,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3921,
+            "kbps": 188.21,
+            "ms": 0.8524,
+            "bit_exact": true
+          }
+        }
+      },
+      "_summary": {
+        "bit_exact_all": true,
+        "max_ms_across_tiers": 0.9319,
+        "gate_pass": true,
+        "savings_vs_baseline_bytes": {
+          "A": 106,
+          "B25": 102,
+          "B50": 107,
+          "C": 139
+        },
+        "savings_vs_baseline_pct": {
+          "A": 4.64,
+          "B25": 3.42,
+          "B50": 2.94,
+          "C": 2.8
+        }
+      }
+    },
+    "TemporalDelta_U8_Lzma": {
+      "A": {
+        "bytes": 2104,
+        "kbps": 100.99,
+        "compress_decompress_ms": 9.3917,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 1862,
+            "kbps": 89.38,
+            "ms": 9.553,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 1953,
+            "kbps": 93.74,
+            "ms": 9.2419,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 2462,
+            "kbps": 118.18,
+            "ms": 8.6133,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2141,
+            "kbps": 102.77,
+            "ms": 10.1585,
+            "bit_exact": true
+          }
+        }
+      },
+      "B25": {
+        "bytes": 2816,
+        "kbps": 135.17,
+        "compress_decompress_ms": 15.3863,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 2650,
+            "kbps": 127.2,
+            "ms": 16.076,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 2946,
+            "kbps": 141.41,
+            "ms": 15.5379,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3041,
+            "kbps": 145.97,
+            "ms": 14.4905,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2626,
+            "kbps": 126.05,
+            "ms": 15.4411,
+            "bit_exact": true
+          }
+        }
+      },
+      "B50": {
+        "bytes": 3363,
+        "kbps": 161.42,
+        "compress_decompress_ms": 16.3423,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 3286,
+            "kbps": 157.73,
+            "ms": 17.1022,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 3774,
+            "kbps": 181.15,
+            "ms": 16.2572,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3454,
+            "kbps": 165.79,
+            "ms": 15.8963,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2938,
+            "kbps": 141.02,
+            "ms": 16.1134,
+            "bit_exact": true
+          }
+        }
+      },
+      "C": {
+        "bytes": 4378,
+        "kbps": 210.14,
+        "compress_decompress_ms": 19.3293,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 4433,
+            "kbps": 212.78,
+            "ms": 19.7097,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 5402,
+            "kbps": 259.3,
+            "ms": 17.9197,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 4191,
+            "kbps": 201.17,
+            "ms": 20.0695,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3485,
+            "kbps": 167.28,
+            "ms": 19.6183,
+            "bit_exact": true
+          }
+        }
+      },
+      "_summary": {
+        "bit_exact_all": true,
+        "max_ms_across_tiers": 19.3293,
+        "gate_pass": false,
+        "savings_vs_baseline_bytes": {
+          "A": 181,
+          "B25": 163,
+          "B50": 279,
+          "C": 583
+        },
+        "savings_vs_baseline_pct": {
+          "A": 7.92,
+          "B25": 5.47,
+          "B50": 7.66,
+          "C": 11.75
+        }
+      }
+    },
+    "TemporalDelta_CF_Lzma": {
+      "A": {
+        "bytes": 2104,
+        "kbps": 100.99,
+        "compress_decompress_ms": 9.345,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 1862,
+            "kbps": 89.38,
+            "ms": 10.3051,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 1953,
+            "kbps": 93.74,
+            "ms": 8.9455,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 2462,
+            "kbps": 118.18,
+            "ms": 8.8257,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2141,
+            "kbps": 102.77,
+            "ms": 9.3037,
+            "bit_exact": true
+          }
+        }
+      },
+      "B25": {
+        "bytes": 2859,
+        "kbps": 137.23,
+        "compress_decompress_ms": 15.8256,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 2699,
+            "kbps": 129.55,
+            "ms": 16.0654,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 3009,
+            "kbps": 144.43,
+            "ms": 16.5929,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3065,
+            "kbps": 147.12,
+            "ms": 15.0062,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2662,
+            "kbps": 127.78,
+            "ms": 15.638,
+            "bit_exact": true
+          }
+        }
+      },
+      "B50": {
+        "bytes": 3457,
+        "kbps": 165.94,
+        "compress_decompress_ms": 17.0661,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 3369,
+            "kbps": 161.71,
+            "ms": 17.6637,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 3910,
+            "kbps": 187.68,
+            "ms": 16.1343,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3533,
+            "kbps": 169.58,
+            "ms": 17.2322,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3015,
+            "kbps": 144.72,
+            "ms": 17.2342,
+            "bit_exact": true
+          }
+        }
+      },
+      "C": {
+        "bytes": 4595,
+        "kbps": 220.56,
+        "compress_decompress_ms": 19.7299,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 4651,
+            "kbps": 223.25,
+            "ms": 19.623,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 5642,
+            "kbps": 270.82,
+            "ms": 18.1043,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 4413,
+            "kbps": 211.82,
+            "ms": 20.583,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3675,
+            "kbps": 176.4,
+            "ms": 20.6094,
+            "bit_exact": true
+          }
+        }
+      },
+      "_summary": {
+        "bit_exact_all": true,
+        "max_ms_across_tiers": 19.7299,
+        "gate_pass": false,
+        "savings_vs_baseline_bytes": {
+          "A": 181,
+          "B25": 120,
+          "B50": 185,
+          "C": 366
+        },
+        "savings_vs_baseline_pct": {
+          "A": 7.92,
+          "B25": 4.03,
+          "B50": 5.08,
+          "C": 7.38
+        }
+      }
+    },
+    "SpatialDelta_Zlib": {
+      "A": {
+        "bytes": 2578,
+        "kbps": 123.74,
+        "compress_decompress_ms": 1.6388,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 2332,
+            "kbps": 111.94,
+            "ms": 1.7555,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 2390,
+            "kbps": 114.72,
+            "ms": 1.7902,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 2961,
+            "kbps": 142.13,
+            "ms": 1.3366,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2631,
+            "kbps": 126.29,
+            "ms": 1.673,
+            "bit_exact": true
+          }
+        }
+      },
+      "B25": {
+        "bytes": 3320,
+        "kbps": 159.36,
+        "compress_decompress_ms": 1.8412,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 3212,
+            "kbps": 154.18,
+            "ms": 2.2083,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 3363,
+            "kbps": 161.42,
+            "ms": 1.9921,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3612,
+            "kbps": 173.38,
+            "ms": 1.4378,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3094,
+            "kbps": 148.51,
+            "ms": 1.7266,
+            "bit_exact": true
+          }
+        }
+      },
+      "B50": {
+        "bytes": 4056,
+        "kbps": 194.69,
+        "compress_decompress_ms": 2.0032,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 4092,
+            "kbps": 196.42,
+            "ms": 2.3811,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 4337,
+            "kbps": 208.18,
+            "ms": 2.1928,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 4287,
+            "kbps": 205.78,
+            "ms": 1.6067,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3509,
+            "kbps": 168.43,
+            "ms": 1.8322,
+            "bit_exact": true
+          }
+        }
+      },
+      "C": {
+        "bytes": 5520,
+        "kbps": 264.96,
+        "compress_decompress_ms": 2.5912,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 5874,
+            "kbps": 281.95,
+            "ms": 3.3086,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 6303,
+            "kbps": 302.54,
+            "ms": 2.8693,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 5584,
+            "kbps": 268.03,
+            "ms": 2.1178,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 4318,
+            "kbps": 207.26,
+            "ms": 2.0692,
+            "bit_exact": true
+          }
+        }
+      },
+      "_summary": {
+        "bit_exact_all": true,
+        "max_ms_across_tiers": 2.5912,
+        "gate_pass": true,
+        "savings_vs_baseline_bytes": {
+          "A": -293,
+          "B25": -341,
+          "B50": -414,
+          "C": -559
+        },
+        "savings_vs_baseline_pct": {
+          "A": -12.82,
+          "B25": -11.45,
+          "B50": -11.37,
+          "C": -11.27
+        }
+      }
+    },
+    "SpatialDelta_Zstd": {
+      "A": {
+        "bytes": 2529,
+        "kbps": 121.39,
+        "compress_decompress_ms": 0.6102,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 2311,
+            "kbps": 110.93,
+            "ms": 0.5436,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 2352,
+            "kbps": 112.9,
+            "ms": 0.6415,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 2874,
+            "kbps": 137.95,
+            "ms": 0.5928,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2579,
+            "kbps": 123.79,
+            "ms": 0.6627,
+            "bit_exact": true
+          }
+        }
+      },
+      "B25": {
+        "bytes": 3216,
+        "kbps": 154.37,
+        "compress_decompress_ms": 0.6124,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 3157,
+            "kbps": 151.54,
+            "ms": 0.6646,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 3293,
+            "kbps": 158.06,
+            "ms": 0.6967,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3426,
+            "kbps": 164.45,
+            "ms": 0.493,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2988,
+            "kbps": 143.42,
+            "ms": 0.5952,
+            "bit_exact": true
+          }
+        }
+      },
+      "B50": {
+        "bytes": 3884,
+        "kbps": 186.43,
+        "compress_decompress_ms": 0.7845,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 4003,
+            "kbps": 192.14,
+            "ms": 0.9568,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 4228,
+            "kbps": 202.94,
+            "ms": 0.901,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3976,
+            "kbps": 190.85,
+            "ms": 0.5951,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3330,
+            "kbps": 159.84,
+            "ms": 0.685,
+            "bit_exact": true
+          }
+        }
+      },
+      "C": {
+        "bytes": 5216,
+        "kbps": 250.37,
+        "compress_decompress_ms": 1.01,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 5704,
+            "kbps": 273.79,
+            "ms": 1.1051,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 6140,
+            "kbps": 294.72,
+            "ms": 1.1926,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 5017,
+            "kbps": 240.82,
+            "ms": 0.8633,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 4002,
+            "kbps": 192.1,
+            "ms": 0.8792,
+            "bit_exact": true
+          }
+        }
+      },
+      "_summary": {
+        "bit_exact_all": true,
+        "max_ms_across_tiers": 1.01,
+        "gate_pass": true,
+        "savings_vs_baseline_bytes": {
+          "A": -244,
+          "B25": -237,
+          "B50": -242,
+          "C": -255
+        },
+        "savings_vs_baseline_pct": {
+          "A": -10.68,
+          "B25": -7.96,
+          "B50": -6.64,
+          "C": -5.14
+        }
+      }
+    },
+    "HeaderIncluded_Zlib": {
+      "A": {
+        "bytes": 2274,
+        "kbps": 109.15,
+        "compress_decompress_ms": 1.2184,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 2042,
+            "kbps": 98.02,
+            "ms": 1.1925,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 2171,
+            "kbps": 104.21,
+            "ms": 1.353,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 2594,
+            "kbps": 124.51,
+            "ms": 1.1496,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2287,
+            "kbps": 109.78,
+            "ms": 1.1787,
+            "bit_exact": true
+          }
+        }
+      },
+      "B25": {
+        "bytes": 2986,
+        "kbps": 143.33,
+        "compress_decompress_ms": 1.5467,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 2903,
+            "kbps": 139.34,
+            "ms": 1.5834,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 3064,
+            "kbps": 147.07,
+            "ms": 1.6606,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3229,
+            "kbps": 154.99,
+            "ms": 1.5813,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2748,
+            "kbps": 131.9,
+            "ms": 1.3615,
+            "bit_exact": true
+          }
+        }
+      },
+      "B50": {
+        "bytes": 3649,
+        "kbps": 175.15,
+        "compress_decompress_ms": 1.7799,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 3715,
+            "kbps": 178.32,
+            "ms": 1.719,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 3925,
+            "kbps": 188.4,
+            "ms": 1.9467,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3832,
+            "kbps": 183.94,
+            "ms": 1.7743,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3123,
+            "kbps": 149.9,
+            "ms": 1.6797,
+            "bit_exact": true
+          }
+        }
+      },
+      "C": {
+        "bytes": 4949,
+        "kbps": 237.55,
+        "compress_decompress_ms": 2.5148,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 5333,
+            "kbps": 255.98,
+            "ms": 2.4125,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 5620,
+            "kbps": 269.76,
+            "ms": 2.5807,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 4984,
+            "kbps": 239.23,
+            "ms": 2.7156,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3859,
+            "kbps": 185.23,
+            "ms": 2.3503,
+            "bit_exact": true
+          }
+        }
+      },
+      "_summary": {
+        "bit_exact_all": true,
+        "max_ms_across_tiers": 2.5148,
+        "gate_pass": true,
+        "savings_vs_baseline_bytes": {
+          "A": 11,
+          "B25": -7,
+          "B50": -7,
+          "C": 12
+        },
+        "savings_vs_baseline_pct": {
+          "A": 0.48,
+          "B25": -0.23,
+          "B50": -0.19,
+          "C": 0.24
+        }
+      }
+    },
+    "HeaderIncluded_TD_CF_Zlib": {
+      "A": {
+        "bytes": 2172,
+        "kbps": 104.26,
+        "compress_decompress_ms": 1.681,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 1914,
+            "kbps": 91.87,
+            "ms": 1.7229,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 2021,
+            "kbps": 97.01,
+            "ms": 1.6552,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 2554,
+            "kbps": 122.59,
+            "ms": 1.6349,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2199,
+            "kbps": 105.55,
+            "ms": 1.7112,
+            "bit_exact": true
+          }
+        }
+      },
+      "B25": {
+        "bytes": 2917,
+        "kbps": 140.02,
+        "compress_decompress_ms": 2.0729,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 2740,
+            "kbps": 131.52,
+            "ms": 2.1554,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 3049,
+            "kbps": 146.35,
+            "ms": 1.9895,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3167,
+            "kbps": 152.02,
+            "ms": 2.1428,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 2714,
+            "kbps": 130.27,
+            "ms": 2.004,
+            "bit_exact": true
+          }
+        }
+      },
+      "B50": {
+        "bytes": 3609,
+        "kbps": 173.23,
+        "compress_decompress_ms": 2.3192,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 3501,
+            "kbps": 168.05,
+            "ms": 2.5723,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 4028,
+            "kbps": 193.34,
+            "ms": 2.2781,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 3746,
+            "kbps": 179.81,
+            "ms": 2.3083,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3161,
+            "kbps": 151.73,
+            "ms": 2.118,
+            "bit_exact": true
+          }
+        }
+      },
+      "C": {
+        "bytes": 4884,
+        "kbps": 234.43,
+        "compress_decompress_ms": 3.0733,
+        "bit_exact": true,
+        "per_video": {
+          "reference": {
+            "bytes": 4925,
+            "kbps": 236.4,
+            "ms": 3.7837,
+            "bit_exact": true
+          },
+          "sample": {
+            "bytes": 5888,
+            "kbps": 282.62,
+            "ms": 3.3023,
+            "bit_exact": true
+          },
+          "Johnny": {
+            "bytes": 4771,
+            "kbps": 229.01,
+            "ms": 2.7209,
+            "bit_exact": true
+          },
+          "FourPeople": {
+            "bytes": 3951,
+            "kbps": 189.65,
+            "ms": 2.4864,
+            "bit_exact": true
+          }
+        }
+      },
+      "_summary": {
+        "bit_exact_all": true,
+        "max_ms_across_tiers": 3.0733,
+        "gate_pass": false,
+        "savings_vs_baseline_bytes": {
+          "A": 113,
+          "B25": 62,
+          "B50": 33,
+          "C": 77
+        },
+        "savings_vs_baseline_pct": {
+          "A": 4.95,
+          "B25": 2.08,
+          "B50": 0.91,
+          "C": 1.55
+        }
+      }
+    }
+  },
+  "best_scheme": "TemporalDelta_U8_Zstd",
+  "best_pass_gate": true,
+  "elapsed_s": 15.8
+}

@@ -1,0 +1,252 @@
+{
+  "evidence_kind": "phase3_deadline_buffer_scan",
+  "buffers_ms": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "scenarios": {
+    "reference_600000_no_loss": {
+      "0": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "1": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "2": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "4": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "8": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "16": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "32": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "64": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "128": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      }
+    },
+    "reference_600000_ge10": {
+      "0": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "1": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "2": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "4": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "8": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "16": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "32": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "64": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "128": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      }
+    },
+    "reference_300000_dynamic_bw": {
+      "0": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "1": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "2": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "4": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "8": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "16": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "32": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "64": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "128": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      }
+    },
+    "Johnny_600000_no_loss": {
+      "0": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "1": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "2": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "4": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "8": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "16": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "32": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "64": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "128": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      }
+    },
+    "FourPeople_300000_ge10": {
+      "0": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "1": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "2": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "4": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "8": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "16": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "32": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "64": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      },
+      "128": {
+        "on_time_rate": 0.0,
+        "on_time_frames": 0,
+        "total_frames": 12
+      }
+    }
+  },
+  "note": "1ms jitter in on-time rate is discrete-FIFO artifact, not a real cliff"
+}

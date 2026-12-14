@@ -1,0 +1,6 @@
+﻿结论ID,主张,关键数值,限定条件,来源文件,状态,禁止误用
+Q1-05,通道准则对比：排序头计入真实线字节后，per_gop_energy 4/4视频全单调,"BD最优=static_ablation_gain但reference有SSIM违例; Keep=per_gop_energy/k=[0, 36, 72, 144]/bits3; decision=KEEP",限本模型PING_LAN_TRAINED_20261201/3bit/4独立视频/离线; 留出Johnny+FourPeople 0违例且4/4全单调,overnight_iter_20261210/reports/phase1_criteria_report.json; best_layering_config.json,已证(离线),不可外推到其它模型/不可称全面证明
+Q1-06,k×bits RD 扫描与 BD 面积分层定义,"chosen={'order': 'per_gop_energy', 'tier_set': 'tiers4', 'k_list': [0, 36, 72, 144], 'bits': 3}; k∈{0,18,36,54,72,108,144} bits∈{2,3,4}",bits=4未训练仅上界; 3bit为原生精度; 离线无网络,overnight_iter_20261210/reports/phase1_rd_scan.json,部分证,不可把bits=4当可交付画质; 不可称实时
+Q2-05,Model A 等实发字节四臂对照,Fixed-Full/Layered-NoFEC/BL+FEC/Adaptive-Joint; 四类事件分栏,模拟网络丢包非真实UDP; 四臂同轨迹种子; 仅可解码性收益,overnight_iter_20261210/reports/phase2_four_arm.json,部分证,不可称画质提升; 不可外推SEVC数值; 不可称实时
+Q3-04,真实UDP回环端到端系统码率账单,视频系统码率名义327.31kbps; 音频32/64kbps独立列账; on_time=0/12(解码超时),本地回环非互联网; FEC本基线未启用; 无LPIPS,overnight_iter_20261210/reports/phase3_udp_bills.json,已证(本地回环),不可称互联网1Mbps已达成; 音频不可混入视频裸特征
+Q3-05,解码加速对比与实时线差距,best=54.11ms vs 41.7ms,单CPU平台; 未重训权重; bfloat16需模型cast; 实现效率非路线矛盾,overnight_iter_20261210/reports/phase3_decode_profile.json,当前否决,不可称实时已达成; 不可称路线不可行

@@ -1,0 +1,14 @@
+{
+  "engine": "ort_t8",
+  "deadline_ms": 41.67,
+  "frames": 400,
+  "on_time_frames": 0,
+  "on_time_ratio": 0.0,
+  "mean_ms": 66.776,
+  "p50_ms": 60.461,
+  "p95_ms": 106.489,
+  "p99_ms": 113.519,
+  "min_ms": 48.41,
+  "max_ms": 139.307,
+  "note": "steady-state after 20 GOP warm; each GOP=4 frames, per-frame=GOP_ms/4"
+}

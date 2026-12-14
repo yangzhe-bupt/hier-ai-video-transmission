@@ -1,0 +1,35 @@
+{
+  "opset": 17,
+  "status": "ok",
+  "input_shape": [
+    1,
+    4,
+    3,
+    256,
+    256
+  ],
+  "output_common_shape": [
+    1,
+    1,
+    120,
+    8,
+    8
+  ],
+  "output_individual_shape": [
+    1,
+    4,
+    144,
+    4,
+    4
+  ],
+  "patch": {
+    "patched": true,
+    "cls": "RelativePositionBias",
+    "method": "F.embedding -> ONNX Gather"
+  },
+  "tracing_input": "real cache reference_g0 gop",
+  "dynamo": false,
+  "do_constant_folding": true,
+  "export_seconds": 10.87,
+  "onnx_bytes": 24017931
+}
