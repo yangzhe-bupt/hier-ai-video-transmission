@@ -1,0 +1,6 @@
+runtime/
+__pycache__/
+*.pyc
+outputs/
+!weights/
+!weights/scv1_common16_6bit_epoch15.pt

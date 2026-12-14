@@ -1,0 +1,7 @@
+# CUDA torch/torchvision are installed separately by setup_environment.ps1.
+numpy==2.2.6
+opencv-python==4.14.0.94
+pillow==12.3.0
+matplotlib==3.10.9
+lpips==0.1.4
+imageio-ffmpeg==0.8.2

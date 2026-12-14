@@ -1,0 +1,38 @@
+{
+  "variant": "scalable_common16_c32_g8_b6_v1",
+  "training_step": 172560,
+  "epochs": 15,
+  "sha256": "4b5e4a34720d678ec01b06fd7185b042697ec04449100275b23aae8adccf8dcb",
+  "source_checkpoint_sha256": "7ecb00866bcc765f29af6e566d02559441d753ec0c76e906312793b40b154f6f",
+  "export": "Inference model state only; optimizer, RNG, local dataset paths and private training metadata omitted",
+  "input": {
+    "shape": "[B,4,3,256,256]",
+    "layout": "BTCHW",
+    "dtype": "float32",
+    "range": [
+      0,
+      1
+    ],
+    "color": "RGB",
+    "fps": 24,
+    "preprocessing": "Aspect-preserving resize plus zero letterbox; not center crop"
+  },
+  "base_shape": [
+    1,
+    1,
+    32,
+    16,
+    16
+  ],
+  "enhancement_shape": [
+    1,
+    3,
+    32,
+    16,
+    16
+  ],
+  "target_enhancement_groups": 5,
+  "quantization_bits": 6,
+  "packet_magic": "SCV1",
+  "state_tensor_elements": 645020
+}

@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "device": "cpu",
+  "training_step": 172560,
+  "checkpoint_sha256": "4b5e4a34720d678ec01b06fd7185b042697ec04449100275b23aae8adccf8dcb",
+  "checks": [
+    {
+      "groups": 0,
+      "packets": 6,
+      "max_image_abs_diff": 0.0,
+      "rate": {
+        "groups": 0,
+        "packets_per_gop": 6,
+        "payload_bytes_per_gop": 6144,
+        "data_wire_bytes_per_gop": 6558,
+        "payload_mbps": 0.294912,
+        "data_with_headers_mbps": 0.314784,
+        "control_feedback_reserve_bytes_per_gop": 1200,
+        "estimated_total_mbps": 0.372384,
+        "accounting": "SCV1 packet bytes + 28-byte IPv4/UDP headers + stated control reserve; no audio",
+        "measurement": "serialized size plus RESERVED controls; not a UDP endpoint measurement"
+      }
+    },
+    {
+      "groups": 5,
+      "packets": 21,
+      "max_image_abs_diff": 0.0,
+      "rate": {
+        "groups": 5,
+        "packets_per_gop": 21,
+        "payload_bytes_per_gop": 17664,
+        "data_wire_bytes_per_gop": 19113,
+        "payload_mbps": 0.8478720000000001,
+        "data_with_headers_mbps": 0.917424,
+        "control_feedback_reserve_bytes_per_gop": 1200,
+        "estimated_total_mbps": 0.975024,
+        "accounting": "SCV1 packet bytes + 28-byte IPv4/UDP headers + stated control reserve; no audio",
+        "measurement": "serialized size plus RESERVED controls; not a UDP endpoint measurement"
+      }
+    },
+    {
+      "groups": 8,
+      "packets": 30,
+      "max_image_abs_diff": 0.0,
+      "rate": {
+        "groups": 8,
+        "packets_per_gop": 30,
+        "payload_bytes_per_gop": 24576,
+        "data_wire_bytes_per_gop": 26646,
+        "payload_mbps": 1.179648,
+        "data_with_headers_mbps": 1.279008,
+        "control_feedback_reserve_bytes_per_gop": 1200,
+        "estimated_total_mbps": 1.336608,
+        "accounting": "SCV1 packet bytes + 28-byte IPv4/UDP headers + stated control reserve; no audio",
+        "measurement": "serialized size plus RESERVED controls; not a UDP endpoint measurement"
+      }
+    }
+  ],
+  "scope": "Synthetic input checks loading and packet roundtrip only; no image quality claim"
+}

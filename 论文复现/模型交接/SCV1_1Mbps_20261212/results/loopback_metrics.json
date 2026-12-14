@@ -1,0 +1,63 @@
+{
+  "sender_result": {
+    "status": "completed",
+    "checkpoint_sha256": "7ecb00866bcc765f29af6e566d02559441d753ec0c76e906312793b40b154f6f",
+    "training_step": 172560,
+    "frames": 4320,
+    "gops": 1080,
+    "sent_video_ipv4_udp_bytes": 20642040,
+    "sent_video_datagrams": 22680,
+    "retransmitted_packets": 0,
+    "video_media_rate_mbps": 0.917424,
+    "video_pacing_ceiling_bps": 1000000,
+    "audio_tcp_payload_bytes": 1121234,
+    "control_and_audio_tcp_sent_app_bytes": 1165667,
+    "feedback_tcp_received_app_bytes": 31399,
+    "wall_seconds": 448.30078480000157,
+    "geometry": {
+      "original_hw": [
+        720,
+        1280
+      ],
+      "resized_hw": [
+        144,
+        256
+      ],
+      "padding_tblr": [
+        56,
+        56,
+        0,
+        0
+      ]
+    },
+    "scope": "Real localhost UDP video and TCP control/audio. Video pacing only; audio is a separate reliable channel. No imposed loss, delay or radio SNR."
+  },
+  "receiver_result": {
+    "status": "completed",
+    "frames": 4320,
+    "gops": 1080,
+    "unique_expected_packets": 22680,
+    "received_datagrams": 22680,
+    "received_video_ipv4_udp_bytes": 20642040,
+    "first_attempt_missing_packets": 0,
+    "observed_initial_missing_fraction": 0.0,
+    "unrecovered_packets": 0,
+    "control_and_audio_tcp_received_app_bytes": 1165667,
+    "control_tcp_sent_app_bytes": 31359,
+    "wall_seconds": 448.2918400999988,
+    "audio_received": true
+  },
+  "quality_report": {
+    "frames": 4320,
+    "psnr_db": 28.095149038336118,
+    "lpips": 0.23773794555691657,
+    "lpips_sampled_frames": 1080,
+    "lpips_sampling": "Every fourth displayed frame",
+    "valid_roi_hw": [
+      144,
+      256
+    ],
+    "first_gop_direct_vs_udp_max_abs_diff": 0.0,
+    "scope": "Metrics of CRF16 display-encoded reference/reconstruction, not the uncompressed model tensors; not the training held-out benchmark."
+  }
+}
