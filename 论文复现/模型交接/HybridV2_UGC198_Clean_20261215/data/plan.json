@@ -1,0 +1,1591 @@
+{
+  "rows": {
+    "Lecture_720P-2b0f.mkv": {
+      "name": "Lecture_720P-2b0f.mkv",
+      "size": 79630185,
+      "md5": "a6090fe21e2ec15f644eacdf8ff95afa",
+      "split": "train"
+    },
+    "VerticalVideo_720P-6580.mkv": {
+      "name": "VerticalVideo_720P-6580.mkv",
+      "size": 250224459,
+      "md5": "dc4d7798fcddd3ad3991e5be71ab6a10",
+      "split": "train"
+    },
+    "Animation_720P-3adc.mkv": {
+      "name": "Animation_720P-3adc.mkv",
+      "size": 276491082,
+      "md5": "3c1969997d5a9ee58f4242bafc543a40",
+      "split": "train"
+    },
+    "VR_720P-448a.mkv": {
+      "name": "VR_720P-448a.mkv",
+      "size": 294926200,
+      "md5": "0bbaf663a81900aca666a758c1283d3e",
+      "split": "train"
+    },
+    "CoverSong_720P-6626.mkv": {
+      "name": "CoverSong_720P-6626.mkv",
+      "size": 414736287,
+      "md5": "bc999a7d6195ecf9835374a471c5cc29",
+      "split": "train"
+    },
+    "Lecture_720P-094d.mkv": {
+      "name": "Lecture_720P-094d.mkv",
+      "size": 551599076,
+      "md5": "7c8dd10790b9d0814b1ca7bfa4043f2a",
+      "split": "train"
+    },
+    "Lecture_720P-50b9.mkv": {
+      "name": "Lecture_720P-50b9.mkv",
+      "size": 551599176,
+      "md5": "d27dea5efa086c14101849509f982b9c",
+      "split": "train"
+    },
+    "HowTo_720P-269e.mkv": {
+      "name": "HowTo_720P-269e.mkv",
+      "size": 552981536,
+      "md5": "61c6c2eb1b348305b45018ea21975614",
+      "split": "train"
+    },
+    "Gaming_720P-221d.mkv": {
+      "name": "Gaming_720P-221d.mkv",
+      "size": 561276116,
+      "md5": "8201a595ef5615c6661a1eefb5a19cde",
+      "split": "train"
+    },
+    "TelevisionClip_720P-3f4c.mkv": {
+      "name": "TelevisionClip_720P-3f4c.mkv",
+      "size": 586160248,
+      "md5": "1f5d7fff96531e41f59ea64e361352a5",
+      "split": "train"
+    },
+    "Lecture_720P-10bc.mkv": {
+      "name": "Lecture_720P-10bc.mkv",
+      "size": 604132214,
+      "md5": "482f4d0787d8dfb8ac2c6ca894cd209d",
+      "split": "train"
+    },
+    "VR_720P-3386.mkv": {
+      "name": "VR_720P-3386.mkv",
+      "size": 614427271,
+      "md5": "0149ab9bb473a8e993bfe0b260e4d39f",
+      "split": "test"
+    },
+    "Lecture_720P-3f9f.mkv": {
+      "name": "Lecture_720P-3f9f.mkv",
+      "size": 618487447,
+      "md5": "ee8327e2a0e4bf36af155a7fef0c43df",
+      "split": "dev"
+    },
+    "CoverSong_720P-5689.mkv": {
+      "name": "CoverSong_720P-5689.mkv",
+      "size": 622111979,
+      "md5": "20eea50e1dcbae99f6e54c7914cbf08b",
+      "split": "train"
+    },
+    "Animation_720P-41d6.mkv": {
+      "name": "Animation_720P-41d6.mkv",
+      "size": 622111981,
+      "md5": "393a72fcb86137828229c0f0b8c94700",
+      "split": "train"
+    },
+    "LyricVideo_720P-5d3a.mkv": {
+      "name": "LyricVideo_720P-5d3a.mkv",
+      "size": 622111983,
+      "md5": "19f249c91b8d912adc944526181e5d5d",
+      "split": "train"
+    },
+    "LyricVideo_720P-4253.mkv": {
+      "name": "LyricVideo_720P-4253.mkv",
+      "size": 662195249,
+      "md5": "faa8a24d4ebc493be1f9d49be4082a87",
+      "split": "train"
+    },
+    "Lecture_720P-003a.mkv": {
+      "name": "Lecture_720P-003a.mkv",
+      "size": 662195249,
+      "md5": "fa042ef0bf651ff71123149be2b8bd69",
+      "split": "train"
+    },
+    "NewsClip_720P-6cde.mkv": {
+      "name": "NewsClip_720P-6cde.mkv",
+      "size": 662195260,
+      "md5": "8ed8cc888460b42c8e68237cccbb1505",
+      "split": "train"
+    },
+    "LyricVideo_720P-47a9.mkv": {
+      "name": "LyricVideo_720P-47a9.mkv",
+      "size": 662195264,
+      "md5": "ff5885697fd2dddbad3b721c8e236bc9",
+      "split": "train"
+    },
+    "Vlog_720P-03f9.mkv": {
+      "name": "Vlog_720P-03f9.mkv",
+      "size": 662195264,
+      "md5": "203790ed955ebaae276e9563e3ad2773",
+      "split": "train"
+    },
+    "LiveMusic_720P-0cd5.mkv": {
+      "name": "LiveMusic_720P-0cd5.mkv",
+      "size": 662195276,
+      "md5": "e31a54708fdad250f14ae7464f6b1c4e",
+      "split": "train"
+    },
+    "Animation_720P-412a.mkv": {
+      "name": "Animation_720P-412a.mkv",
+      "size": 662195280,
+      "md5": "25b3765c02d9becf007e744240cc0350",
+      "split": "test"
+    },
+    "TelevisionClip_720P-31ce.mkv": {
+      "name": "TelevisionClip_720P-31ce.mkv",
+      "size": 662195282,
+      "md5": "7eece6aa1f47c297ed1a59e3fc679e5e",
+      "split": "train"
+    },
+    "TelevisionClip_720P-4edb.mkv": {
+      "name": "TelevisionClip_720P-4edb.mkv",
+      "size": 663577703,
+      "md5": "3ff1147c3f55d0511d4c7541f81593d1",
+      "split": "train"
+    },
+    "Vlog_720P-329f.mkv": {
+      "name": "Vlog_720P-329f.mkv",
+      "size": 663577707,
+      "md5": "d24383ca99a9c846928dbd6e859fabab",
+      "split": "test"
+    },
+    "Sports_720P-50cf.mkv": {
+      "name": "Sports_720P-50cf.mkv",
+      "size": 663577707,
+      "md5": "0da4836ff06a1d1eda82187e3ffa14c7",
+      "split": "train"
+    },
+    "CoverSong_720P-7539.mkv": {
+      "name": "CoverSong_720P-7539.mkv",
+      "size": 663577714,
+      "md5": "274fe6cab9c708b15de2e6fd28e8fdbb",
+      "split": "test"
+    },
+    "Animation_720P-79ee.mkv": {
+      "name": "Animation_720P-79ee.mkv",
+      "size": 663577714,
+      "md5": "dc826f6591d501caf2afc5b1f9f6065c",
+      "split": "train"
+    },
+    "MusicVideo_720P-734f.mkv": {
+      "name": "MusicVideo_720P-734f.mkv",
+      "size": 663577718,
+      "md5": "5d4e21fb87b96f6e024067c3ac1eb056",
+      "split": "train"
+    },
+    "Lecture_720P-0f64.mkv": {
+      "name": "Lecture_720P-0f64.mkv",
+      "size": 663577718,
+      "md5": "08f7581d03891a43a75e742933a75233",
+      "split": "train"
+    },
+    "Animation_720P-7b29.mkv": {
+      "name": "Animation_720P-7b29.mkv",
+      "size": 663577726,
+      "md5": "cb3e5c98008d26ccf1111e21c1d1e2bf",
+      "split": "test"
+    },
+    "Sports_720P-3338.mkv": {
+      "name": "Sports_720P-3338.mkv",
+      "size": 663577730,
+      "md5": "12f324040b0eb84d2cdea2bf609e37b0",
+      "split": "train"
+    },
+    "MusicVideo_720P-44c1.mkv": {
+      "name": "MusicVideo_720P-44c1.mkv",
+      "size": 663577730,
+      "md5": "8581d06babd0ebed9e66b7bf464f100a",
+      "split": "train"
+    },
+    "HowTo_720P-0b01.mkv": {
+      "name": "HowTo_720P-0b01.mkv",
+      "size": 663577730,
+      "md5": "12f76c73064d6fde36b0b819f3555d11",
+      "split": "test"
+    },
+    "Animation_720P-0116.mkv": {
+      "name": "Animation_720P-0116.mkv",
+      "size": 663577730,
+      "md5": "7d69ebe14ece184f4eb601e622b4d966",
+      "split": "train"
+    },
+    "Lecture_720P-2442.mkv": {
+      "name": "Lecture_720P-2442.mkv",
+      "size": 663577734,
+      "md5": "7d611b43437fe327013eadb5ad883b70",
+      "split": "train"
+    },
+    "Lecture_720P-5c7e.mkv": {
+      "name": "Lecture_720P-5c7e.mkv",
+      "size": 663577734,
+      "md5": "5eef5163ed06d06ee5cc9edb6cfb98fa",
+      "split": "train"
+    },
+    "MusicVideo_720P-0752.mkv": {
+      "name": "MusicVideo_720P-0752.mkv",
+      "size": 663577734,
+      "md5": "776229c816a41afca153f43e46257040",
+      "split": "train"
+    },
+    "VR_720P-23a9.mkv": {
+      "name": "VR_720P-23a9.mkv",
+      "size": 663578222,
+      "md5": "2571c5d5889c4695922d4a795ac6269a",
+      "split": "train"
+    },
+    "VR_720P-1dd7.mkv": {
+      "name": "VR_720P-1dd7.mkv",
+      "size": 663578222,
+      "md5": "6c0a920a9f7d2fd4e124c036fa2145b1",
+      "split": "train"
+    },
+    "NewsClip_720P-4603.mkv": {
+      "name": "NewsClip_720P-4603.mkv",
+      "size": 689844295,
+      "md5": "217c957de98597202d67b555ecac816b",
+      "split": "dev"
+    },
+    "Lecture_720P-11e7.mkv": {
+      "name": "Lecture_720P-11e7.mkv",
+      "size": 689844299,
+      "md5": "bbda685cc12a618222449da90be1dc05",
+      "split": "train"
+    },
+    "HowTo_720P-3813.mkv": {
+      "name": "HowTo_720P-3813.mkv",
+      "size": 689844306,
+      "md5": "8dcdbbb7db463dc17daec5dd62c00cf1",
+      "split": "train"
+    },
+    "Sports_720P-0104.mkv": {
+      "name": "Sports_720P-0104.mkv",
+      "size": 689844306,
+      "md5": "e3c845bc8c7fe0d0ff9ce1569f3fb526",
+      "split": "test"
+    },
+    "Sports_720P-2c06.mkv": {
+      "name": "Sports_720P-2c06.mkv",
+      "size": 689844306,
+      "md5": "3915c91c6d91948f2d07dc502ee466d0",
+      "split": "train"
+    },
+    "NewsClip_720P-0c81.mkv": {
+      "name": "NewsClip_720P-0c81.mkv",
+      "size": 689844306,
+      "md5": "60c809f4feaf29f35225a9c4d1df95a6",
+      "split": "train"
+    },
+    "LiveMusic_720P-71c5.mkv": {
+      "name": "LiveMusic_720P-71c5.mkv",
+      "size": 689844310,
+      "md5": "1732c9ada26f91176810d6e09b2f8eae",
+      "split": "train"
+    },
+    "NewsClip_720P-35d9.mkv": {
+      "name": "NewsClip_720P-35d9.mkv",
+      "size": 689844310,
+      "md5": "91cc3ef40147ee3ae99ac78d1d6f957a",
+      "split": "train"
+    },
+    "NewsClip_720P-5564.mkv": {
+      "name": "NewsClip_720P-5564.mkv",
+      "size": 689844310,
+      "md5": "1726d78a200a558682173c2ac6ab1fff",
+      "split": "train"
+    },
+    "CoverSong_720P-2d05.mkv": {
+      "name": "CoverSong_720P-2d05.mkv",
+      "size": 689844310,
+      "md5": "7f94bcff40c3f8b827e24da620d1af26",
+      "split": "train"
+    },
+    "Sports_720P-6bb7.mkv": {
+      "name": "Sports_720P-6bb7.mkv",
+      "size": 689844310,
+      "md5": "220fecb891fef3aed8914259032107e1",
+      "split": "train"
+    },
+    "Vlog_720P-3e9c.mkv": {
+      "name": "Vlog_720P-3e9c.mkv",
+      "size": 689844310,
+      "md5": "139ab9303c051db9f46288eec0622205",
+      "split": "test"
+    },
+    "Animation_720P-41cf.mkv": {
+      "name": "Animation_720P-41cf.mkv",
+      "size": 689844310,
+      "md5": "87c9d0a9c01f9a42958b167cc3bfaa6c",
+      "split": "train"
+    },
+    "Animation_720P-431c.mkv": {
+      "name": "Animation_720P-431c.mkv",
+      "size": 689844310,
+      "md5": "03563da2f757b88dacf73fffcf20c42f",
+      "split": "train"
+    },
+    "Lecture_720P-1033.mkv": {
+      "name": "Lecture_720P-1033.mkv",
+      "size": 689844322,
+      "md5": "39002b758e2e141977e537433cc9e287",
+      "split": "train"
+    },
+    "TelevisionClip_720P-5e93.mkv": {
+      "name": "TelevisionClip_720P-5e93.mkv",
+      "size": 689844322,
+      "md5": "4932f32c8d564f3c5c9dc3a859a33807",
+      "split": "dev"
+    },
+    "Vlog_720P-60f8.mkv": {
+      "name": "Vlog_720P-60f8.mkv",
+      "size": 689844322,
+      "md5": "c8f1d2d9688d154d4bc395343f3ff73b",
+      "split": "train"
+    },
+    "Sports_720P-675b.mkv": {
+      "name": "Sports_720P-675b.mkv",
+      "size": 689844322,
+      "md5": "fcd277336ebc28aab79769f45a9f323b",
+      "split": "train"
+    },
+    "MusicVideo_720P-62df.mkv": {
+      "name": "MusicVideo_720P-62df.mkv",
+      "size": 689844322,
+      "md5": "b64d11feb92fa0f4e45fe5dfe5308d07",
+      "split": "train"
+    },
+    "MusicVideo_720P-3c4c.mkv": {
+      "name": "MusicVideo_720P-3c4c.mkv",
+      "size": 689844322,
+      "md5": "61162bec655aa16c36c001fb780c7b6a",
+      "split": "train"
+    },
+    "NewsClip_720P-672c.mkv": {
+      "name": "NewsClip_720P-672c.mkv",
+      "size": 689844322,
+      "md5": "ec5f9ef05c3657efcf989af0da4cb935",
+      "split": "train"
+    },
+    "NewsClip_720P-6016.mkv": {
+      "name": "NewsClip_720P-6016.mkv",
+      "size": 689844326,
+      "md5": "0e90dba574a0f1b1128526fdf490c870",
+      "split": "train"
+    },
+    "LiveMusic_720P-0d9f.mkv": {
+      "name": "LiveMusic_720P-0d9f.mkv",
+      "size": 691226749,
+      "md5": "0a6da92eec05e992d3a846e59ea2e1c6",
+      "split": "train"
+    },
+    "LiveMusic_720P-4ae2.mkv": {
+      "name": "LiveMusic_720P-4ae2.mkv",
+      "size": 691226760,
+      "md5": "9560b6a90fcb6c84295dd47f84dc6162",
+      "split": "train"
+    },
+    "LiveMusic_720P-58db.mkv": {
+      "name": "LiveMusic_720P-58db.mkv",
+      "size": 691226760,
+      "md5": "a3df31b793f9e826803f624001bd7984",
+      "split": "train"
+    },
+    "Animation_720P-2abf.mkv": {
+      "name": "Animation_720P-2abf.mkv",
+      "size": 691226760,
+      "md5": "674b0c2f13867805b1e00bf0e94789ad",
+      "split": "train"
+    },
+    "LiveMusic_720P-267b.mkv": {
+      "name": "LiveMusic_720P-267b.mkv",
+      "size": 691226760,
+      "md5": "73eaa0e2b517a21179b0afa3c4da4eee",
+      "split": "train"
+    },
+    "LiveMusic_720P-653e.mkv": {
+      "name": "LiveMusic_720P-653e.mkv",
+      "size": 691226760,
+      "md5": "9fa399b9d2a7f959bac196d3294d05fd",
+      "split": "test"
+    },
+    "Animation_720P-620f.mkv": {
+      "name": "Animation_720P-620f.mkv",
+      "size": 691226760,
+      "md5": "09dd187bc1d60a1360942573a6641850",
+      "split": "train"
+    },
+    "LyricVideo_720P-739a.mkv": {
+      "name": "LyricVideo_720P-739a.mkv",
+      "size": 691226760,
+      "md5": "c80c1f115055ccf689de45b139242c46",
+      "split": "train"
+    },
+    "Animation_720P-01b3.mkv": {
+      "name": "Animation_720P-01b3.mkv",
+      "size": 691226764,
+      "md5": "0d456d907380f12f998e28d059bfcf80",
+      "split": "train"
+    },
+    "NewsClip_720P-23e0.mkv": {
+      "name": "NewsClip_720P-23e0.mkv",
+      "size": 691226764,
+      "md5": "c132a47dbd4559a8556d7855551015dd",
+      "split": "train"
+    },
+    "CoverSong_720P-6b8c.mkv": {
+      "name": "CoverSong_720P-6b8c.mkv",
+      "size": 691226764,
+      "md5": "597bc2da3b484412975012a7eb649911",
+      "split": "train"
+    },
+    "Sports_720P-3eb4.mkv": {
+      "name": "Sports_720P-3eb4.mkv",
+      "size": 691226764,
+      "md5": "8269ba75b7ae9e1a6034b2654648dea3",
+      "split": "train"
+    },
+    "TelevisionClip_720P-19de.mkv": {
+      "name": "TelevisionClip_720P-19de.mkv",
+      "size": 691226764,
+      "md5": "a5b28288209a7aa755971b356ff43128",
+      "split": "train"
+    },
+    "LyricVideo_720P-7f44.mkv": {
+      "name": "LyricVideo_720P-7f44.mkv",
+      "size": 691226772,
+      "md5": "12ca9e6a2c04edbbf4bc8308b4b7eba5",
+      "split": "train"
+    },
+    "NewsClip_720P-2882.mkv": {
+      "name": "NewsClip_720P-2882.mkv",
+      "size": 691226776,
+      "md5": "8f388ecc35eae0945d71d524867f2081",
+      "split": "train"
+    },
+    "Animation_720P-1a6d.mkv": {
+      "name": "Animation_720P-1a6d.mkv",
+      "size": 691226776,
+      "md5": "5e03ded4d8495ab9eb6790fc0d5565f4",
+      "split": "train"
+    },
+    "HowTo_720P-483c.mkv": {
+      "name": "HowTo_720P-483c.mkv",
+      "size": 691226776,
+      "md5": "08e139891438671d32466be0a85badeb",
+      "split": "train"
+    },
+    "Vlog_720P-033a.mkv": {
+      "name": "Vlog_720P-033a.mkv",
+      "size": 691226776,
+      "md5": "f987f4102e442055d08530761e43d1c4",
+      "split": "dev"
+    },
+    "Sports_720P-4c6f.mkv": {
+      "name": "Sports_720P-4c6f.mkv",
+      "size": 691226776,
+      "md5": "a1b1f7b071d2920761c95013c55a08c2",
+      "split": "train"
+    },
+    "Lecture_720P-7189.mkv": {
+      "name": "Lecture_720P-7189.mkv",
+      "size": 691226776,
+      "md5": "d135629f3c47789f9af7c5c20dd9c260",
+      "split": "train"
+    },
+    "Sports_720P-2632.mkv": {
+      "name": "Sports_720P-2632.mkv",
+      "size": 691226780,
+      "md5": "883de1a1920ab223ac3f04efdee5dc20",
+      "split": "train"
+    },
+    "Animation_720P-2525.mkv": {
+      "name": "Animation_720P-2525.mkv",
+      "size": 691226780,
+      "md5": "8cc39745e23f5fe29016ffd508ce361a",
+      "split": "train"
+    },
+    "CoverSong_720P-4006.mkv": {
+      "name": "CoverSong_720P-4006.mkv",
+      "size": 691226780,
+      "md5": "c12865711088d774dd20391e457ae0fe",
+      "split": "train"
+    },
+    "VR_720P-7f3e.mkv": {
+      "name": "VR_720P-7f3e.mkv",
+      "size": 736083647,
+      "md5": "1fa0045a7e4d6ab6cd3dfcf1800d9908",
+      "split": "train"
+    },
+    "VR_720P-339f.mkv": {
+      "name": "VR_720P-339f.mkv",
+      "size": 737312515,
+      "md5": "b6312e53c11357c8eae4887ff46e8f7f",
+      "split": "train"
+    },
+    "VR_720P-0641.mkv": {
+      "name": "VR_720P-0641.mkv",
+      "size": 738745763,
+      "md5": "e185fc14694abd63b4dfe52000bab4cb",
+      "split": "train"
+    },
+    "VerticalVideo_720P-7517.mkv": {
+      "name": "VerticalVideo_720P-7517.mkv",
+      "size": 750401750,
+      "md5": "fc388aac152ed97fc299004c8593b86b",
+      "split": "train"
+    },
+    "VerticalVideo_720P-2efc.mkv": {
+      "name": "VerticalVideo_720P-2efc.mkv",
+      "size": 778321247,
+      "md5": "1c2de32a6629cf906d205df026109426",
+      "split": "train"
+    },
+    "VerticalVideo_720P-42f2.mkv": {
+      "name": "VerticalVideo_720P-42f2.mkv",
+      "size": 778321358,
+      "md5": "9d5ee8fd403751807b8d76ea48003e53",
+      "split": "train"
+    },
+    "VerticalVideo_720P-665d.mkv": {
+      "name": "VerticalVideo_720P-665d.mkv",
+      "size": 821177282,
+      "md5": "9858d24f6a70b2aed33a3a7b26066d74",
+      "split": "train"
+    },
+    "Sports_720P-2c80.mkv": {
+      "name": "Sports_720P-2c80.mkv",
+      "size": 822559719,
+      "md5": "7dcd5a4997c9cc764375820ac5c77300",
+      "split": "dev"
+    },
+    "Sports_720P-17fb.mkv": {
+      "name": "Sports_720P-17fb.mkv",
+      "size": 825324632,
+      "md5": "154b50db3bb6d48f5e829bb030ca10d6",
+      "split": "train"
+    },
+    "LiveMusic_720P-66df.mkv": {
+      "name": "LiveMusic_720P-66df.mkv",
+      "size": 826707090,
+      "md5": "8aebb62d7399471e268c7f276e98ec97",
+      "split": "train"
+    },
+    "VerticalVideo_720P-1ada.mkv": {
+      "name": "VerticalVideo_720P-1ada.mkv",
+      "size": 826707092,
+      "md5": "76855fbcefd79f939a5b87374273a0a4",
+      "split": "train"
+    },
+    "VR_720P-748e.mkv": {
+      "name": "VR_720P-748e.mkv",
+      "size": 826707265,
+      "md5": "6f86c9948e293fe5fc5b0271de1982da",
+      "split": "train"
+    },
+    "VerticalVideo_720P-669d.mkv": {
+      "name": "VerticalVideo_720P-669d.mkv",
+      "size": 828089527,
+      "md5": "22e3c6187e1f5e747c3487ae0f9c793c",
+      "split": "train"
+    },
+    "HowTo_720P-7878.mkv": {
+      "name": "HowTo_720P-7878.mkv",
+      "size": 828089527,
+      "md5": "9b9ec726c88ad419b8f39c9b96d6dda3",
+      "split": "train"
+    },
+    "HowTo_720P-6791.mkv": {
+      "name": "HowTo_720P-6791.mkv",
+      "size": 828089527,
+      "md5": "894df33abf083a567b86408366ad16d7",
+      "split": "train"
+    },
+    "NewsClip_720P-6106.mkv": {
+      "name": "NewsClip_720P-6106.mkv",
+      "size": 828089527,
+      "md5": "ad5dce06ec5fc74adb8376b0a2e541fb",
+      "split": "train"
+    },
+    "CoverSong_720P-449f.mkv": {
+      "name": "CoverSong_720P-449f.mkv",
+      "size": 828089529,
+      "md5": "63608da410e5cf27fa1aab18bf7335ef",
+      "split": "train"
+    },
+    "Animation_720P-7ff2.mkv": {
+      "name": "Animation_720P-7ff2.mkv",
+      "size": 828089531,
+      "md5": "062a139cbb48dea0ff988abf6c85a79a",
+      "split": "dev"
+    },
+    "Animation_720P-7e7d.mkv": {
+      "name": "Animation_720P-7e7d.mkv",
+      "size": 828089531,
+      "md5": "9d4caad1c38ec7ec87a7af51ab0c7bdd",
+      "split": "train"
+    },
+    "Gaming_720P-6658.mkv": {
+      "name": "Gaming_720P-6658.mkv",
+      "size": 828089531,
+      "md5": "482e32d3ef19aeb16936de87e756061a",
+      "split": "train"
+    },
+    "CoverSong_720P-7360.mkv": {
+      "name": "CoverSong_720P-7360.mkv",
+      "size": 828089533,
+      "md5": "fb875e77d1a0b60ff436f687ff8748c9",
+      "split": "train"
+    },
+    "Sports_720P-3072.mkv": {
+      "name": "Sports_720P-3072.mkv",
+      "size": 828089533,
+      "md5": "842bf2ce0f4fb14e98a6dbaf81b97a0e",
+      "split": "train"
+    },
+    "VerticalVideo_720P-0dac.mkv": {
+      "name": "VerticalVideo_720P-0dac.mkv",
+      "size": 828089533,
+      "md5": "6f7528ea7c4cc1741c971d8908f1f600",
+      "split": "train"
+    },
+    "Gaming_720P-3524.mkv": {
+      "name": "Gaming_720P-3524.mkv",
+      "size": 828089538,
+      "md5": "bc7a038e9948c27fcf7770af442c7979",
+      "split": "test"
+    },
+    "Sports_720P-4b69.mkv": {
+      "name": "Sports_720P-4b69.mkv",
+      "size": 828089538,
+      "md5": "a059f13fb35f1c8fd27e15b42a095515",
+      "split": "train"
+    },
+    "Gaming_720P-5ba2.mkv": {
+      "name": "Gaming_720P-5ba2.mkv",
+      "size": 828089538,
+      "md5": "438c4f27c3c67578de49a118393d83e0",
+      "split": "train"
+    },
+    "VerticalVideo_720P-19fa.mkv": {
+      "name": "VerticalVideo_720P-19fa.mkv",
+      "size": 828089540,
+      "md5": "8f3a6b1ea618bf117dbc897e3b9fb627",
+      "split": "train"
+    },
+    "TelevisionClip_720P-1862.mkv": {
+      "name": "TelevisionClip_720P-1862.mkv",
+      "size": 828089540,
+      "md5": "8cb1f0e2bddfe33114d8abd5b4338c0d",
+      "split": "train"
+    },
+    "Lecture_720P-6016.mkv": {
+      "name": "Lecture_720P-6016.mkv",
+      "size": 828089540,
+      "md5": "16dbc13315dac78134d76b01dc7f0565",
+      "split": "train"
+    },
+    "Lecture_720P-1f22.mkv": {
+      "name": "Lecture_720P-1f22.mkv",
+      "size": 828089542,
+      "md5": "df4a8af4b1fa0730378592422ac7b3d2",
+      "split": "train"
+    },
+    "Vlog_720P-2929.mkv": {
+      "name": "Vlog_720P-2929.mkv",
+      "size": 828089542,
+      "md5": "541224b79280d9958f63ed86ff80ce10",
+      "split": "train"
+    },
+    "HowTo_720P-4d9e.mkv": {
+      "name": "HowTo_720P-4d9e.mkv",
+      "size": 828089542,
+      "md5": "97dad8a4139afda573b2da7afedf0fd0",
+      "split": "test"
+    },
+    "Animation_720P-13b7.mkv": {
+      "name": "Animation_720P-13b7.mkv",
+      "size": 828089542,
+      "md5": "c99efd29d0727688c928e4fe7411e689",
+      "split": "train"
+    },
+    "Gaming_720P-5973.mkv": {
+      "name": "Gaming_720P-5973.mkv",
+      "size": 828089542,
+      "md5": "9588fb89850860cf43c4e4ac94dac025",
+      "split": "test"
+    },
+    "Sports_720P-33c6.mkv": {
+      "name": "Sports_720P-33c6.mkv",
+      "size": 828089542,
+      "md5": "32e2d8ec9734b18e8a6e20799c5ec702",
+      "split": "train"
+    },
+    "LyricVideo_720P-2d24.mkv": {
+      "name": "LyricVideo_720P-2d24.mkv",
+      "size": 828089544,
+      "md5": "c645b2e702ff92774fc8e1ac699fc5b9",
+      "split": "train"
+    },
+    "Sports_720P-5833.mkv": {
+      "name": "Sports_720P-5833.mkv",
+      "size": 828089544,
+      "md5": "b4cd9276f7333b058ad475053f8a5483",
+      "split": "train"
+    },
+    "Lecture_720P-53a1.mkv": {
+      "name": "Lecture_720P-53a1.mkv",
+      "size": 828089544,
+      "md5": "01ce482ba62b66e1c8aaa8f5762b4ae3",
+      "split": "train"
+    },
+    "Gaming_720P-40b2.mkv": {
+      "name": "Gaming_720P-40b2.mkv",
+      "size": 828089544,
+      "md5": "2dfdd079989a360d77b3602712d01920",
+      "split": "train"
+    },
+    "MusicVideo_720P-3698.mkv": {
+      "name": "MusicVideo_720P-3698.mkv",
+      "size": 828089544,
+      "md5": "c5cda16eb171255efc1eed7ad92c5be1",
+      "split": "train"
+    },
+    "LiveMusic_720P-3320.mkv": {
+      "name": "LiveMusic_720P-3320.mkv",
+      "size": 828089544,
+      "md5": "3de8d75570c33984c2a49d718ae3fd37",
+      "split": "train"
+    },
+    "Vlog_720P-0d79.mkv": {
+      "name": "Vlog_720P-0d79.mkv",
+      "size": 828089544,
+      "md5": "7eaeb4313ebbb90cebec93f86599a397",
+      "split": "train"
+    },
+    "HowTo_720P-21c6.mkv": {
+      "name": "HowTo_720P-21c6.mkv",
+      "size": 828089544,
+      "md5": "77ea34c6b7fc22cae5d42466f27e93c1",
+      "split": "train"
+    },
+    "HowTo_720P-0a67.mkv": {
+      "name": "HowTo_720P-0a67.mkv",
+      "size": 828089544,
+      "md5": "0842008dba3359a4e7924338f7f8db4d",
+      "split": "train"
+    },
+    "Vlog_720P-155f.mkv": {
+      "name": "Vlog_720P-155f.mkv",
+      "size": 828089552,
+      "md5": "82a2377f632e3c756f275ee60f0e75d6",
+      "split": "train"
+    },
+    "Vlog_720P-6d56.mkv": {
+      "name": "Vlog_720P-6d56.mkv",
+      "size": 828089552,
+      "md5": "ddcbfc4384ff169244ea7776c0514757",
+      "split": "train"
+    },
+    "Gaming_720P-103a.mkv": {
+      "name": "Gaming_720P-103a.mkv",
+      "size": 828089554,
+      "md5": "703857fd06203bb995013b8cba31e8f7",
+      "split": "train"
+    },
+    "LyricVideo_720P-6fc9.mkv": {
+      "name": "LyricVideo_720P-6fc9.mkv",
+      "size": 828089554,
+      "md5": "8ac62938ded506cc945f2bef0767c58e",
+      "split": "train"
+    },
+    "Lecture_720P-2f8c.mkv": {
+      "name": "Lecture_720P-2f8c.mkv",
+      "size": 828089554,
+      "md5": "27e62db54c4dd057ac2acba3491b0613",
+      "split": "train"
+    },
+    "Sports_720P-531c.mkv": {
+      "name": "Sports_720P-531c.mkv",
+      "size": 828089556,
+      "md5": "d46e128a7e9ef13509e9963cf674bc0e",
+      "split": "train"
+    },
+    "Lecture_720P-7e40.mkv": {
+      "name": "Lecture_720P-7e40.mkv",
+      "size": 828089556,
+      "md5": "7f083c260fc14257525190121bd706b8",
+      "split": "train"
+    },
+    "CoverSong_720P-5ba2.mkv": {
+      "name": "CoverSong_720P-5ba2.mkv",
+      "size": 828089556,
+      "md5": "67664bd46f48771e4aa0da5c2f8f55fc",
+      "split": "train"
+    },
+    "Gaming_720P-2dbe.mkv": {
+      "name": "Gaming_720P-2dbe.mkv",
+      "size": 828089556,
+      "md5": "b6ea05de840a053c2cf4c91d35091af6",
+      "split": "train"
+    },
+    "HowTo_720P-4d55.mkv": {
+      "name": "HowTo_720P-4d55.mkv",
+      "size": 828089556,
+      "md5": "9f3bb464cd4d7ed58e95c951556062be",
+      "split": "train"
+    },
+    "CoverSong_720P-10f1.mkv": {
+      "name": "CoverSong_720P-10f1.mkv",
+      "size": 828089560,
+      "md5": "36f816c4c3e515e75a5be45bd76c8ed6",
+      "split": "train"
+    },
+    "Animation_720P-57d9.mkv": {
+      "name": "Animation_720P-57d9.mkv",
+      "size": 828089560,
+      "md5": "69d22af5ad9cc74e4299053f0f77b464",
+      "split": "test"
+    },
+    "Sports_720P-2234.mkv": {
+      "name": "Sports_720P-2234.mkv",
+      "size": 828089560,
+      "md5": "5f54c278bfdb4906a3db9f0eb437bc9e",
+      "split": "train"
+    },
+    "CoverSong_720P-6d81.mkv": {
+      "name": "CoverSong_720P-6d81.mkv",
+      "size": 828089560,
+      "md5": "ce2c5d30de30270a1bbc08c64b4b251d",
+      "split": "train"
+    },
+    "Vlog_720P-32b2.mkv": {
+      "name": "Vlog_720P-32b2.mkv",
+      "size": 828089560,
+      "md5": "8134c695b715a116523563b38461ddb2",
+      "split": "train"
+    },
+    "VR_720P-557f.mkv": {
+      "name": "VR_720P-557f.mkv",
+      "size": 828089915,
+      "md5": "378c33792de15d2037abbd1b71515f5a",
+      "split": "train"
+    },
+    "VR_720P-43fc.mkv": {
+      "name": "VR_720P-43fc.mkv",
+      "size": 828090062,
+      "md5": "421059ea4fadb140fcf690cb40c5d3a2",
+      "split": "train"
+    },
+    "Sports_720P-7ba7.mkv": {
+      "name": "Sports_720P-7ba7.mkv",
+      "size": 829471981,
+      "md5": "6c54705d67fcfd73f534f900b37b157c",
+      "split": "train"
+    },
+    "MusicVideo_720P-14f0.mkv": {
+      "name": "MusicVideo_720P-14f0.mkv",
+      "size": 829471981,
+      "md5": "a836fd149faabe9a5f7b99f1505c1c64",
+      "split": "test"
+    },
+    "VerticalVideo_720P-456c.mkv": {
+      "name": "VerticalVideo_720P-456c.mkv",
+      "size": 829471981,
+      "md5": "4fdd18a365a8286e916612d3c44b0e19",
+      "split": "train"
+    },
+    "LyricVideo_720P-6f0c.mkv": {
+      "name": "LyricVideo_720P-6f0c.mkv",
+      "size": 829471981,
+      "md5": "111322af9c2bec48fe95f0ad1113417b",
+      "split": "test"
+    },
+    "Animation_720P-4268.mkv": {
+      "name": "Animation_720P-4268.mkv",
+      "size": 829471983,
+      "md5": "6f4ca4decd62555b3243ecdc78568daf",
+      "split": "train"
+    },
+    "HowTo_720P-3a5d.mkv": {
+      "name": "HowTo_720P-3a5d.mkv",
+      "size": 829471983,
+      "md5": "703d9b07d70a55c1088a4b0f85f4b4be",
+      "split": "train"
+    },
+    "Gaming_720P-493e.mkv": {
+      "name": "Gaming_720P-493e.mkv",
+      "size": 829471983,
+      "md5": "f9cdd0f7c4daebecde66824cf488fe60",
+      "split": "train"
+    },
+    "Sports_720P-5ae1.mkv": {
+      "name": "Sports_720P-5ae1.mkv",
+      "size": 829471985,
+      "md5": "d31b7752326868bc46083cdbd4eccfac",
+      "split": "train"
+    },
+    "Vlog_720P-5364.mkv": {
+      "name": "Vlog_720P-5364.mkv",
+      "size": 829471992,
+      "md5": "3ff76f2bdff71997cfa6ffb3f509a32a",
+      "split": "train"
+    },
+    "Lecture_720P-2f38.mkv": {
+      "name": "Lecture_720P-2f38.mkv",
+      "size": 829471992,
+      "md5": "a15821bdfd232be6da760b2c99ce8796",
+      "split": "test"
+    },
+    "Vlog_720P-11c5.mkv": {
+      "name": "Vlog_720P-11c5.mkv",
+      "size": 829471992,
+      "md5": "4dc19da91b9814ab29c82b77ad9cccbf",
+      "split": "train"
+    },
+    "LyricVideo_720P-068d.mkv": {
+      "name": "LyricVideo_720P-068d.mkv",
+      "size": 829471994,
+      "md5": "cfaed9ac0d442936882d734ab749b9ae",
+      "split": "train"
+    },
+    "NewsClip_720P-739b.mkv": {
+      "name": "NewsClip_720P-739b.mkv",
+      "size": 829471994,
+      "md5": "b4af86817ff8c81a11a915c3c9bc0f60",
+      "split": "train"
+    },
+    "MusicVideo_720P-0355.mkv": {
+      "name": "MusicVideo_720P-0355.mkv",
+      "size": 829471994,
+      "md5": "b5a155761e70eb54f3f62245f08c35a7",
+      "split": "train"
+    },
+    "Sports_720P-07d0.mkv": {
+      "name": "Sports_720P-07d0.mkv",
+      "size": 829471994,
+      "md5": "b77a89c15285976a20bc196c5ae180e3",
+      "split": "train"
+    },
+    "Gaming_720P-64b0.mkv": {
+      "name": "Gaming_720P-64b0.mkv",
+      "size": 829471994,
+      "md5": "ebddc73fad71511e21c28aba2fa989f0",
+      "split": "train"
+    },
+    "Animation_720P-06a6.mkv": {
+      "name": "Animation_720P-06a6.mkv",
+      "size": 829471996,
+      "md5": "9e73a20e8f6f714b2dbb02be75452a9b",
+      "split": "train"
+    },
+    "Gaming_720P-6a45.mkv": {
+      "name": "Gaming_720P-6a45.mkv",
+      "size": 829471996,
+      "md5": "a185947e3e5c071396d7c8525d689604",
+      "split": "test"
+    },
+    "Lecture_720P-07e0.mkv": {
+      "name": "Lecture_720P-07e0.mkv",
+      "size": 829471996,
+      "md5": "6f032242b4b64c6758661a04f2e4df51",
+      "split": "train"
+    },
+    "Vlog_720P-4e3d.mkv": {
+      "name": "Vlog_720P-4e3d.mkv",
+      "size": 829471996,
+      "md5": "90d365d3922a55b48566495533b49ffe",
+      "split": "train"
+    },
+    "Lecture_720P-1e62.mkv": {
+      "name": "Lecture_720P-1e62.mkv",
+      "size": 829471996,
+      "md5": "7a283323b3ef0cbf38377407422816c6",
+      "split": "train"
+    },
+    "Gaming_720P-4cda.mkv": {
+      "name": "Gaming_720P-4cda.mkv",
+      "size": 829471996,
+      "md5": "33ef7bd7181457129cac816d91ee72a6",
+      "split": "train"
+    },
+    "VerticalVideo_720P-0750.mkv": {
+      "name": "VerticalVideo_720P-0750.mkv",
+      "size": 829471996,
+      "md5": "043a55a0f30414162b3aafc179d9cdeb",
+      "split": "train"
+    },
+    "TelevisionClip_720P-44d1.mkv": {
+      "name": "TelevisionClip_720P-44d1.mkv",
+      "size": 829471996,
+      "md5": "08483ab511cfe1fb9e137126cf5a4297",
+      "split": "test"
+    },
+    "Gaming_720P-0fdb.mkv": {
+      "name": "Gaming_720P-0fdb.mkv",
+      "size": 829471996,
+      "md5": "430196a2bdb6dc02c41ecab7c71e6a0c",
+      "split": "train"
+    },
+    "LiveMusic_720P-6452.mkv": {
+      "name": "LiveMusic_720P-6452.mkv",
+      "size": 829471996,
+      "md5": "6d062f0806158c4de31605e81496eba6",
+      "split": "test"
+    },
+    "LiveMusic_720P-6343.mkv": {
+      "name": "LiveMusic_720P-6343.mkv",
+      "size": 829471996,
+      "md5": "3052f3c9e1033b7c845b0f6154dc1729",
+      "split": "train"
+    },
+    "Sports_720P-3ffe.mkv": {
+      "name": "Sports_720P-3ffe.mkv",
+      "size": 829471996,
+      "md5": "74da633cc751f65d1dc61930fd8c003b",
+      "split": "train"
+    },
+    "MusicVideo_720P-4ad2.mkv": {
+      "name": "MusicVideo_720P-4ad2.mkv",
+      "size": 829471998,
+      "md5": "68e178a5bd853d333a64dcaa4687f8a2",
+      "split": "train"
+    },
+    "Gaming_720P-25aa.mkv": {
+      "name": "Gaming_720P-25aa.mkv",
+      "size": 829471998,
+      "md5": "c0acaedd7eea78fb7512a66ccdf928b2",
+      "split": "train"
+    },
+    "NewsClip_720P-4e87.mkv": {
+      "name": "NewsClip_720P-4e87.mkv",
+      "size": 829471998,
+      "md5": "b50069fd5e9e73aed8c60c49ad03c833",
+      "split": "train"
+    },
+    "Gaming_720P-6625.mkv": {
+      "name": "Gaming_720P-6625.mkv",
+      "size": 829471998,
+      "md5": "e28016da8fe2ecba3bf59174170d0900",
+      "split": "train"
+    },
+    "LyricVideo_720P-1c89.mkv": {
+      "name": "LyricVideo_720P-1c89.mkv",
+      "size": 829471998,
+      "md5": "8fa6f3d7c001a1948dcc73d66426dcc9",
+      "split": "train"
+    },
+    "TelevisionClip_720P-7c06.mkv": {
+      "name": "TelevisionClip_720P-7c06.mkv",
+      "size": 829471998,
+      "md5": "a369b6ce400b8c4874acca02dc539018",
+      "split": "train"
+    },
+    "Sports_720P-69a0.mkv": {
+      "name": "Sports_720P-69a0.mkv",
+      "size": 829471998,
+      "md5": "52f9da254fc78463a0c6c9640b23b8ee",
+      "split": "train"
+    },
+    "TelevisionClip_720P-1b61.mkv": {
+      "name": "TelevisionClip_720P-1b61.mkv",
+      "size": 829471998,
+      "md5": "a8a7fbba62fec7ef0fed852530bb5507",
+      "split": "train"
+    },
+    "Lecture_720P-6951.mkv": {
+      "name": "Lecture_720P-6951.mkv",
+      "size": 829471998,
+      "md5": "3abf644670a750819a2a0d511e83a60c",
+      "split": "train"
+    },
+    "CoverSong_720P-6d6a.mkv": {
+      "name": "CoverSong_720P-6d6a.mkv",
+      "size": 829472004,
+      "md5": "138f1a283d905b7312536729867ff1dc",
+      "split": "train"
+    },
+    "HowTo_720P-7c38.mkv": {
+      "name": "HowTo_720P-7c38.mkv",
+      "size": 829472008,
+      "md5": "6258abf58630e12d7705e4aaa710082e",
+      "split": "train"
+    },
+    "LyricVideo_720P-0940.mkv": {
+      "name": "LyricVideo_720P-0940.mkv",
+      "size": 829472008,
+      "md5": "955cafb6306c1e989aba0a9aead43fad",
+      "split": "train"
+    },
+    "Sports_720P-62ba.mkv": {
+      "name": "Sports_720P-62ba.mkv",
+      "size": 829472008,
+      "md5": "8e719bae0d87e02bdda9415033beced3",
+      "split": "train"
+    },
+    "HowTo_720P-06eb.mkv": {
+      "name": "HowTo_720P-06eb.mkv",
+      "size": 829472008,
+      "md5": "6a511f7dce254707aa583b338d92a49d",
+      "split": "train"
+    },
+    "Sports_720P-5e39.mkv": {
+      "name": "Sports_720P-5e39.mkv",
+      "size": 829472010,
+      "md5": "d20e02486abac4acfe40abae771abc36",
+      "split": "train"
+    },
+    "HowTo_720P-6323.mkv": {
+      "name": "HowTo_720P-6323.mkv",
+      "size": 829472010,
+      "md5": "aa552c91822ab83b013eef67bc957c4e",
+      "split": "train"
+    },
+    "Lecture_720P-3b7f.mkv": {
+      "name": "Lecture_720P-3b7f.mkv",
+      "size": 829472010,
+      "md5": "dd987d22a2345d70d22cf7a7f4fbd21f",
+      "split": "train"
+    },
+    "CoverSong_720P-014c.mkv": {
+      "name": "CoverSong_720P-014c.mkv",
+      "size": 829472010,
+      "md5": "0ba9dde11e9c335be521c80d40731554",
+      "split": "test"
+    },
+    "LyricVideo_720P-74a0.mkv": {
+      "name": "LyricVideo_720P-74a0.mkv",
+      "size": 829472010,
+      "md5": "e4c2474687e8f776b27b4ed939498cd2",
+      "split": "train"
+    },
+    "Vlog_720P-372d.mkv": {
+      "name": "Vlog_720P-372d.mkv",
+      "size": 829472010,
+      "md5": "4390f5744b9de98892c36b7d2b3e9d6e",
+      "split": "train"
+    },
+    "HowTo_720P-37d0.mkv": {
+      "name": "HowTo_720P-37d0.mkv",
+      "size": 829472010,
+      "md5": "c873215be3d7421d97ab17408bf27238",
+      "split": "train"
+    },
+    "Lecture_720P-5120.mkv": {
+      "name": "Lecture_720P-5120.mkv",
+      "size": 829472010,
+      "md5": "bbe12e45f760187201c881e868d3f5d3",
+      "split": "test"
+    },
+    "VerticalVideo_720P-4730.mkv": {
+      "name": "VerticalVideo_720P-4730.mkv",
+      "size": 829472012,
+      "md5": "2daf455679f1d0d93b589301e04e1035",
+      "split": "train"
+    },
+    "CoverSong_720P-0239.mkv": {
+      "name": "CoverSong_720P-0239.mkv",
+      "size": 829472012,
+      "md5": "f524bd4ecbfe1dad484356a2e81845d2",
+      "split": "train"
+    },
+    "VerticalVideo_720P-7859.mkv": {
+      "name": "VerticalVideo_720P-7859.mkv",
+      "size": 829472012,
+      "md5": "b213916ab3af432f128d9704b9b265fb",
+      "split": "test"
+    },
+    "LiveMusic_720P-2620.mkv": {
+      "name": "LiveMusic_720P-2620.mkv",
+      "size": 829472012,
+      "md5": "7d263b7bad5dddcf535477a8a2214745",
+      "split": "train"
+    },
+    "Lecture_720P-4c87.mkv": {
+      "name": "Lecture_720P-4c87.mkv",
+      "size": 829472014,
+      "md5": "d788348c0d17172841e34af3f96a47ff",
+      "split": "train"
+    },
+    "VR_720P-063e.mkv": {
+      "name": "VR_720P-063e.mkv",
+      "size": 829472500,
+      "md5": "a7e3b7c24c37b8c185581cee76bbe277",
+      "split": "train"
+    },
+    "VR_720P-1b9a.mkv": {
+      "name": "VR_720P-1b9a.mkv",
+      "size": 829472516,
+      "md5": "3ee6426af9a3acf7f68e41b7ecf5200c",
+      "split": "train"
+    },
+    "VR_720P-364f.mkv": {
+      "name": "VR_720P-364f.mkv",
+      "size": 829472577,
+      "md5": "77a6ce4164ec4dff9caeae270919cbe3",
+      "split": "train"
+    },
+    "Vlog_720P-03d5.mkv": {
+      "name": "Vlog_720P-03d5.mkv",
+      "size": 830854450,
+      "md5": "c85f0c3173f06f8987b6eba1cce73e2b",
+      "split": "train"
+    },
+    "CoverSong_720P-60d3.mkv": {
+      "name": "CoverSong_720P-60d3.mkv",
+      "size": 833619366,
+      "md5": "d1a6070ed3bfff624ee393a1f5ca975a",
+      "split": "train"
+    },
+    "VerticalVideo_720P-7c1d.mkv": {
+      "name": "VerticalVideo_720P-7c1d.mkv",
+      "size": 908271560,
+      "md5": "a63e28d84f0ac4b607f3d6e7bce80af4",
+      "split": "train"
+    },
+    "VR_720P-380e.mkv": {
+      "name": "VR_720P-380e.mkv",
+      "size": 931597252,
+      "md5": "be811005f65812f4a6c6a9887f6c2d17",
+      "split": "train"
+    },
+    "VR_720P-00d2.mkv": {
+      "name": "VR_720P-00d2.mkv",
+      "size": 933152504,
+      "md5": "103915e661bce6a6729949d43b400ff2",
+      "split": "train"
+    },
+    "Sports_720P-0b9e.mkv": {
+      "name": "Sports_720P-0b9e.mkv",
+      "size": 1381070464,
+      "md5": "ffc483c7399e7b2b71d57922d601660e",
+      "split": "train"
+    },
+    "Sports_720P-5ea4.mkv": {
+      "name": "Sports_720P-5ea4.mkv",
+      "size": 1382452918,
+      "md5": "470ecd07ebf77c80b40595dd7391c6a4",
+      "split": "train"
+    },
+    "LyricVideo_720P-59ed.mkv": {
+      "name": "LyricVideo_720P-59ed.mkv",
+      "size": 1382452922,
+      "md5": "60a293c68ef73637d68a47c541c273d3",
+      "split": "train"
+    },
+    "MusicVideo_720P-5c9c.mkv": {
+      "name": "MusicVideo_720P-5c9c.mkv",
+      "size": 1382452934,
+      "md5": "d17297cf97f6185cf801f02ab00afe17",
+      "split": "train"
+    },
+    "Sports_720P-2191.mkv": {
+      "name": "Sports_720P-2191.mkv",
+      "size": 1656178475,
+      "md5": "eed245655a1e5ebf9e9e5a03131c0e1f",
+      "split": "train"
+    },
+    "MusicVideo_720P-7bcf.mkv": {
+      "name": "MusicVideo_720P-7bcf.mkv",
+      "size": 1656178491,
+      "md5": "bc2c0ad8fd921da41275d651c3dcaa0c",
+      "split": "train"
+    },
+    "Gaming_720P-6403.mkv": {
+      "name": "Gaming_720P-6403.mkv",
+      "size": 1657560916,
+      "md5": "dec88bff7e877d8a3c90561153eac9bb",
+      "split": "train"
+    },
+    "LiveMusic_720P-289b.mkv": {
+      "name": "LiveMusic_720P-289b.mkv",
+      "size": 1657560945,
+      "md5": "f25623dc96cf9f29c8bbb4b9be61cad6",
+      "split": "train"
+    },
+    "Sports_720P-6d04.mkv": {
+      "name": "Sports_720P-6d04.mkv",
+      "size": 1657560945,
+      "md5": "416689f759cae9e03b5d6bbb1ada542b",
+      "split": "train"
+    },
+    "Gaming_720P-0fba.mkv": {
+      "name": "Gaming_720P-0fba.mkv",
+      "size": 1658943370,
+      "md5": "452209286da383adf6639c3d49366fd4",
+      "split": "dev"
+    },
+    "Gaming_720P-469a.mkv": {
+      "name": "Gaming_720P-469a.mkv",
+      "size": 1658943381,
+      "md5": "39843f618d5822c395ca427266fdf4dd",
+      "split": "train"
+    },
+    "HowTo_720P-12f7.mkv": {
+      "name": "HowTo_720P-12f7.mkv",
+      "size": 1658943385,
+      "md5": "dc7962fcb5f3adca0e1077d5d56681ac",
+      "split": "dev"
+    },
+    "Gaming_720P-312f.mkv": {
+      "name": "Gaming_720P-312f.mkv",
+      "size": 1658943399,
+      "md5": "64f2190ae731ac8f7f69e35054fa7a0f",
+      "split": "train"
+    },
+    "MusicVideo_720P-2d7d.mkv": {
+      "name": "MusicVideo_720P-2d7d.mkv",
+      "size": 1658943401,
+      "md5": "0f361dea97713e9e13f951488ab22c3c",
+      "split": "test"
+    },
+    "VerticalVideo_720P-0f61.mkv": {
+      "name": "VerticalVideo_720P-0f61.mkv",
+      "size": 1763631398,
+      "md5": "66027142b7d3bd6a5b97fed14da1a42e",
+      "split": "train"
+    },
+    "Sports_720P-00a1.mkv": {
+      "name": "Sports_720P-00a1.mkv",
+      "size": 1769522839,
+      "md5": "4662e4e55508ac8a25867e09e82aec87",
+      "split": "train"
+    },
+    "Sports_720P-5bfd.mkv": {
+      "name": "Sports_720P-5bfd.mkv",
+      "size": 1769522845,
+      "md5": "29d000c81975b0cbf92afc749e2a934b",
+      "split": "test"
+    },
+    "VerticalVideo_720P-4ca7.mkv": {
+      "name": "VerticalVideo_720P-4ca7.mkv",
+      "size": 1793468198,
+      "md5": "3e7e747be10d714da74b48b73faeefff",
+      "split": "train"
+    },
+    "Gaming_720P-324d.mkv": {
+      "name": "Gaming_720P-324d.mkv",
+      "size": 2488352612,
+      "md5": "53529b4376d628d6d5a4c767ae5a8c59",
+      "split": "train"
+    },
+    "Sports_720P-058f.mkv": {
+      "name": "Sports_720P-058f.mkv",
+      "size": 3315121259,
+      "md5": "eecf78ba278e2dd32d76332e823e54a8",
+      "split": "train"
+    }
+  },
+  "order": [
+    "Animation_720P-620f.mkv",
+    "MusicVideo_720P-7bcf.mkv",
+    "Lecture_720P-7e40.mkv",
+    "TelevisionClip_720P-19de.mkv",
+    "LiveMusic_720P-0cd5.mkv",
+    "NewsClip_720P-35d9.mkv",
+    "Vlog_720P-6d56.mkv",
+    "Sports_720P-4c6f.mkv",
+    "Gaming_720P-103a.mkv",
+    "Lecture_720P-2b0f.mkv",
+    "NewsClip_720P-2882.mkv",
+    "Sports_720P-5ea4.mkv",
+    "Sports_720P-3338.mkv",
+    "Animation_720P-3adc.mkv",
+    "Lecture_720P-4c87.mkv",
+    "CoverSong_720P-6d6a.mkv",
+    "LyricVideo_720P-74a0.mkv",
+    "VR_720P-43fc.mkv",
+    "CoverSong_720P-0239.mkv",
+    "Animation_720P-41d6.mkv",
+    "Sports_720P-2632.mkv",
+    "CoverSong_720P-4006.mkv",
+    "MusicVideo_720P-734f.mkv",
+    "TelevisionClip_720P-4edb.mkv",
+    "MusicVideo_720P-5c9c.mkv",
+    "VR_720P-364f.mkv",
+    "CoverSong_720P-7360.mkv",
+    "Lecture_720P-11e7.mkv",
+    "LiveMusic_720P-3320.mkv",
+    "VR_720P-7f3e.mkv",
+    "Gaming_720P-6403.mkv",
+    "Vlog_720P-4e3d.mkv",
+    "NewsClip_720P-23e0.mkv",
+    "Sports_720P-50cf.mkv",
+    "Gaming_720P-6658.mkv",
+    "Sports_720P-2234.mkv",
+    "HowTo_720P-0a67.mkv",
+    "VerticalVideo_720P-1ada.mkv",
+    "CoverSong_720P-5689.mkv",
+    "Animation_720P-13b7.mkv",
+    "LiveMusic_720P-66df.mkv",
+    "Lecture_720P-07e0.mkv",
+    "VerticalVideo_720P-6580.mkv",
+    "Vlog_720P-60f8.mkv",
+    "Sports_720P-058f.mkv",
+    "LyricVideo_720P-59ed.mkv",
+    "LiveMusic_720P-6343.mkv",
+    "LiveMusic_720P-0d9f.mkv",
+    "LyricVideo_720P-4253.mkv",
+    "HowTo_720P-483c.mkv",
+    "MusicVideo_720P-0355.mkv",
+    "MusicVideo_720P-0752.mkv",
+    "LyricVideo_720P-2d24.mkv",
+    "Animation_720P-4268.mkv",
+    "Sports_720P-3ffe.mkv",
+    "Animation_720P-431c.mkv",
+    "HowTo_720P-6791.mkv",
+    "LiveMusic_720P-4ae2.mkv",
+    "LyricVideo_720P-5d3a.mkv",
+    "VR_720P-0641.mkv",
+    "Gaming_720P-4cda.mkv",
+    "HowTo_720P-7c38.mkv",
+    "Sports_720P-675b.mkv",
+    "Gaming_720P-493e.mkv",
+    "Gaming_720P-221d.mkv",
+    "TelevisionClip_720P-1b61.mkv",
+    "Lecture_720P-2442.mkv",
+    "VerticalVideo_720P-7517.mkv",
+    "VR_720P-1b9a.mkv",
+    "CoverSong_720P-6b8c.mkv",
+    "Vlog_720P-03f9.mkv",
+    "NewsClip_720P-6106.mkv",
+    "VerticalVideo_720P-42f2.mkv",
+    "Animation_720P-79ee.mkv",
+    "Lecture_720P-0f64.mkv",
+    "NewsClip_720P-5564.mkv",
+    "VR_720P-339f.mkv",
+    "Lecture_720P-6951.mkv",
+    "LyricVideo_720P-0940.mkv",
+    "HowTo_720P-06eb.mkv",
+    "Sports_720P-33c6.mkv",
+    "Sports_720P-7ba7.mkv",
+    "HowTo_720P-37d0.mkv",
+    "Vlog_720P-03d5.mkv",
+    "Lecture_720P-7189.mkv",
+    "VerticalVideo_720P-0f61.mkv",
+    "Sports_720P-6d04.mkv",
+    "CoverSong_720P-6626.mkv",
+    "VerticalVideo_720P-669d.mkv",
+    "Lecture_720P-1f22.mkv",
+    "Animation_720P-2525.mkv",
+    "LyricVideo_720P-068d.mkv",
+    "LyricVideo_720P-7f44.mkv",
+    "Sports_720P-00a1.mkv",
+    "HowTo_720P-3a5d.mkv",
+    "Animation_720P-1a6d.mkv",
+    "Gaming_720P-469a.mkv",
+    "CoverSong_720P-10f1.mkv",
+    "NewsClip_720P-672c.mkv",
+    "CoverSong_720P-2d05.mkv",
+    "Sports_720P-3eb4.mkv",
+    "LyricVideo_720P-47a9.mkv",
+    "Gaming_720P-25aa.mkv",
+    "Lecture_720P-10bc.mkv",
+    "Lecture_720P-6016.mkv",
+    "Vlog_720P-2929.mkv",
+    "TelevisionClip_720P-1862.mkv",
+    "Sports_720P-4b69.mkv",
+    "LyricVideo_720P-1c89.mkv",
+    "VerticalVideo_720P-4ca7.mkv",
+    "Gaming_720P-312f.mkv",
+    "NewsClip_720P-4e87.mkv",
+    "Vlog_720P-155f.mkv",
+    "HowTo_720P-7878.mkv",
+    "VerticalVideo_720P-456c.mkv",
+    "Vlog_720P-372d.mkv",
+    "VR_720P-448a.mkv",
+    "Lecture_720P-1e62.mkv",
+    "CoverSong_720P-449f.mkv",
+    "CoverSong_720P-5ba2.mkv",
+    "HowTo_720P-21c6.mkv",
+    "Vlog_720P-11c5.mkv",
+    "LiveMusic_720P-2620.mkv",
+    "VerticalVideo_720P-7c1d.mkv",
+    "MusicVideo_720P-62df.mkv",
+    "Gaming_720P-40b2.mkv",
+    "Gaming_720P-324d.mkv",
+    "LiveMusic_720P-267b.mkv",
+    "Lecture_720P-53a1.mkv",
+    "LyricVideo_720P-739a.mkv",
+    "HowTo_720P-3813.mkv",
+    "Sports_720P-07d0.mkv",
+    "LiveMusic_720P-289b.mkv",
+    "MusicVideo_720P-3c4c.mkv",
+    "HowTo_720P-4d55.mkv",
+    "NewsClip_720P-0c81.mkv",
+    "Lecture_720P-094d.mkv",
+    "Sports_720P-531c.mkv",
+    "LiveMusic_720P-58db.mkv",
+    "Animation_720P-01b3.mkv",
+    "NewsClip_720P-739b.mkv",
+    "Lecture_720P-2f8c.mkv",
+    "VerticalVideo_720P-665d.mkv",
+    "Vlog_720P-5364.mkv",
+    "Vlog_720P-0d79.mkv",
+    "MusicVideo_720P-3698.mkv",
+    "VR_720P-23a9.mkv",
+    "CoverSong_720P-6d81.mkv",
+    "Gaming_720P-6625.mkv",
+    "Lecture_720P-1033.mkv",
+    "Vlog_720P-32b2.mkv",
+    "Sports_720P-0b9e.mkv",
+    "VR_720P-557f.mkv",
+    "Gaming_720P-2dbe.mkv",
+    "Gaming_720P-5ba2.mkv",
+    "LiveMusic_720P-71c5.mkv",
+    "VR_720P-00d2.mkv",
+    "Gaming_720P-0fdb.mkv",
+    "VR_720P-1dd7.mkv",
+    "TelevisionClip_720P-7c06.mkv",
+    "VerticalVideo_720P-0dac.mkv",
+    "VR_720P-748e.mkv",
+    "CoverSong_720P-60d3.mkv",
+    "MusicVideo_720P-4ad2.mkv",
+    "Animation_720P-7e7d.mkv",
+    "Sports_720P-3072.mkv",
+    "Sports_720P-2c06.mkv",
+    "Sports_720P-5e39.mkv",
+    "VerticalVideo_720P-19fa.mkv",
+    "VerticalVideo_720P-2efc.mkv",
+    "VerticalVideo_720P-4730.mkv",
+    "HowTo_720P-6323.mkv",
+    "Sports_720P-69a0.mkv",
+    "LyricVideo_720P-6fc9.mkv",
+    "Sports_720P-17fb.mkv",
+    "Animation_720P-0116.mkv",
+    "Sports_720P-62ba.mkv",
+    "NewsClip_720P-6016.mkv",
+    "Animation_720P-2abf.mkv",
+    "Sports_720P-2191.mkv",
+    "Sports_720P-5ae1.mkv",
+    "HowTo_720P-269e.mkv",
+    "VR_720P-063e.mkv",
+    "MusicVideo_720P-44c1.mkv",
+    "Animation_720P-41cf.mkv",
+    "NewsClip_720P-6cde.mkv",
+    "Sports_720P-5833.mkv",
+    "VerticalVideo_720P-0750.mkv",
+    "VR_720P-380e.mkv",
+    "Lecture_720P-5c7e.mkv",
+    "Lecture_720P-50b9.mkv",
+    "Gaming_720P-64b0.mkv",
+    "Lecture_720P-3b7f.mkv",
+    "Lecture_720P-003a.mkv",
+    "Animation_720P-06a6.mkv",
+    "TelevisionClip_720P-31ce.mkv",
+    "Sports_720P-6bb7.mkv",
+    "TelevisionClip_720P-3f4c.mkv"
+  ],
+  "seed": 20261214,
+  "parent": "7bbb8dad6a8c913cc6d2b4bc45edb11d3efb8fa78dcb89b6315995ff98a836f3",
+  "phases": [
+    "clean: sender,receiver,head",
+    "loss: receiver,head"
+  ],
+  "script": "7b57d01fc42501f9fa816d038964954ca0d35c4ba54c956e1d06ae3707856b84"
+}

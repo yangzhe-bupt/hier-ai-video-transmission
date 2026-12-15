@@ -1,0 +1,7 @@
+torch>=2.6
+torchvision>=0.21
+numpy
+opencv-python
+lpips
+zstandard==0.26.0
+zfec==1.6.0.0

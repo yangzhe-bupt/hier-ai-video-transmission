@@ -1,0 +1,86 @@
+{
+  "phase": "clean",
+  "parent": "7bbb8dad6a8c913cc6d2b4bc45edb11d3efb8fa78dcb89b6315995ff98a836f3",
+  "sha256": "c8faad8f79afb0198ae1a1c612ca2c16565a13cfd8ef28f1bd290c92598344f0",
+  "selected": "ema",
+  "dev_candidates": {
+    "last": [
+      false,
+      8.099468895595765
+    ],
+    "ema": [
+      false,
+      8.837813103203212
+    ]
+  },
+  "parent_dev_score": 8.398196757279088,
+  "clean_guard_passed": false,
+  "improved_dev_score": true,
+  "train_videos": 198,
+  "train_gops": 29478,
+  "updates": 29478,
+  "unrecoverable": 0,
+  "test": {
+    "clean": {
+      "gops": 288,
+      "decoded": 288,
+      "freeze": 0,
+      "black": 0,
+      "actual_loss": 0.0,
+      "mean_kbps": 550.3781666666667,
+      "peak_kbps": 897.28,
+      "over_1000": 0,
+      "all_psnr": 21.024726574692934,
+      "all_lpips": 0.41753173008732525,
+      "decoded_psnr": 21.024726574692934,
+      "decoded_lpips": 0.41753173008732525,
+      "lpips_ge_06": 24
+    },
+    "random5": {
+      "gops": 288,
+      "decoded": 287,
+      "freeze": 0,
+      "black": 1,
+      "actual_loss": 0.04948993658671078,
+      "mean_kbps": 604.8783333333334,
+      "peak_kbps": 960.64,
+      "over_1000": 0,
+      "all_psnr": 20.89321425037456,
+      "all_lpips": 0.42351612245410153,
+      "decoded_psnr": 20.93095270470375,
+      "decoded_lpips": 0.4237938045993778,
+      "lpips_ge_06": 25
+    },
+    "random10": {
+      "gops": 288,
+      "decoded": 286,
+      "freeze": 0,
+      "black": 2,
+      "actual_loss": 0.09974424552429667,
+      "mean_kbps": 621.2393333333334,
+      "peak_kbps": 960.64,
+      "over_1000": 0,
+      "all_psnr": 20.074693396605383,
+      "all_lpips": 0.43166637561444077,
+      "decoded_psnr": 20.882336771193675,
+      "decoded_lpips": 0.42755049733905826,
+      "lpips_ge_06": 27
+    },
+    "burst3": {
+      "gops": 288,
+      "decoded": 288,
+      "freeze": 0,
+      "black": 0,
+      "actual_loss": 0.040117007939824485,
+      "mean_kbps": 598.3870000000001,
+      "peak_kbps": 960.64,
+      "over_1000": 0,
+      "all_psnr": 20.972737894567093,
+      "all_lpips": 0.4217565659560528,
+      "decoded_psnr": 20.972737894567093,
+      "decoded_lpips": 0.4217565659560528,
+      "lpips_ge_06": 26
+    }
+  },
+  "scope": "720p original cadence, 24fps normalized P6 incl. 64 kbps audio reserve. In-memory packet loss, no live link. 24 previously evaluated test sources, 12 samples each."
+}

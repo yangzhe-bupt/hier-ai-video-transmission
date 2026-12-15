@@ -1,0 +1,2 @@
+*.pt binary
+train_ugc198_p6.py -text
