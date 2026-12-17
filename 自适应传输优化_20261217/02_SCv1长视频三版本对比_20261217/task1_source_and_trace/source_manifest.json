@@ -1,0 +1,18 @@
+{
+  "source": "paw_patrol_3min_24fps_with_audio.mp4",
+  "source_note": "video asset not included in Git; supply the same 24fps source locally before rerunning",
+  "sha256": "119ee954c81d387aed922894011bd9ef03af7e0ddb3fb666ea8a6452824c6fa3",
+  "fps": 24,
+  "total_frames": 720,
+  "total_gop": 180,
+  "start_gop": 0,
+  "end_gop": 179,
+  "excluded": "check.mp4 (never used)",
+  "content_note": "real continuous non-repeating frames, first 720 frames of 3-min patrol video",
+  "letterbox": "resize preserving aspect to fit 256x256, pad black, mask marks valid region",
+  "frame_shape": [
+    256,
+    256,
+    3
+  ]
+}

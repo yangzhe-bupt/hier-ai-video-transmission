@@ -1,0 +1,199 @@
+{
+  "videos": [
+    "sample",
+    "Johnny",
+    "FourPeople"
+  ],
+  "gops": 30,
+  "seeds": 5,
+  "results": [
+    {
+      "scenario": "iid05",
+      "arm": "Arm0",
+      "n": 150,
+      "R_dec": 0.7267,
+      "cond_psnr_mean": 19.314,
+      "cond_n": 109,
+      "freeze_ratio": 0.2733
+    },
+    {
+      "scenario": "iid05",
+      "arm": "Arm1",
+      "n": 150,
+      "R_dec": 0.7267,
+      "cond_psnr_mean": 19.418,
+      "cond_n": 109,
+      "freeze_ratio": 0.2733
+    },
+    {
+      "scenario": "iid05",
+      "arm": "Arm2",
+      "n": 150,
+      "R_dec": 1.0,
+      "cond_psnr_mean": 19.355,
+      "cond_n": 150,
+      "freeze_ratio": 0.0
+    },
+    {
+      "scenario": "iid05",
+      "arm": "Arm3",
+      "n": 150,
+      "R_dec": 1.0,
+      "cond_psnr_mean": 19.603,
+      "cond_n": 150,
+      "freeze_ratio": 0.0
+    },
+    {
+      "scenario": "iid10",
+      "arm": "Arm0",
+      "n": 150,
+      "R_dec": 0.4933,
+      "cond_psnr_mean": 19.356,
+      "cond_n": 74,
+      "freeze_ratio": 0.5067
+    },
+    {
+      "scenario": "iid10",
+      "arm": "Arm1",
+      "n": 150,
+      "R_dec": 0.4933,
+      "cond_psnr_mean": 19.486,
+      "cond_n": 74,
+      "freeze_ratio": 0.5067
+    },
+    {
+      "scenario": "iid10",
+      "arm": "Arm2",
+      "n": 150,
+      "R_dec": 0.96,
+      "cond_psnr_mean": 19.377,
+      "cond_n": 144,
+      "freeze_ratio": 0.04
+    },
+    {
+      "scenario": "iid10",
+      "arm": "Arm3",
+      "n": 150,
+      "R_dec": 0.96,
+      "cond_psnr_mean": 19.616,
+      "cond_n": 144,
+      "freeze_ratio": 0.04
+    },
+    {
+      "scenario": "iid20",
+      "arm": "Arm0",
+      "n": 150,
+      "R_dec": 0.2267,
+      "cond_psnr_mean": 19.398,
+      "cond_n": 34,
+      "freeze_ratio": 0.7733
+    },
+    {
+      "scenario": "iid20",
+      "arm": "Arm1",
+      "n": 150,
+      "R_dec": 0.2267,
+      "cond_psnr_mean": 19.686,
+      "cond_n": 34,
+      "freeze_ratio": 0.7733
+    },
+    {
+      "scenario": "iid20",
+      "arm": "Arm2",
+      "n": 150,
+      "R_dec": 0.8333,
+      "cond_psnr_mean": 19.449,
+      "cond_n": 125,
+      "freeze_ratio": 0.1667
+    },
+    {
+      "scenario": "iid20",
+      "arm": "Arm3",
+      "n": 150,
+      "R_dec": 0.8333,
+      "cond_psnr_mean": 19.662,
+      "cond_n": 125,
+      "freeze_ratio": 0.1667
+    },
+    {
+      "scenario": "ge10_b4",
+      "arm": "Arm0",
+      "n": 150,
+      "R_dec": 0.7933,
+      "cond_psnr_mean": 19.357,
+      "cond_n": 119,
+      "freeze_ratio": 0.2067
+    },
+    {
+      "scenario": "ge10_b4",
+      "arm": "Arm1",
+      "n": 150,
+      "R_dec": 0.7933,
+      "cond_psnr_mean": 19.452,
+      "cond_n": 119,
+      "freeze_ratio": 0.2067
+    },
+    {
+      "scenario": "ge10_b4",
+      "arm": "Arm2",
+      "n": 150,
+      "R_dec": 0.8867,
+      "cond_psnr_mean": 19.396,
+      "cond_n": 133,
+      "freeze_ratio": 0.1133
+    },
+    {
+      "scenario": "ge10_b4",
+      "arm": "Arm3",
+      "n": 150,
+      "R_dec": 0.8867,
+      "cond_psnr_mean": 19.606,
+      "cond_n": 133,
+      "freeze_ratio": 0.1133
+    },
+    {
+      "scenario": "ge20_b4",
+      "arm": "Arm0",
+      "n": 150,
+      "R_dec": 0.6933,
+      "cond_psnr_mean": 19.429,
+      "cond_n": 104,
+      "freeze_ratio": 0.3067
+    },
+    {
+      "scenario": "ge20_b4",
+      "arm": "Arm1",
+      "n": 150,
+      "R_dec": 0.6933,
+      "cond_psnr_mean": 19.569,
+      "cond_n": 104,
+      "freeze_ratio": 0.3067
+    },
+    {
+      "scenario": "ge20_b4",
+      "arm": "Arm2",
+      "n": 150,
+      "R_dec": 0.7867,
+      "cond_psnr_mean": 19.473,
+      "cond_n": 118,
+      "freeze_ratio": 0.2133
+    },
+    {
+      "scenario": "ge20_b4",
+      "arm": "Arm3",
+      "n": 150,
+      "R_dec": 0.7867,
+      "cond_psnr_mean": 19.66,
+      "cond_n": 118,
+      "freeze_ratio": 0.2133
+    }
+  ],
+  "metric_notes": {
+    "R_dec": "GOP decodable iff base layer fully recovered after FEC (neutral-coded missing enhancement does not count as undecodable).",
+    "cond_psnr_mean": "PSNR over decodable GOPs only, on letterbox-masked 256x256 region, RGB float [0,1]. NOT the 25-video SCV1 benchmark; only sample/Johnny/FourPeople.",
+    "freeze_ratio": "1 - R_dec = fraction of GOPs shown as freeze-frame. Freeze end-to-end PSNR intentionally not reported (first-frame repetition overstates quality).",
+    "lpips": "NOT computed locally (no AlexNet weights). Not fabricated.",
+    "byte_budget": "All arms spend 21 packet slots; FEC parity slots paid by removing enhancement slots (equal-byte). Code-block-level simulation, not a real UDP byte stream.",
+    "fairness": "Same loss trace seed reused across all 4 arms per GOP/seed for paired comparison."
+  }
+}

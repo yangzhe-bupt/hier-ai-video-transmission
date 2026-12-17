@@ -1,0 +1,54 @@
+{
+  "summary": "8/8 PASS",
+  "all_pass": true,
+  "checks": [
+    {
+      "id": 1,
+      "name": "桌面原始目录与.venv-ping-lan零写入",
+      "pass_": true,
+      "evidence": "静态扫描写桌面模式命中=False; 所有产物路径在 opt_sprint_r5_scv1_long_ab_20261217/"
+    },
+    {
+      "id": 2,
+      "name": "仅SCV1权重4b5e4a34未混用其他模型",
+      "pass_": true,
+      "evidence": "ckpt sha256=4b5e4a34720d678e; report含其他模型标识=False"
+    },
+    {
+      "id": 3,
+      "name": "三版本21槽等预算spread=0",
+      "pass_": true,
+      "evidence": "report.equal_byte_spread=0.0"
+    },
+    {
+      "id": 4,
+      "name": "缺失增强组特征空间置0无中性码32",
+      "pass_": true,
+      "evidence": "NEUTRAL_CODE=32命中=False; 使用官方receive()=True"
+    },
+    {
+      "id": 5,
+      "name": "V3反馈位图失配0且控制器无pi/burst泄露",
+      "pass_": true,
+      "evidence": "bitmap_mismatch=0; 控制器签名含pi/burst=False"
+    },
+    {
+      "id": 6,
+      "name": "冻帧不计入true_decodable_rate",
+      "pass_": true,
+      "evidence": "冻帧/黑帧decodable=True数=False; 可解码+黑屏+冻帧=总数=True"
+    },
+    {
+      "id": 7,
+      "name": "psnr_all与明细逐GOP均值误差<1e-3dB",
+      "pass_": true,
+      "evidence": "max_abs_err=6.66666666759852e-05"
+    },
+    {
+      "id": 8,
+      "name": "视频源不含check.mp4且战报HUD比喻词0",
+      "pass_": true,
+      "evidence": "视频源含check.mp4=False; 比喻词命中=[]"
+    }
+  ]
+}

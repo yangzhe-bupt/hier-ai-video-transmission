@@ -1,0 +1,8 @@
+{
+  "n": 22,
+  "full_enh_psnr": 21.296,
+  "neutral32_fill_psnr": 20.164,
+  "dc_bias_drop_db": 1.132,
+  "anchor_base_only": 20.428,
+  "anchor_base_plus5": 21.296
+}

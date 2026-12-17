@@ -1,0 +1,295 @@
+{
+  "seed": 20261217,
+  "n_gop": 180,
+  "stages": [
+    {
+      "idx": 0,
+      "name": "阶段1: 0%丢包(平稳)",
+      "gop0": 0,
+      "gop1": 36,
+      "kind": "zero",
+      "loss": 0.0
+    },
+    {
+      "idx": 1,
+      "name": "阶段2: 10%随机丢包",
+      "gop0": 36,
+      "gop1": 72,
+      "kind": "iid",
+      "loss": 0.1
+    },
+    {
+      "idx": 2,
+      "name": "阶段3: 20%突发丢包(L=4)",
+      "gop0": 72,
+      "gop1": 120,
+      "kind": "ge",
+      "loss": 0.2,
+      "burst": 4
+    },
+    {
+      "idx": 3,
+      "name": "阶段4: 0%丢包(恢复)",
+      "gop0": 120,
+      "gop1": 150,
+      "kind": "zero",
+      "loss": 0.0
+    },
+    {
+      "idx": 4,
+      "name": "阶段5: 15%混合丢包(L=3)",
+      "gop0": 150,
+      "gop1": 180,
+      "kind": "ge",
+      "loss": 0.15,
+      "burst": 3
+    }
+  ],
+  "model": "SCV1 6bit 4b5e4a34",
+  "budget_slots": 21,
+  "equal_byte_spread": 0.0,
+  "caliber": {
+    "decode_fill": "missing enhancement groups zeroed in dequantized feature space via official receive() masked_fill(0); NO neutral code 32",
+    "freeze": "V3 outputs last decoded frame on base failure, decodable=False, not counted in true_decodable_rate",
+    "psnr_all": "per rendered frame actual output vs GT, letterbox mask",
+    "lpips": "AlexNet LPIPS, per-GOP 4-frame mean, real measurement on RTX 5070",
+    "causal": "V3 controller reads ONLY bidirectional UDP feedback bitmaps, never trace pi/burst"
+  },
+  "note": "all three versions share IDENTICAL physical loss trace per GOP",
+  "V1": {
+    "n_gop": 180,
+    "true_decodable_rate": 0.7778,
+    "black_gop_count": 40,
+    "freeze_gop_count": 0,
+    "psnr_decoded_only": 29.4319,
+    "psnr_all_rendered": 26.1551,
+    "ssim_decoded_only": 0.8857,
+    "ssim_all_rendered": 0.8171,
+    "lpips_alex_decoded_only": 0.1414,
+    "lpips_alex_all_rendered": 0.2371,
+    "version": "V1",
+    "n_value_policy": "V1 fixed6",
+    "feedback": {
+      "sent": 0,
+      "arrived": 0,
+      "bytes_sent": 0,
+      "bitmap_mismatch": 0,
+      "feedback_kbps": 0.0
+    },
+    "gpu_timing": {
+      "gpu_enc_ms_per_gop": 30.719,
+      "gpu_dec_ms_per_gop": 31.222,
+      "gpu_enc_dec_total_ms_per_gop": 61.941,
+      "single_frame_ms": 15.485,
+      "realtime_166_7ms_met": true
+    }
+  },
+  "V2": {
+    "n_gop": 180,
+    "true_decodable_rate": 0.9611,
+    "black_gop_count": 7,
+    "freeze_gop_count": 0,
+    "psnr_decoded_only": 29.1844,
+    "psnr_all_rendered": 28.6711,
+    "ssim_decoded_only": 0.8804,
+    "ssim_all_rendered": 0.8685,
+    "lpips_alex_decoded_only": 0.1559,
+    "lpips_alex_all_rendered": 0.1714,
+    "version": "V2",
+    "n_value_policy": "V2 fixed10",
+    "feedback": {
+      "sent": 0,
+      "arrived": 0,
+      "bytes_sent": 0,
+      "bitmap_mismatch": 0,
+      "feedback_kbps": 0.0
+    },
+    "gpu_timing": {
+      "gpu_enc_ms_per_gop": 30.62,
+      "gpu_dec_ms_per_gop": 51.152,
+      "gpu_enc_dec_total_ms_per_gop": 81.772,
+      "single_frame_ms": 20.443,
+      "realtime_166_7ms_met": true
+    }
+  },
+  "V3": {
+    "n_gop": 180,
+    "true_decodable_rate": 0.9333,
+    "black_gop_count": 0,
+    "freeze_gop_count": 12,
+    "psnr_decoded_only": 29.328,
+    "psnr_all_rendered": 29.3272,
+    "ssim_decoded_only": 0.882,
+    "ssim_all_rendered": 0.882,
+    "lpips_alex_decoded_only": 0.1501,
+    "lpips_alex_all_rendered": 0.1501,
+    "version": "V3",
+    "n_value_policy": "V3 causal-dynamic",
+    "feedback": {
+      "sent": 180,
+      "arrived": 166,
+      "bytes_sent": 2700,
+      "bitmap_mismatch": 0,
+      "feedback_kbps": 0.72
+    },
+    "gpu_timing": {
+      "gpu_enc_ms_per_gop": 30.823,
+      "gpu_dec_ms_per_gop": 43.334,
+      "gpu_enc_dec_total_ms_per_gop": 74.157,
+      "single_frame_ms": 18.539,
+      "realtime_166_7ms_met": true
+    }
+  },
+  "per_stage": {
+    "V1_stage0": {
+      "stage": 0,
+      "stage_name": "阶段1: 0%丢包(平稳)",
+      "version": "V1",
+      "n_gop": 36,
+      "true_decodable_rate": 1.0,
+      "black": 0,
+      "freeze": 0,
+      "psnr_mean": 28.996
+    },
+    "V1_stage1": {
+      "stage": 1,
+      "stage_name": "阶段2: 10%随机丢包",
+      "version": "V1",
+      "n_gop": 36,
+      "true_decodable_rate": 0.5833,
+      "black": 15,
+      "freeze": 0,
+      "psnr_mean": 22.099
+    },
+    "V1_stage2": {
+      "stage": 2,
+      "stage_name": "阶段3: 20%突发丢包(L=4)",
+      "version": "V1",
+      "n_gop": 48,
+      "true_decodable_rate": 0.6458,
+      "black": 17,
+      "freeze": 0,
+      "psnr_mean": 24.975
+    },
+    "V1_stage3": {
+      "stage": 3,
+      "stage_name": "阶段4: 0%丢包(恢复)",
+      "version": "V1",
+      "n_gop": 30,
+      "true_decodable_rate": 1.0,
+      "black": 0,
+      "freeze": 0,
+      "psnr_mean": 29.573
+    },
+    "V1_stage4": {
+      "stage": 4,
+      "stage_name": "阶段5: 15%混合丢包(L=3)",
+      "version": "V1",
+      "n_gop": 30,
+      "true_decodable_rate": 0.7333,
+      "black": 8,
+      "freeze": 0,
+      "psnr_mean": 26.084
+    },
+    "V2_stage0": {
+      "stage": 0,
+      "stage_name": "阶段1: 0%丢包(平稳)",
+      "version": "V2",
+      "n_gop": 36,
+      "true_decodable_rate": 1.0,
+      "black": 0,
+      "freeze": 0,
+      "psnr_mean": 28.501
+    },
+    "V2_stage1": {
+      "stage": 1,
+      "stage_name": "阶段2: 10%随机丢包",
+      "version": "V2",
+      "n_gop": 36,
+      "true_decodable_rate": 1.0,
+      "black": 0,
+      "freeze": 0,
+      "psnr_mean": 28.344
+    },
+    "V2_stage2": {
+      "stage": 2,
+      "stage_name": "阶段3: 20%突发丢包(L=4)",
+      "version": "V2",
+      "n_gop": 48,
+      "true_decodable_rate": 0.875,
+      "black": 6,
+      "freeze": 0,
+      "psnr_mean": 28.639
+    },
+    "V2_stage3": {
+      "stage": 3,
+      "stage_name": "阶段4: 0%丢包(恢复)",
+      "version": "V2",
+      "n_gop": 30,
+      "true_decodable_rate": 1.0,
+      "black": 0,
+      "freeze": 0,
+      "psnr_mean": 28.999
+    },
+    "V2_stage4": {
+      "stage": 4,
+      "stage_name": "阶段5: 15%混合丢包(L=3)",
+      "version": "V2",
+      "n_gop": 30,
+      "true_decodable_rate": 0.9667,
+      "black": 1,
+      "freeze": 0,
+      "psnr_mean": 28.991
+    },
+    "V3_stage0": {
+      "stage": 0,
+      "stage_name": "阶段1: 0%丢包(平稳)",
+      "version": "V3",
+      "n_gop": 36,
+      "true_decodable_rate": 1.0,
+      "black": 0,
+      "freeze": 0,
+      "psnr_mean": 28.996
+    },
+    "V3_stage1": {
+      "stage": 1,
+      "stage_name": "阶段2: 10%随机丢包",
+      "version": "V3",
+      "n_gop": 36,
+      "true_decodable_rate": 0.9722,
+      "black": 0,
+      "freeze": 1,
+      "psnr_mean": 28.282
+    },
+    "V3_stage2": {
+      "stage": 2,
+      "stage_name": "阶段3: 20%突发丢包(L=4)",
+      "version": "V3",
+      "n_gop": 48,
+      "true_decodable_rate": 0.8125,
+      "black": 0,
+      "freeze": 9,
+      "psnr_mean": 30.211
+    },
+    "V3_stage3": {
+      "stage": 3,
+      "stage_name": "阶段4: 0%丢包(恢复)",
+      "version": "V3",
+      "n_gop": 30,
+      "true_decodable_rate": 1.0,
+      "black": 0,
+      "freeze": 0,
+      "psnr_mean": 29.547
+    },
+    "V3_stage4": {
+      "stage": 4,
+      "stage_name": "阶段5: 15%混合丢包(L=3)",
+      "version": "V3",
+      "n_gop": 30,
+      "true_decodable_rate": 0.9333,
+      "black": 0,
+      "freeze": 2,
+      "psnr_mean": 29.344
+    }
+  }
+}

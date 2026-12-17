@@ -1,0 +1,46 @@
+﻿source,condition,variant,value,std,n,note
+anchor,base_only,,20.428,0.988,22,"no-loss same caliber, letterbox mask 256x256"
+anchor,base_plus5,,21.296,0.929,22,"no-loss same caliber, letterbox mask 256x256"
+dynamic_rs,loss=0.0,"RS(6,6)",1.0,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.0,"RS(7,6)",1.0,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.0,"RS(8,6)",1.0,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.0,"RS(9,6)",1.0,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.0,"RS(10,6)",1.0,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.05,"RS(6,6)",0.7125,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.05,"RS(7,6)",0.9333,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.05,"RS(8,6)",1.0,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.05,"RS(9,6)",1.0,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.05,"RS(10,6)",1.0,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.1,"RS(6,6)",0.5792,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.1,"RS(7,6)",0.8604,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.1,"RS(8,6)",0.9583,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.1,"RS(9,6)",0.9917,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.1,"RS(10,6)",1.0,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.2,"RS(6,6)",0.2292,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.2,"RS(7,6)",0.5875,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.2,"RS(8,6)",0.8167,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.2,"RS(9,6)",0.9354,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.2,"RS(10,6)",0.9771,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.3,"RS(6,6)",0.0938,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.3,"RS(7,6)",0.3229,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.3,"RS(8,6)",0.5333,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.3,"RS(9,6)",0.7229,,480,"code-block level, 40 seeds x12 GOP"
+dynamic_rs,loss=0.3,"RS(10,6)",0.8458,,480,"code-block level, 40 seeds x12 GOP"
+udp_wire,iid10,clustered/NoFEC,0.5833,,36,real 127.0.0.1 UDP datagrams
+udp_wire,iid10,clustered/BL_FEC,1.0,,36,real 127.0.0.1 UDP datagrams
+udp_wire,iid10,interleaved/NoFEC,0.5833,,36,real 127.0.0.1 UDP datagrams
+udp_wire,iid10,interleaved/BL_FEC,0.9167,,36,real 127.0.0.1 UDP datagrams
+udp_wire,iid20,clustered/NoFEC,0.25,,36,real 127.0.0.1 UDP datagrams
+udp_wire,iid20,clustered/BL_FEC,0.9167,,36,real 127.0.0.1 UDP datagrams
+udp_wire,iid20,interleaved/NoFEC,0.25,,36,real 127.0.0.1 UDP datagrams
+udp_wire,iid20,interleaved/BL_FEC,0.6667,,36,real 127.0.0.1 UDP datagrams
+udp_wire,ge10_b4,clustered/NoFEC,0.8333,,36,real 127.0.0.1 UDP datagrams
+udp_wire,ge10_b4,clustered/BL_FEC,0.9167,,36,real 127.0.0.1 UDP datagrams
+udp_wire,ge10_b4,interleaved/NoFEC,0.8333,,36,real 127.0.0.1 UDP datagrams
+udp_wire,ge10_b4,interleaved/BL_FEC,1.0,,36,real 127.0.0.1 UDP datagrams
+udp_wire,ge20_b4,clustered/NoFEC,0.8333,,36,real 127.0.0.1 UDP datagrams
+udp_wire,ge20_b4,clustered/BL_FEC,0.9167,,36,real 127.0.0.1 UDP datagrams
+udp_wire,ge20_b4,interleaved/NoFEC,0.8333,,36,real 127.0.0.1 UDP datagrams
+udp_wire,ge20_b4,interleaved/BL_FEC,0.8333,,36,real 127.0.0.1 UDP datagrams
+fill_fix,full_enh,,21.296,,22,no-loss groups=5
+fill_fix,neutral32_fill,,20.164,,22,"DC bias bug, -1.132dB"

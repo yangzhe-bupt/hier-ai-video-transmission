@@ -1,0 +1,151 @@
+{
+  "gops": 12,
+  "seeds": 3,
+  "results": [
+    {
+      "scenario": "iid10",
+      "layout": "clustered",
+      "arm": "NoFEC",
+      "n": 36,
+      "R_dec": 0.5833,
+      "freeze_ratio": 0.4167,
+      "cond_psnr": 18.769
+    },
+    {
+      "scenario": "iid10",
+      "layout": "clustered",
+      "arm": "BL_FEC",
+      "n": 36,
+      "R_dec": 1.0,
+      "freeze_ratio": 0.0,
+      "cond_psnr": 18.862
+    },
+    {
+      "scenario": "iid10",
+      "layout": "interleaved",
+      "arm": "NoFEC",
+      "n": 36,
+      "R_dec": 0.5833,
+      "freeze_ratio": 0.4167,
+      "cond_psnr": 18.769
+    },
+    {
+      "scenario": "iid10",
+      "layout": "interleaved",
+      "arm": "BL_FEC",
+      "n": 36,
+      "R_dec": 0.9167,
+      "freeze_ratio": 0.0833,
+      "cond_psnr": 18.769
+    },
+    {
+      "scenario": "iid20",
+      "layout": "clustered",
+      "arm": "NoFEC",
+      "n": 36,
+      "R_dec": 0.25,
+      "freeze_ratio": 0.75,
+      "cond_psnr": 19.006
+    },
+    {
+      "scenario": "iid20",
+      "layout": "clustered",
+      "arm": "BL_FEC",
+      "n": 36,
+      "R_dec": 0.9167,
+      "freeze_ratio": 0.0833,
+      "cond_psnr": 19.071
+    },
+    {
+      "scenario": "iid20",
+      "layout": "interleaved",
+      "arm": "NoFEC",
+      "n": 36,
+      "R_dec": 0.25,
+      "freeze_ratio": 0.75,
+      "cond_psnr": 19.006
+    },
+    {
+      "scenario": "iid20",
+      "layout": "interleaved",
+      "arm": "BL_FEC",
+      "n": 36,
+      "R_dec": 0.6667,
+      "freeze_ratio": 0.3333,
+      "cond_psnr": 18.998
+    },
+    {
+      "scenario": "ge10_b4",
+      "layout": "clustered",
+      "arm": "NoFEC",
+      "n": 36,
+      "R_dec": 0.8333,
+      "freeze_ratio": 0.1667,
+      "cond_psnr": 18.816
+    },
+    {
+      "scenario": "ge10_b4",
+      "layout": "clustered",
+      "arm": "BL_FEC",
+      "n": 36,
+      "R_dec": 0.9167,
+      "freeze_ratio": 0.0833,
+      "cond_psnr": 18.887
+    },
+    {
+      "scenario": "ge10_b4",
+      "layout": "interleaved",
+      "arm": "NoFEC",
+      "n": 36,
+      "R_dec": 0.8333,
+      "freeze_ratio": 0.1667,
+      "cond_psnr": 18.816
+    },
+    {
+      "scenario": "ge10_b4",
+      "layout": "interleaved",
+      "arm": "BL_FEC",
+      "n": 36,
+      "R_dec": 1.0,
+      "freeze_ratio": 0.0,
+      "cond_psnr": 18.838
+    },
+    {
+      "scenario": "ge20_b4",
+      "layout": "clustered",
+      "arm": "NoFEC",
+      "n": 36,
+      "R_dec": 0.8333,
+      "freeze_ratio": 0.1667,
+      "cond_psnr": 18.952
+    },
+    {
+      "scenario": "ge20_b4",
+      "layout": "clustered",
+      "arm": "BL_FEC",
+      "n": 36,
+      "R_dec": 0.9167,
+      "freeze_ratio": 0.0833,
+      "cond_psnr": 19.084
+    },
+    {
+      "scenario": "ge20_b4",
+      "layout": "interleaved",
+      "arm": "NoFEC",
+      "n": 36,
+      "R_dec": 0.8333,
+      "freeze_ratio": 0.1667,
+      "cond_psnr": 18.952
+    },
+    {
+      "scenario": "ge20_b4",
+      "layout": "interleaved",
+      "arm": "BL_FEC",
+      "n": 36,
+      "R_dec": 0.8333,
+      "freeze_ratio": 0.1667,
+      "cond_psnr": 18.873
+    }
+  ],
+  "note": "Real 127.0.0.1 UDP datagrams from SCV1 packetize(); RS parity custom header; loss at sender."
+}
